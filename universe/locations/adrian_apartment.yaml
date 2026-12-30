@@ -1,0 +1,31 @@
+environment_id: ADRIAN_APARTMENT_001
+name: "Adrian's Student Studio Apartment"
+status: bible_defined
+
+layout:
+  window_and_drafting_desk: center_right
+  single_bed: back_left
+  bookshelves_and_bridge_models: left_wall
+  entry_door: far_left
+
+spatial_continuity:
+  rule_180_degree: "Drafting desk and window on screen-right; bookshelves on screen-left."
+  letter_scene_blocking: "Adrian sits at desk facing right toward rain-streaked window, warm desk lamp on upper-left of desk illuminating the handwritten envelope."
+
+palette:
+  evening:
+    wall_slate_warm: "#3A3F4B"
+    oak_desk: "#6E523A"
+    desk_lamp_gold: "#F2C179"
+    night_window_blue: "#1A2940"
+
+lighting_variants:
+  morning: "Cool crisp north light across architectural blueprints."
+  afternoon: "Muted neutral daylight, tidy shadows."
+  evening: "Single warm brass desk lamp pool surrounded by quiet slate-blue dusk."
+  rainy: "Raindrop shadows projected faintly across desk and letter from streetlight outside."
+
+camera_positions:
+  establishing: "Wide studio shot showing quiet solitude, bridge scale model, and desk."
+  medium: "Side-angle at desk as Adrian opens the one-year-later envelope."
+  closeup: "Insert shot of handwritten letter in trembling hands, then tight on Adrian's eyes."

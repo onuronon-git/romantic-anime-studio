@@ -1,0 +1,32 @@
+environment_id: COFFEE_SHOP_001
+name: "Kestrel Corner Café"
+status: bible_defined
+
+layout:
+  main_entrance: left
+  espresso_counter: back_right
+  street_window: right
+  window_booth_table: center_right
+  bookshelf_wall: back_left
+
+spatial_continuity:
+  rule_180_degree: "Street window on screen-right; espresso counter back-right. Adrian sits on the left side of the window table facing right; Elena sits on the right side facing left. Never flip seating without a camera cross."
+
+palette:
+  evening:
+    wood_warm: "#5C3D28"
+    cream_plaster: "#E6DAC8"
+    pendant_amber: "#F5B864"
+    twilight_window: "#2D4263"
+
+lighting_variants:
+  morning: "Soft diagonal morning sunlight across the wooden table, rising coffee steam."
+  afternoon: "Neutral warm daylight from the large right-hand street window."
+  evening: "Amber pendant lamps glowing over oak tables against deep blue twilight outside."
+  rainy: "Cool rain-beaded window on screen-right contrasting with warm amber interior lamps."
+
+camera_positions:
+  establishing: "Wide interior from back-left showing entrance, warm tables, and rain/sunset window."
+  medium: "Profile two-shot across the window table (Adrian left, Elena right)."
+  closeup: "85mm intimate close-up with warm bokeh pendant lights behind shoulder."
+  over_shoulder: "Alternating OTS preserving Adrian-left / Elena-right screen direction."

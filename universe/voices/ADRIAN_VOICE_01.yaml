@@ -1,0 +1,50 @@
+voice_id: ADRIAN_VOICE_01
+character_id: ADRIAN_001
+character_name: Adrian
+language: en-US
+gender_presentation: male
+vocal_range: medium_low
+accent: neutral_international_english
+tone: warm_restrained_thoughtful
+
+tts_engine:
+  provider: piper_local_cli
+  binary: "/home/hatch/workspace/ramanujan-1729/venv/bin/piper"
+  model_path: "/home/hatch/workspace/ramanujan-1729/animatic/voice/en_US-joe-medium.onnx"
+  config_path: "/home/hatch/workspace/ramanujan-1729/animatic/voice/en_US-joe-medium.onnx.json"
+  sample_rate: 22050
+  licence: "CC0 (Public Domain Dedication) — OHF-Voice/voice-datasets; Piper executed as external CLI"
+  commercial_status: CLEARED
+
+default_inference:
+  length_scale: 1.02
+  noise_scale: 0.50
+  noise_w: 0.333
+  sentence_silence: 0.32
+
+emotion_presets:
+  normal:
+    length_scale: 1.02
+    noise_scale: 0.50
+    sentence_silence: 0.30
+    gain_db: 0.0
+  softer_in_love:
+    length_scale: 1.09
+    noise_scale: 0.46
+    sentence_silence: 0.42
+    gain_db: -2.0
+  firm:
+    length_scale: 0.94
+    noise_scale: 0.58
+    sentence_silence: 0.22
+    gain_db: 0.5
+  quiet_heartbreak:
+    length_scale: 1.16
+    noise_scale: 0.45
+    sentence_silence: 0.55
+    gain_db: -2.5
+  hesitant_confession:
+    length_scale: 1.13
+    noise_scale: 0.52
+    sentence_silence: 0.48
+    gain_db: -1.5

@@ -1,0 +1,82 @@
+character_id: ELENA_001
+name: Elena
+role: Female Protagonist
+status: phase1_proof_candidate
+
+identity:
+  age: 21
+  height_cm: 165
+  build: slim
+  hair:
+    color_name: chestnut_brown
+    hex_base: "#5C3A29"
+    hex_shadow: "#3B2318"
+    hex_highlight: "#8A5B42"
+    style: "Long chestnut-brown hair with warm auburn undertones, layered shoulder-framing waves reaching mid-back, side-swept parted bangs, and a small brushed-gold crescent hairclip pinning a strand behind her right ear."
+  eyes:
+    color_name: warm_hazel
+    hex_iris_outer: "#7A6840"
+    hex_iris_inner: "#C49A52"
+    shape: "Expressive warm hazel eyes with long natural lashes, soft upper-lid arch, and honey-amber inner glow."
+  face_shape: "Soft oval face, gentle smile lines, expressive eyes."
+  skin_tone:
+    hex_base: "#F6DFCF"
+    hex_shadow: "#DAB7A2"
+  personality:
+    - warm
+    - confident
+    - emotionally_perceptive
+    - quietly_guarded_about_family_burden
+  personal_goal_outside_romance: "Literature & illustration student compiling an illustrated essay collection on disappearing coastal rail towns while secretly preparing for her family's sudden overseas relocation due to her father's medical/financial crisis."
+
+proportions:
+  head_to_body_ratio: "1:7.5"
+  shoulder_width: fixed
+  eye_spacing: fixed
+  hands: "Anatomically correct 5-finger hands, verified left/right chirality."
+
+wardrobe:
+  default:
+    cardigan: "Textured warm cream rib-knit button cardigan (#EDE4D3) worn open with small wooden buttons."
+    blouse: "Soft ivory high-collar cotton blouse (#FAF8F4) with delicate vertical pin-tuck pleating (no ribbon bow)."
+    trousers: "Mid-wash vintage indigo straight-leg denim jeans (#466080) with narrow cognac leather belt."
+    footwear: "Low-profile warm taupe leather loafers (#C9B9A6)."
+    accessories:
+      - "Small brushed-gold crescent hairclip pinned behind right ear."
+  rainy_variant:
+    cardigan: "Default cream cardigan with darkened damp hem, carrying a translucent charcoal-trimmed umbrella."
+    prop: "Linen-bound field sketchbook / handwritten envelope."
+
+sheets:
+  turnaround: "universe/characters/elena/elena_turnaround_sheet.png"
+  expressions: "universe/characters/elena/elena_expression_viseme_sheet.png"
+  required_turnaround_views: [front, three_quarter_left, three_quarter_right, profile_left, profile_right, back]
+  required_expressions: [neutral, smile, laugh, shy, sad, crying, surprised, angry-controlled, in-love, worried]
+  required_visemes: [REST, MBP, AA, EE, OO, FV, L]
+  required_poses: [stand, walk, sit, gesture]
+
+animation:
+  blink: reusable
+  breathing: reusable
+  head_turn: rigged
+  lip_sync: viseme_based
+
+voice:
+  voice_id: ELENA_VOICE_01
+  language: English
+  profile: "Soft, clear, emotionally perceptive female voice"
+
+originality_provenance:
+  original_ip_declaration: "100% original character design created for Paran's Romantic Anime Series Studio. Not derived from, traced from, or prompted in the style of any existing anime, manga, game, or real person."
+  checklist:
+    face_shape_invented_not_traced: true
+    hair_silhouette_and_color_distinct: true
+    eye_design_distinct: true
+    outfit_and_accessories_invented: true
+    palette_distinct: true
+    no_single_reference_image_copied: true
+    resemblance_self_check_viewer_names_existing_character: "NO"
+  design_decisions:
+    - "Deliberately removed any ribbon bow from the blouse (diverging from reference board) and replaced it with vertical pin-tuck pleating + wooden-button rib-knit cardigan + cognac belt + taupe loafers."
+    - "Added a signature small brushed-gold crescent hairclip behind the right ear for unmistakable silhouette continuity."
+    - "Olive-hazel outer iris blending to honey-amber inner ring gives distinctive warmth in close-ups without matching any known franchise character."

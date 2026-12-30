@@ -1,0 +1,382 @@
+{
+  "duration": 3.367,
+  "text": "Adrian... promise me something before the doors open.",
+  "cues": [
+    {
+      "start": 0.0,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 0.18,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 0.24,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 0.36,
+      "value": "H",
+      "anime_viseme": "L"
+    },
+    {
+      "start": 0.48,
+      "value": "A",
+      "anime_viseme": "MBP"
+    },
+    {
+      "start": 0.54,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 0.66,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 0.72,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 0.78,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 0.9,
+      "value": "H",
+      "anime_viseme": "L"
+    },
+    {
+      "start": 0.96,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 1.02,
+      "value": "B",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 1.08,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 1.14,
+      "value": "H",
+      "anime_viseme": "L"
+    },
+    {
+      "start": 1.26,
+      "value": "B",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 1.44,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 1.5,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 1.56,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 1.62,
+      "value": "H",
+      "anime_viseme": "L"
+    },
+    {
+      "start": 1.68,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 1.74,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 1.8,
+      "value": "A",
+      "anime_viseme": "MBP"
+    },
+    {
+      "start": 1.86,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 1.92,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 2.04,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 2.1,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 2.16,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 2.22,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 2.28,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 2.34,
+      "value": "B",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 2.4,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 2.58,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 2.64,
+      "value": "B",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 2.7,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 2.82,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 2.88,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 2.94,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 3.0,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 3.06,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 3.12,
+      "value": "A",
+      "anime_viseme": "MBP"
+    },
+    {
+      "start": 3.18,
+      "value": "X",
+      "anime_viseme": "REST"
+    }
+  ],
+  "envRate": 50,
+  "env": [
+    0.132,
+    0.962,
+    1.0,
+    0.664,
+    0.561,
+    0.586,
+    0.584,
+    0.473,
+    0.2,
+    0.065,
+    0.081,
+    0.109,
+    0.204,
+    0.217,
+    0.219,
+    0.238,
+    0.273,
+    0.271,
+    0.267,
+    0.248,
+    0.234,
+    0.207,
+    0.208,
+    0.18,
+    0.124,
+    0.136,
+    0.112,
+    0.079,
+    0.018,
+    0.007,
+    0.004,
+    0.056,
+    0.046,
+    0.05,
+    0.441,
+    0.751,
+    0.734,
+    0.672,
+    0.651,
+    0.679,
+    0.542,
+    0.248,
+    0.241,
+    0.214,
+    0.329,
+    0.243,
+    0.233,
+    0.128,
+    0.07,
+    0.156,
+    0.247,
+    0.332,
+    0.334,
+    0.04,
+    0.017,
+    0.125,
+    0.179,
+    0.196,
+    0.265,
+    0.249,
+    0.239,
+    0.243,
+    0.213,
+    0.107,
+    0.216,
+    0.288,
+    0.313,
+    0.365,
+    0.315,
+    0.184,
+    0.149,
+    0.353,
+    0.759,
+    0.727,
+    0.525,
+    0.254,
+    0.325,
+    0.258,
+    0.056,
+    0.046,
+    0.031,
+    0.036,
+    0.255,
+    0.498,
+    0.424,
+    0.29,
+    0.248,
+    0.272,
+    0.243,
+    0.162,
+    0.053,
+    0.055,
+    0.209,
+    0.22,
+    0.075,
+    0.033,
+    0.035,
+    0.035,
+    0.033,
+    0.029,
+    0.016,
+    0.183,
+    0.48,
+    0.497,
+    0.52,
+    0.533,
+    0.473,
+    0.499,
+    0.193,
+    0.09,
+    0.115,
+    0.571,
+    0.737,
+    0.301,
+    0.13,
+    0.079,
+    0.025,
+    0.017,
+    0.146,
+    0.377,
+    0.705,
+    0.721,
+    0.615,
+    0.618,
+    0.599,
+    0.611,
+    0.595,
+    0.537,
+    0.484,
+    0.47,
+    0.33,
+    0.132,
+    0.215,
+    0.305,
+    0.277,
+    0.153,
+    0.03,
+    0.015,
+    0.01,
+    0.008,
+    0.006,
+    0.006,
+    0.4,
+    0.567,
+    0.744,
+    0.754,
+    0.545,
+    0.448,
+    0.148,
+    0.066,
+    0.043,
+    0.019,
+    0.011,
+    0.049,
+    0.15,
+    0.271,
+    0.199,
+    0.132,
+    0.08,
+    0.064,
+    0.058,
+    0.046,
+    0.033,
+    0.02,
+    0.008,
+    0.005,
+    0.003,
+    0.003
+  ]
+}

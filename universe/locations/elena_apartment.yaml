@@ -1,0 +1,30 @@
+environment_id: ELENA_APARTMENT_001
+name: "Elena's Compact Sunlit Apartment"
+status: bible_defined
+
+layout:
+  balcony_window: back_center
+  sketching_table: right
+  bookshelf_and_potted_plants: left
+  packed_cardboard_boxes_ep1_reveal: near_door_left
+
+spatial_continuity:
+  rule_180_degree: "Balcony window centered behind; sketching table screen-right; plants and doorway screen-left."
+
+palette:
+  afternoon:
+    wall_cream: "#EFE8DC"
+    linen_curtain: "#FAF6EE"
+    terracotta_pot: "#B86B4B"
+    warm_wood: "#8A6345"
+
+lighting_variants:
+  morning: "Soft sunlit sheer curtains billowing gently in coastal breeze."
+  afternoon: "Warm honey daylight across open watercolor sketchbooks."
+  evening: "Quiet golden-hour glow fading to cool blue as she seals the letter."
+  rainy: "Dim grey-blue window light, warm bedside lamp on packed moving boxes."
+
+camera_positions:
+  establishing: "Wide view showing warmth of her living space — later contrasted with half-packed boxes."
+  medium: "Elena at sketching table writing the letter she will leave behind."
+  closeup: "Insert shot of her hand placing the brushed-gold hairclip beside the folded letter."

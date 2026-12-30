@@ -1,0 +1,50 @@
+voice_id: ELENA_VOICE_01
+character_id: ELENA_001
+character_name: Elena
+language: en-US
+gender_presentation: female
+vocal_range: soft_clear_medium
+accent: neutral_international_english
+tone: warm_confident_perceptive
+
+tts_engine:
+  provider: piper_local_cli
+  binary: "/home/hatch/workspace/ramanujan-1729/venv/bin/piper"
+  model_path: "/home/hatch/workspace/ramanujan-1729/animatic/voice/en_US-ljspeech-medium.onnx"
+  config_path: "/home/hatch/workspace/ramanujan-1729/animatic/voice/en_US-ljspeech-medium.onnx.json"
+  sample_rate: 22050
+  licence: "Public Domain — LJ Speech Dataset (keithito.com/LJ-Speech-Dataset); Piper executed as external CLI"
+  commercial_status: CLEARED
+
+default_inference:
+  length_scale: 1.00
+  noise_scale: 0.62
+  noise_w: 0.333
+  sentence_silence: 0.30
+
+emotion_presets:
+  normal:
+    length_scale: 1.00
+    noise_scale: 0.62
+    sentence_silence: 0.28
+    gain_db: 0.0
+  softer_in_love:
+    length_scale: 1.08
+    noise_scale: 0.56
+    sentence_silence: 0.40
+    gain_db: -2.0
+  firm:
+    length_scale: 0.94
+    noise_scale: 0.66
+    sentence_silence: 0.22
+    gain_db: 0.5
+  quiet_heartbreak:
+    length_scale: 1.15
+    noise_scale: 0.54
+    sentence_silence: 0.52
+    gain_db: -2.5
+  hesitant_confession:
+    length_scale: 1.13
+    noise_scale: 0.58
+    sentence_silence: 0.50
+    gain_db: -1.8

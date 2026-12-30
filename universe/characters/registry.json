@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "series_title": "The Last Train (Working Title)",
+  "characters": {
+    "ADRIAN_001": {
+      "name": "Adrian",
+      "bible_yaml": "universe/characters/adrian/character.yaml",
+      "voice_id": "ADRIAN_VOICE_01",
+      "height_cm": 180,
+      "head_to_body_ratio": 7.5,
+      "default_wardrobe": "default",
+      "sheets": {
+        "turnaround": "universe/characters/adrian/adrian_turnaround_sheet.png",
+        "expressions": "universe/characters/adrian/adrian_expression_viseme_sheet.png"
+      }
+    },
+    "ELENA_001": {
+      "name": "Elena",
+      "bible_yaml": "universe/characters/elena/character.yaml",
+      "voice_id": "ELENA_VOICE_01",
+      "height_cm": 165,
+      "head_to_body_ratio": 7.5,
+      "default_wardrobe": "default",
+      "sheets": {
+        "turnaround": "universe/characters/elena/elena_turnaround_sheet.png",
+        "expressions": "universe/characters/elena/elena_expression_viseme_sheet.png"
+      }
+    }
+  }
+}

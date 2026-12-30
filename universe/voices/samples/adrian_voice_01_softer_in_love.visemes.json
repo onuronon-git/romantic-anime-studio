@@ -1,0 +1,348 @@
+{
+  "duration": 3.297,
+  "text": "Only when the question comes from someone interesting.",
+  "cues": [
+    {
+      "start": 0.0,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 0.24,
+      "value": "B",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 0.3,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 0.36,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 0.48,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 0.54,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 0.72,
+      "value": "A",
+      "anime_viseme": "MBP"
+    },
+    {
+      "start": 0.78,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 0.9,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 0.96,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 1.02,
+      "value": "B",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 1.08,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 1.14,
+      "value": "H",
+      "anime_viseme": "L"
+    },
+    {
+      "start": 1.2,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 1.26,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 1.32,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 1.38,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 1.44,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 1.5,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 1.62,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 1.68,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 1.74,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 1.8,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 1.86,
+      "value": "B",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 1.92,
+      "value": "C",
+      "anime_viseme": "EE"
+    },
+    {
+      "start": 1.98,
+      "value": "D",
+      "anime_viseme": "AA"
+    },
+    {
+      "start": 2.04,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 2.28,
+      "value": "X",
+      "anime_viseme": "REST"
+    },
+    {
+      "start": 2.34,
+      "value": "H",
+      "anime_viseme": "L"
+    },
+    {
+      "start": 2.4,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 2.46,
+      "value": "A",
+      "anime_viseme": "MBP"
+    },
+    {
+      "start": 2.52,
+      "value": "G",
+      "anime_viseme": "FV"
+    },
+    {
+      "start": 2.58,
+      "value": "F",
+      "anime_viseme": "OO"
+    },
+    {
+      "start": 2.7,
+      "value": "A",
+      "anime_viseme": "MBP"
+    },
+    {
+      "start": 2.76,
+      "value": "X",
+      "anime_viseme": "REST"
+    }
+  ],
+  "envRate": 50,
+  "env": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.181,
+    0.746,
+    1.0,
+    0.993,
+    0.866,
+    0.626,
+    0.404,
+    0.301,
+    0.337,
+    0.433,
+    0.622,
+    0.658,
+    0.622,
+    0.615,
+    0.444,
+    0.286,
+    0.239,
+    0.322,
+    0.395,
+    0.264,
+    0.263,
+    0.219,
+    0.264,
+    0.341,
+    0.122,
+    0.013,
+    0.001,
+    0.0,
+    0.049,
+    0.071,
+    0.033,
+    0.091,
+    0.583,
+    0.83,
+    0.927,
+    0.851,
+    0.391,
+    0.134,
+    0.164,
+    0.19,
+    0.16,
+    0.031,
+    0.009,
+    0.052,
+    0.139,
+    0.155,
+    0.295,
+    0.244,
+    0.221,
+    0.159,
+    0.15,
+    0.039,
+    0.001,
+    0.096,
+    0.114,
+    0.116,
+    0.44,
+    0.666,
+    0.64,
+    0.615,
+    0.334,
+    0.239,
+    0.221,
+    0.1,
+    0.068,
+    0.162,
+    0.208,
+    0.06,
+    0.017,
+    0.015,
+    0.035,
+    0.106,
+    0.39,
+    0.411,
+    0.334,
+    0.198,
+    0.237,
+    0.164,
+    0.133,
+    0.078,
+    0.138,
+    0.199,
+    0.22,
+    0.138,
+    0.192,
+    0.844,
+    0.722,
+    0.641,
+    0.367,
+    0.404,
+    0.339,
+    0.285,
+    0.257,
+    0.279,
+    0.3,
+    0.319,
+    0.35,
+    0.289,
+    0.203,
+    0.228,
+    0.174,
+    0.116,
+    0.008,
+    0.003,
+    0.033,
+    0.156,
+    0.36,
+    0.459,
+    0.381,
+    0.246,
+    0.227,
+    0.06,
+    0.004,
+    0.073,
+    0.112,
+    0.09,
+    0.198,
+    0.398,
+    0.302,
+    0.351,
+    0.303,
+    0.246,
+    0.224,
+    0.157,
+    0.086,
+    0.03,
+    0.064,
+    0.121,
+    0.13,
+    0.03,
+    0.002,
+    0.015,
+    0.03,
+    0.082,
+    0.085,
+    0.053,
+    0.023,
+    0.018,
+    0.008,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

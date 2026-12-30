@@ -1,0 +1,205 @@
+{
+  "scene_id": "EP01_PILOT_STATION_HOOK",
+  "title": "The Last Train — Episode 1 Pilot Proof (Rainy Station Hook)",
+  "location_id": "TRAIN_STATION_001",
+  "lighting_variant": "rainy",
+  "fps": 24,
+  "resolution": [1920, 1080],
+  "audio_bed": {
+    "file": "episodes/episode_001/audio/ambient_rain_station.wav",
+    "gain_db": -13.0,
+    "licence": "100% original procedural synthesis (CLEARED)"
+  },
+  "shots": [
+    {
+      "shot_id": "S01_ESTABLISH_RAIN",
+      "start": 0.0,
+      "duration": 6.5,
+      "camera": {
+        "shot_type": "establishing",
+        "zoom_start": 1.00,
+        "zoom_end": 1.08,
+        "pan_start": [-24, 6],
+        "pan_end": [12, -4],
+        "easing": "smooth_ease_in_out"
+      },
+      "characters": [],
+      "atmosphere": {
+        "rain_intensity": 1.0,
+        "headlight_sweep": true,
+        "mist_opacity": 0.24
+      },
+      "dialogue": [],
+      "subtitle": ""
+    },
+    {
+      "shot_id": "S02_ADRIAN_ALONE_HOOK",
+      "start": 6.5,
+      "duration": 10.0,
+      "camera": {
+        "shot_type": "medium",
+        "zoom_start": 1.02,
+        "zoom_end": 1.11,
+        "pan_start": [-14, 0],
+        "pan_end": [8, -6],
+        "easing": "smooth_ease_in_out"
+      },
+      "characters": [
+        {
+          "character_id": "ADRIAN_001",
+          "wardrobe": "rainy_variant",
+          "position": "left_mid",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "sad",
+          "acting": { "blink": true, "breath": true, "hair_sway": true, "lip_sync": false }
+        }
+      ],
+      "atmosphere": {
+        "rain_intensity": 0.95,
+        "headlight_sweep": false,
+        "mist_opacity": 0.20
+      },
+      "dialogue": [
+        {
+          "line_id": "L01",
+          "character_id": "ADRIAN_001",
+          "voice_id": "ADRIAN_VOICE_01",
+          "emotion": "quiet_heartbreak",
+          "offset": 0.8,
+          "voiceover": true,
+          "text": "People always say that the hardest part of losing someone is saying goodbye. But what if you never got the chance?"
+        }
+      ]
+    },
+    {
+      "shot_id": "S03_ADRIAN_CLOSEUP_YEAR",
+      "start": 16.5,
+      "duration": 6.5,
+      "camera": {
+        "shot_type": "closeup",
+        "zoom_start": 1.03,
+        "zoom_end": 1.12,
+        "pan_start": [0, 4],
+        "pan_end": [0, -6],
+        "easing": "smooth_ease_in_out"
+      },
+      "characters": [
+        {
+          "character_id": "ADRIAN_001",
+          "wardrobe": "rainy_variant",
+          "position": "left_mid",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "sad",
+          "acting": { "blink": true, "breath": true, "hair_sway": true, "lip_sync": true }
+        }
+      ],
+      "atmosphere": {
+        "rain_intensity": 0.80,
+        "headlight_sweep": true,
+        "mist_opacity": 0.22
+      },
+      "dialogue": [
+        {
+          "line_id": "L02",
+          "character_id": "ADRIAN_001",
+          "voice_id": "ADRIAN_VOICE_01",
+          "emotion": "quiet_heartbreak",
+          "offset": 1.0,
+          "voiceover": false,
+          "text": "One year... and I still wait for the six-fifteen."
+        }
+      ]
+    },
+    {
+      "shot_id": "S04_ELENA_PROMISE_MEMORY",
+      "start": 23.0,
+      "duration": 11.5,
+      "camera": {
+        "shot_type": "over_shoulder",
+        "zoom_start": 1.00,
+        "zoom_end": 1.09,
+        "pan_start": [16, 4],
+        "pan_end": [-8, -4],
+        "easing": "smooth_ease_in_out"
+      },
+      "characters": [
+        {
+          "character_id": "ADRIAN_001",
+          "wardrobe": "rainy_variant",
+          "position": "left_mid",
+          "facing": "right",
+          "pose": "stand",
+          "expression": "worried",
+          "acting": { "blink": true, "breath": true, "hair_sway": false, "lip_sync": false }
+        },
+        {
+          "character_id": "ELENA_001",
+          "wardrobe": "rainy_variant",
+          "position": "right_mid",
+          "facing": "left",
+          "pose": "stand",
+          "expression": "sad",
+          "acting": { "blink": true, "breath": true, "hair_sway": true, "lip_sync": true }
+        }
+      ],
+      "atmosphere": {
+        "rain_intensity": 0.85,
+        "headlight_sweep": false,
+        "mist_opacity": 0.28,
+        "memory_glow": true
+      },
+      "dialogue": [
+        {
+          "line_id": "L03",
+          "character_id": "ELENA_001",
+          "voice_id": "ELENA_VOICE_01",
+          "emotion": "hesitant_confession",
+          "offset": 0.9,
+          "voiceover": false,
+          "text": "Adrian... promise me something."
+        },
+        {
+          "line_id": "L04",
+          "character_id": "ADRIAN_001",
+          "voice_id": "ADRIAN_VOICE_01",
+          "emotion": "normal",
+          "offset": 4.2,
+          "voiceover": false,
+          "text": "Anything."
+        },
+        {
+          "line_id": "L05",
+          "character_id": "ELENA_001",
+          "voice_id": "ELENA_VOICE_01",
+          "emotion": "quiet_heartbreak",
+          "offset": 5.8,
+          "voiceover": false,
+          "text": "If one day I'm not here... please, don't hate me."
+        }
+      ]
+    },
+    {
+      "shot_id": "S05_EMPTY_PLATFORM_END",
+      "start": 34.5,
+      "duration": 5.5,
+      "camera": {
+        "shot_type": "establishing",
+        "zoom_start": 1.07,
+        "zoom_end": 1.00,
+        "pan_start": [8, -2],
+        "pan_end": [-10, 4],
+        "easing": "smooth_ease_in_out"
+      },
+      "characters": [],
+      "atmosphere": {
+        "rain_intensity": 1.05,
+        "headlight_sweep": true,
+        "mist_opacity": 0.26
+      },
+      "dialogue": [],
+      "title_card": "THE LAST TRAIN — Episode 1 Pilot Proof"
+    }
+  ]
+}

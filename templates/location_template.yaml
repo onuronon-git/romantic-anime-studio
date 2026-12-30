@@ -1,0 +1,18 @@
+environment_id: LOC_NNN
+name: "Location Name"
+status: draft
+
+layout: {}
+spatial_continuity:
+  rule_180_degree: ""
+palette: {}
+lighting_variants:
+  morning: ""
+  afternoon: ""
+  evening: ""
+  rainy: ""
+parallax_layers: []
+camera_positions:
+  establishing: ""
+  medium: ""
+  closeup: ""

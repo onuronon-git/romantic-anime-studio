@@ -1,0 +1,34 @@
+character_id: CHAR_NNN
+name: "Original Name"
+role: "Supporting / Lead"
+status: draft
+
+identity:
+  age: 21
+  height_cm: 170
+  build: slim
+  hair: { color_name: "", hex_base: "#000000", style: "" }
+  eyes: { color_name: "", hex_iris_outer: "#000000", shape: "" }
+  face_shape: ""
+  personality: []
+  personal_goal_outside_romance: ""
+
+proportions:
+  head_to_body_ratio: "1:7.5"
+
+wardrobe:
+  default: {}
+
+voice:
+  voice_id: CHAR_VOICE_01
+  language: English
+
+originality_provenance:
+  checklist:
+    face_shape_invented_not_traced: false
+    hair_silhouette_and_color_distinct: false
+    eye_design_distinct: false
+    outfit_and_accessories_invented: false
+    palette_distinct: false
+    no_single_reference_image_copied: false
+    resemblance_self_check_viewer_names_existing_character: "PENDING"

@@ -1,0 +1,68 @@
+environment_id: TRAIN_STATION_001
+name: "Coastal Commuter Train Station (Platform 2)"
+status: phase1_proof_location
+
+layout:
+  platform_edge: right
+  tracks: far_right
+  steel_canopy_columns: left_and_center_left
+  glass_windbreak_shelter: left_mid
+  wooden_bench: left_mid_under_shelter
+  ticket_stairs_exit: back_left
+  approaching_train_direction: "far_upper_right_to_near_right"
+  vanishing_point_norm: [0.68, 0.44]
+
+floor_calibration:
+  near_plane: { y_px: 980, px_per_cm: 3.10 }
+  mid_plane: { y_px: 840, px_per_cm: 2.15 }
+  far_plane: { y_px: 660, px_per_cm: 1.05 }
+
+spatial_continuity:
+  rule_180_degree: "Platform sits on screen-left; railway tracks and train sit on screen-right. Do not flip tracks to screen-left without a motivated camera orbit."
+  default_blocking:
+    adrian_waiting: "left_mid, facing right toward tracks/approaching train"
+    elena_arrival: "center_right_far walking toward center_left, facing left toward Adrian"
+
+palette:
+  rainy:
+    sky_top: "#10192A"
+    sky_horizon: "#243550"
+    wet_concrete: "#2D3B4F"
+    canopy_steel: "#1C2536"
+    practical_lamp_warm: "#F7D9A4"
+    train_window_amber: "#F5B864"
+    rim_light_cool: "#7FA8D9"
+
+lighting_variants:
+  morning: "Pale silver-blue mist, crisp diagonal dawn sun across wet rails, cool-warm balance."
+  afternoon: "Bright overcast or clear coastal daylight, soft concrete bounce."
+  evening: "Deep cobalt twilight sky, warm tungsten platform lamps turning on, amber train windows."
+  rainy: "Deep slate-indigo overcast night/evening, high-contrast warm amber practicals reflecting on wet concrete, misty headlight cone."
+
+parallax_layers:
+  - id: "01_background"
+    depth_factor: 0.15
+    file: "universe/locations/train_station_layers/01_background_sky_city.png"
+    description: "Overcast rainy twilight sky and distant hazy city skyline bokeh."
+  - id: "02_midground"
+    depth_factor: 0.65
+    file: "universe/locations/train_station_layers/02_midground_platform_train.png"
+    description: "Steel-and-glass canopy, columns, bench, wet concrete platform, tracks, and approaching commuter train."
+  - id: "03_foreground"
+    depth_factor: 1.32
+    file: "universe/locations/train_station_layers/03_foreground_pillar_railing.png"
+    description: "Dark out-of-focus foreground steel pillar, rain-streaked glass shelter edge, and platform cable."
+  - id: "04_lighting"
+    depth_factor: 1.00
+    file: "universe/locations/train_station_layers/04_lighting_glow_reflections.png"
+    description: "Overhead lamp volumetric cones, train headlight mist beam, and amber wet-floor specular reflections."
+  - id: "05_atmosphere"
+    depth_factor: 1.50
+    file: "universe/locations/train_station_layers/05_atmosphere_rain_mist.png"
+    description: "3-depth slanted rain streaks, platform splash ripples, and drifting rain mist."
+
+camera_positions:
+  establishing: { fov_mm: 28, framing: "Wide platform diagonal, full canopy + train + rain" }
+  medium: { fov_mm: 50, framing: "Waist-up character on platform, train windows blurred behind" }
+  closeup: { fov_mm: 85, framing: "Face/shoulders with bokeh warm train lights and rain streaks" }
+  over_shoulder: { fov_mm: 65, framing: "Past Adrian's navy shoulder toward Elena under umbrella" }

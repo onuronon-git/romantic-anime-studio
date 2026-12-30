@@ -1,0 +1,82 @@
+character_id: ADRIAN_001
+name: Adrian
+role: Male Protagonist
+status: phase1_proof_candidate
+
+identity:
+  age: 22
+  height_cm: 180
+  build: slim_athletic
+  hair:
+    color_name: dark_espresso_brown
+    hex_base: "#2B211E"
+    hex_shadow: "#1B1311"
+    hex_highlight: "#4A3A33"
+    style: "Medium-short slightly messy dark espresso-brown hair with an off-center soft wave over the left brow and tousled nape."
+  eyes:
+    color_name: deep_warm_brown
+    hex_iris_outer: "#3E2820"
+    hex_iris_inner: "#7A5236"
+    shape: "Clean almond anime-drama eye with natural double-eyelid crease and subtle lower-iris amber crescent."
+  face_shape: "Defined jaw with soft jawline transition, slender nose bridge, quiet introspective resting gaze."
+  skin_tone:
+    hex_base: "#F2D9C7"
+    hex_shadow: "#D7B49E"
+  personality:
+    - introverted
+    - thoughtful
+    - emotionally_reserved
+    - observant
+  personal_goal_outside_romance: "Final-year architectural engineering student designing a low-cost coastal commuter footbridge thesis; struggling to balance perfectionism with opening up after his mother's illness."
+
+proportions:
+  head_to_body_ratio: "1:7.5"
+  shoulder_width: fixed
+  eye_spacing: fixed
+  hands: "Anatomically correct 5-finger hands, verified left/right chirality."
+
+wardrobe:
+  default:
+    jacket: "Tailored matte deep-navy chore/field jacket (#1F2B44) worn open, subtle brushed-brass collar snap, neat folded cuffs."
+    shirt: "Crisp off-white crewneck cotton shirt (#F2EFEA)."
+    trousers: "Charcoal-slate straight-leg trousers (#2E3138)."
+    footwear: "Matte off-white and slate minimalist canvas sneakers (#D8D6D0)."
+    accessories:
+      - "Dark leather-strap rectangular wristwatch on left wrist (consistent chirality across all views)."
+  rainy_variant:
+    jacket: "Default deep-navy jacket buttoned halfway, darkened wet shoulders (#151E31), raindrop specular sheen."
+    prop: "Clear/dark-ribbed commuter umbrella or old folded photograph."
+
+sheets:
+  turnaround: "universe/characters/adrian/adrian_turnaround_sheet.png"
+  expressions: "universe/characters/adrian/adrian_expression_viseme_sheet.png"
+  required_turnaround_views: [front, three_quarter_left, three_quarter_right, profile_left, profile_right, back]
+  required_expressions: [neutral, smile, laugh, shy, sad, crying, surprised, angry-controlled, in-love, worried]
+  required_visemes: [REST, MBP, AA, EE, OO, FV, L]
+  required_poses: [stand, walk, sit, gesture]
+
+animation:
+  blink: reusable
+  breathing: reusable
+  head_turn: rigged
+  lip_sync: viseme_based
+
+voice:
+  voice_id: ADRIAN_VOICE_01
+  language: English
+  profile: "Warm, medium-low restrained male voice"
+
+originality_provenance:
+  original_ip_declaration: "100% original character design created for Paran's Romantic Anime Series Studio. Not derived from, traced from, or prompted in the style of any existing anime, manga, game, film, or real person."
+  checklist:
+    face_shape_invented_not_traced: true
+    hair_silhouette_and_color_distinct: true
+    eye_design_distinct: true
+    outfit_and_accessories_invented: true
+    palette_distinct: true
+    no_single_reference_image_copied: true
+    resemblance_self_check_viewer_names_existing_character: "NO"
+  design_decisions:
+    - "Replaced generic hooded/zipper silhouettes with a structured matte-navy chore jacket with brushed-brass snap and a rectangular leather wristwatch on the left wrist."
+    - "Hair uses an asymmetric left-brow soft wave in dark espresso (#2B211E) rather than spiky shonen silhouettes or reference-board curls."
+    - "Deep warm-brown iris with subtle lower amber crescent avoids glossy moe eye tropes while staying expressive in close-ups."

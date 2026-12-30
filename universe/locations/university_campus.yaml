@@ -1,0 +1,33 @@
+environment_id: UNIVERSITY_CAMPUS_001
+name: "Harborview University Main Quad"
+status: bible_defined
+
+layout:
+  main_walkway: center_diagonal
+  lecture_hall_facade: back_right
+  stone_benches: left_and_right_margins
+  deciduous_trees: left_canopy_and_far_right
+  clock_tower_arch: far_center
+
+spatial_continuity:
+  rule_180_degree: "Lecture hall stairs on screen-right; tree-lined walkway on screen-left."
+  notebook_meet_blocking: "Adrian walks right-to-left from engineering wing; Elena walks left-to-right from literature hall; notebook drops at center walkway."
+
+palette:
+  afternoon:
+    sky: "#6FA6E8"
+    warm_stone: "#D8C9B6"
+    brick_facade: "#9C6B57"
+    foliage: "#5B7E52"
+    sunlight_dapple: "#FFF3D6"
+
+lighting_variants:
+  morning: "Crisp golden low-angle sun casting long tree shadows across stone paving."
+  afternoon: "Warm clear sunlight filtering through leaves, dappled shadows, airy warmth."
+  evening: "Long amber sunset glow on glass lecture hall windows, cool violet shadows."
+  rainy: "Wet dark stone paving reflecting muted sky, umbrellas dotting the walkway."
+
+camera_positions:
+  establishing: "Wide low-angle quad shot showing tree canopy and glass-brick lecture hall."
+  medium: "Two-shot on the walkway as Adrian kneels to pick up Elena's dropped sketchbook."
+  closeup: "Tight shot on hands reaching for the linen-bound notebook, cutting to eyes."
