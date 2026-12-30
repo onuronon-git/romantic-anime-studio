@@ -1,0 +1,13 @@
+{
+  "tts_engine": "kokoro-onnx (Kokoro-82M, Apache-2.0)",
+  "voice": "af_heart",
+  "transcript": "If I don't say it now... maybe I never will.",
+  "sample_rate": 24000,
+  "duration_s": 12.0,
+  "speech_start_s": 2.6,
+  "clause1_end_s": 4.091,
+  "clause2_start_s": 4.811,
+  "speech_end_s": 6.426,
+  "rhubarb_version": "1.13.0",
+  "mouth_cue_count": 25
+}

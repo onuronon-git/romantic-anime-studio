@@ -1,0 +1,269 @@
+{
+  "canvas_w": 864,
+  "canvas_h": 1152,
+  "palette": {
+    "skin_base": [
+      253,
+      226,
+      204
+    ],
+    "skin_cheek": [
+      252,
+      218,
+      192
+    ],
+    "ink_dark": [
+      58,
+      40,
+      34
+    ],
+    "hair_mid": [
+      119,
+      83,
+      65
+    ],
+    "cardigan_base": [
+      240,
+      223,
+      201
+    ],
+    "blouse_base": [
+      249,
+      245,
+      234
+    ]
+  },
+  "parts": {
+    "hairclip": {
+      "file": "parts/hairclip.png",
+      "ox": 290,
+      "oy": 206,
+      "w": 48,
+      "h": 61
+    },
+    "face": {
+      "file": "parts/face.png",
+      "ox": 316,
+      "oy": 144,
+      "w": 233,
+      "h": 293
+    },
+    "ear_l": {
+      "file": "parts/ear_l.png",
+      "ox": 297,
+      "oy": 268,
+      "w": 62,
+      "h": 95
+    },
+    "ear_r": {
+      "file": "parts/ear_r.png",
+      "ox": 506,
+      "oy": 268,
+      "w": 63,
+      "h": 95
+    },
+    "neck": {
+      "file": "parts/neck.png",
+      "ox": 359,
+      "oy": 378,
+      "w": 147,
+      "h": 150
+    },
+    "eye_white_l": {
+      "file": "parts/eye_white_l.png",
+      "ox": 339,
+      "oy": 271,
+      "w": 68,
+      "h": 41
+    },
+    "eye_iris_l": {
+      "file": "parts/eye_iris_l.png",
+      "ox": 351,
+      "oy": 266,
+      "w": 50,
+      "h": 52
+    },
+    "eyelid_upper_l": {
+      "file": "parts/eyelid_upper_l.png",
+      "ox": 330,
+      "oy": 254,
+      "w": 79,
+      "h": 47
+    },
+    "eyelid_lower_l": {
+      "file": "parts/eyelid_lower_l.png",
+      "ox": 343,
+      "oy": 289,
+      "w": 59,
+      "h": 30
+    },
+    "eye_white_r": {
+      "file": "parts/eye_white_r.png",
+      "ox": 457,
+      "oy": 271,
+      "w": 68,
+      "h": 41
+    },
+    "eye_iris_r": {
+      "file": "parts/eye_iris_r.png",
+      "ox": 463,
+      "oy": 266,
+      "w": 50,
+      "h": 52
+    },
+    "eyelid_upper_r": {
+      "file": "parts/eyelid_upper_r.png",
+      "ox": 455,
+      "oy": 254,
+      "w": 79,
+      "h": 47
+    },
+    "eyelid_lower_r": {
+      "file": "parts/eyelid_lower_r.png",
+      "ox": 463,
+      "oy": 289,
+      "w": 58,
+      "h": 30
+    },
+    "brow_l": {
+      "file": "parts/brow_l.png",
+      "ox": 341,
+      "oy": 232,
+      "w": 72,
+      "h": 29
+    },
+    "brow_r": {
+      "file": "parts/brow_r.png",
+      "ox": 453,
+      "oy": 232,
+      "w": 72,
+      "h": 29
+    },
+    "nose": {
+      "file": "parts/nose.png",
+      "ox": 417,
+      "oy": 317,
+      "w": 24,
+      "h": 34
+    },
+    "mouth_closed": {
+      "file": "parts/mouth_closed.png",
+      "ox": 403,
+      "oy": 366,
+      "w": 60,
+      "h": 29
+    },
+    "mouth_rest_sad": {
+      "file": "parts/mouth_rest_sad.png",
+      "ox": 406,
+      "oy": 367,
+      "w": 54,
+      "h": 28
+    },
+    "mouth_smile_hesitant": {
+      "file": "parts/mouth_smile_hesitant.png",
+      "ox": 400,
+      "oy": 365,
+      "w": 66,
+      "h": 31
+    },
+    "mouth_AA": {
+      "file": "parts/mouth_AA.png",
+      "ox": 400,
+      "oy": 360,
+      "w": 64,
+      "h": 49
+    },
+    "mouth_EE": {
+      "file": "parts/mouth_EE.png",
+      "ox": 397,
+      "oy": 362,
+      "w": 70,
+      "h": 39
+    },
+    "mouth_OO": {
+      "file": "parts/mouth_OO.png",
+      "ox": 409,
+      "oy": 360,
+      "w": 46,
+      "h": 46
+    },
+    "mouth_FV": {
+      "file": "parts/mouth_FV.png",
+      "ox": 402,
+      "oy": 363,
+      "w": 62,
+      "h": 33
+    },
+    "mouth_L": {
+      "file": "parts/mouth_L.png",
+      "ox": 402,
+      "oy": 362,
+      "w": 60,
+      "h": 41
+    },
+    "hair_front": {
+      "file": "parts/hair_front.png",
+      "ox": 284,
+      "oy": 66,
+      "w": 301,
+      "h": 225
+    },
+    "hair_side_l": {
+      "file": "parts/hair_side_l.png",
+      "ox": 263,
+      "oy": 166,
+      "w": 123,
+      "h": 468
+    },
+    "hair_side_r": {
+      "file": "parts/hair_side_r.png",
+      "ox": 489,
+      "oy": 165,
+      "w": 111,
+      "h": 472
+    },
+    "hair_back": {
+      "file": "parts/hair_back.png",
+      "ox": 265,
+      "oy": 69,
+      "w": 334,
+      "h": 496
+    },
+    "torso_blouse": {
+      "file": "parts/torso_blouse.png",
+      "ox": 312,
+      "oy": 457,
+      "w": 242,
+      "h": 512
+    },
+    "cardigan": {
+      "file": "parts/cardigan.png",
+      "ox": 120,
+      "oy": 482,
+      "w": 532,
+      "h": 670
+    },
+    "arm_upper": {
+      "file": "parts/arm_upper.png",
+      "ox": 578,
+      "oy": 505,
+      "w": 135,
+      "h": 349
+    },
+    "arm_fore": {
+      "file": "parts/arm_fore.png",
+      "ox": 617,
+      "oy": 774,
+      "w": 125,
+      "h": 378
+    },
+    "hand": {
+      "file": "parts/hand.png",
+      "ox": 634,
+      "oy": 1113,
+      "w": 85,
+      "h": 119
+    }
+  }
+}
