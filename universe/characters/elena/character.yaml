@@ -12,7 +12,7 @@ identity:
     hex_base: "#5C3A29"
     hex_shadow: "#3B2318"
     hex_highlight: "#8A5B42"
-    style: "Long chestnut-brown hair with warm auburn undertones, layered shoulder-framing waves reaching mid-back, side-swept parted bangs, and a small brushed-gold crescent hairclip pinning a strand behind her right ear."
+    style: "Long chestnut-brown hair with warm auburn undertones, layered shoulder-framing waves reaching mid-back, side-swept parted bangs, and a slim rounded matte-gold barrette (capsule/oval with fully rounded ends, no points/horns) pinning side hair above/behind her right ear."
   eyes:
     color_name: warm_hazel
     hex_iris_outer: "#7A6840"
@@ -33,7 +33,7 @@ proportions:
   head_to_body_ratio: "1:7.5"
   shoulder_width: fixed
   eye_spacing: fixed
-  hands: "Anatomically correct 5-finger hands, verified left/right chirality."
+  hands: "Anatomically correct illustrated 5-finger hands (verified count, natural finger length ratios index<middle>ring>pinky, tapered tips, PIP/DIP/MCP knuckle creases, subtle nails, organic palm/thenar thumb anatomy, verified left/right chirality, cloth pinch deformation/shadow on contact). Mandatory 200% close-up QA every scene."
 
 wardrobe:
   default:
@@ -42,7 +42,7 @@ wardrobe:
     trousers: "Mid-wash vintage indigo straight-leg denim jeans (#466080) with narrow cognac leather belt."
     footwear: "Low-profile warm taupe leather loafers (#C9B9A6)."
     accessories:
-      - "Small brushed-gold crescent hairclip pinned behind right ear."
+      - "Slim rounded matte-gold barrette (capsule/oval shape, fully rounded ends, soft highlight + contact shadow, subtle clasp hint, hair strands overlapping lower edge) worn above/behind right ear following head curvature."
   rainy_variant:
     cardigan: "Default cream cardigan with darkened damp hem, carrying a translucent charcoal-trimmed umbrella."
     prop: "Linen-bound field sketchbook / handwritten envelope."
@@ -78,5 +78,5 @@ originality_provenance:
     resemblance_self_check_viewer_names_existing_character: "NO"
   design_decisions:
     - "Deliberately removed any ribbon bow from the blouse (diverging from reference board) and replaced it with vertical pin-tuck pleating + wooden-button rib-knit cardigan + cognac belt + taupe loafers."
-    - "Added a signature small brushed-gold crescent hairclip behind the right ear for unmistakable silhouette continuity."
+    - "Added a signature slim rounded matte-gold barrette (capsule/oval, fully rounded ends, no points) above/behind the right ear for natural silhouette continuity at close-up and turnaround angles."
     - "Olive-hazel outer iris blending to honey-amber inner ring gives distinctive warmth in close-ups without matching any known franchise character."

@@ -4,7 +4,8 @@
 - **Proportions:** Realistic anime-drama 1:7.5 head-to-body ratio. Never chibi or exaggerated cartoon ratios.
 - **Consistency Rule:** Face structure, eye shape/colour, hair silhouette, outfit details, and palette MUST remain locked across all turnaround angles, expressions, poses, and shots.
 - **Body-to-Head Match:** Limbs, neck, hands, and clothing must match the head's ink weight, cel-shading tone count, and colour temperature.
-- **Hand Anatomy:** Five fingers per hand, natural joint bends, correct left/right chirality (thumb orientation verified in every view).
+- **Hand Anatomy:** Five fingers per hand with illustrated proportions (natural length ratios: middle longest, index/ring balanced, pinky shorter, thumb integrated with thenar pad), organic taper, PIP/DIP/MCP knuckle creases, subtle nails, verified left/right chirality, and contact shadow/fabric deformation when touching cloth or props. Reusable transparent hand-pose library parts (`pinch_chest`, `relaxed`, `holding`, `reaching`) must pass 200% close-up QA on neutral and in-scene backgrounds.
+- **Signature Accessories (Elena Locked Design):** Elena wears a **slim rounded matte-gold barrette** (capsule/oval shape, fully rounded ends, NO points/horns/crescent) above/behind her right ear following head curvature and hair flow, layered over the main hair mass with a few hair strands overlapping its lower edge, soft highlight, contact shadow, and subtle thickness/clasp hint.
 - **Placeholder Policy:** Any procedural or rough stand-in art MUST be explicitly labelled `PLACEHOLDER` in filename, metadata, and reports.
 
 ## 2. Required Character Assets

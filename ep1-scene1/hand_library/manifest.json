@@ -1,0 +1,181 @@
+{
+  "standard": "Permanent Illustrated 5-Finger Hand Library v3 (natural 1:1 finger-to-palm proportions, clearly separated 4 fingers + anatomical thumb, contoured nails with specular gleam, anchored MCP/PIP/DIP knuckle shading & creases, sculpted palm planes, plus split-layer Adrian Polaroid grip)",
+  "parts": {
+    "elena_pinch_chest_left": {
+      "character": "elena",
+      "pose": "pinch_chest",
+      "side": "left",
+      "view": "dorsal_gentle_cloth_pinch_separated_fingers",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "left",
+      "wrist_anchor_local": [
+        101.0,
+        19.0
+      ],
+      "w": 171,
+      "h": 245,
+      "file": "hand_library/elena_pinch_chest_left.png"
+    },
+    "elena_relaxed_left": {
+      "character": "elena",
+      "pose": "relaxed",
+      "side": "left",
+      "view": "dorsal_relaxed_natural_proportions",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "left",
+      "wrist_anchor_local": [
+        97.0,
+        19.0
+      ],
+      "w": 168,
+      "h": 249,
+      "file": "hand_library/elena_relaxed_left.png"
+    },
+    "elena_holding_left": {
+      "character": "elena",
+      "pose": "holding",
+      "side": "left",
+      "view": "three_quarter_holding_natural_proportions",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "left",
+      "wrist_anchor_local": [
+        88.0,
+        19.0
+      ],
+      "w": 155,
+      "h": 233,
+      "file": "hand_library/elena_holding_left.png"
+    },
+    "elena_reaching_left": {
+      "character": "elena",
+      "pose": "reaching",
+      "side": "left",
+      "view": "dorsal_reaching_expressive_natural_splay",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "left",
+      "wrist_anchor_local": [
+        115.0,
+        19.0
+      ],
+      "w": 204,
+      "h": 247,
+      "file": "hand_library/elena_reaching_left.png"
+    },
+    "elena_holding_right": {
+      "character": "elena",
+      "pose": "holding",
+      "side": "right",
+      "view": "three_quarter_holding_natural_proportions",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "right",
+      "wrist_anchor_local": [
+        67.0,
+        19.0
+      ],
+      "w": 155,
+      "h": 233,
+      "file": "hand_library/elena_holding_right.png"
+    },
+    "adrian_pinch_chest_left": {
+      "character": "adrian",
+      "pose": "pinch_chest",
+      "side": "left",
+      "view": "dorsal_gentle_cloth_pinch_separated_fingers",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "left",
+      "wrist_anchor_local": [
+        110.0,
+        19.0
+      ],
+      "w": 186,
+      "h": 253,
+      "file": "hand_library/adrian_pinch_chest_left.png"
+    },
+    "adrian_relaxed_left": {
+      "character": "adrian",
+      "pose": "relaxed",
+      "side": "left",
+      "view": "dorsal_relaxed_natural_proportions",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "left",
+      "wrist_anchor_local": [
+        105.0,
+        19.0
+      ],
+      "w": 182,
+      "h": 256,
+      "file": "hand_library/adrian_relaxed_left.png"
+    },
+    "adrian_holding_left": {
+      "character": "adrian",
+      "pose": "holding",
+      "side": "left",
+      "view": "three_quarter_holding_natural_proportions",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "left",
+      "wrist_anchor_local": [
+        95.0,
+        19.0
+      ],
+      "w": 168,
+      "h": 239,
+      "file": "hand_library/adrian_holding_left.png"
+    },
+    "adrian_reaching_left": {
+      "character": "adrian",
+      "pose": "reaching",
+      "side": "left",
+      "view": "dorsal_reaching_expressive_natural_splay",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "left",
+      "wrist_anchor_local": [
+        125.0,
+        19.0
+      ],
+      "w": 222,
+      "h": 255,
+      "file": "hand_library/adrian_reaching_left.png"
+    },
+    "adrian_holding_right": {
+      "character": "adrian",
+      "pose": "holding",
+      "side": "right",
+      "view": "three_quarter_holding_natural_proportions",
+      "finger_count": 5,
+      "chirality_verified": true,
+      "thumb_side_viewer": "right",
+      "wrist_anchor_local": [
+        73.0,
+        19.0
+      ],
+      "w": 168,
+      "h": 239,
+      "file": "hand_library/adrian_holding_right.png"
+    },
+    "adrian_polaroid_grip_back": {
+      "character": "adrian",
+      "pose": "polaroid_grip_back",
+      "side": "left",
+      "file": "hand_library/adrian_polaroid_grip_back.png",
+      "w": 360,
+      "h": 360
+    },
+    "adrian_polaroid_grip_front": {
+      "character": "adrian",
+      "pose": "polaroid_grip_front",
+      "side": "left",
+      "file": "hand_library/adrian_polaroid_grip_front.png",
+      "w": 360,
+      "h": 360
+    }
+  }
+}

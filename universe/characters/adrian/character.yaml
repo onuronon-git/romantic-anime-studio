@@ -33,7 +33,7 @@ proportions:
   head_to_body_ratio: "1:7.5"
   shoulder_width: fixed
   eye_spacing: fixed
-  hands: "Anatomically correct 5-finger hands, verified left/right chirality."
+  hands: "Anatomically correct illustrated 5-finger male hands (verified count, natural length ratios index<middle>ring>pinky, slightly broader palm/knuckles than Elena, PIP/DIP/MCP creases, subtle nails, organic thumb/thenar anatomy, verified left/right chirality, prop contact shadows). Mandatory 200% close-up QA every scene."
 
 wardrobe:
   default:

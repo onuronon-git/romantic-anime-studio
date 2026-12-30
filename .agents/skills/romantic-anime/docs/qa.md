@@ -21,4 +21,7 @@ After any image or video render:
 1. Extract key frames (`ffmpeg -i <video> -vf fps=0.25 qc_frames/frame_%03d.png`) or open generated sheets directly.
 2. Inspect every frame with `read_file` at medium/high resolution.
 3. Check for: deformed hands, mismatched faces across shots, clipped text/subtitles, hard unblended composite edges, black/frozen frames, or audio/video duration mismatch (`ffprobe`).
-4. Log any known defects honestly in `production_docs/PHASE1_QA_REPORT.md` — never hide defects or label placeholders as final.
+4. **Mandatory Close-Up Anatomy & Accessory Checks (Every Scene, 200% Full-Res Crop):**
+   - **Finger-Anatomy Close-Up Check:** Inspect every visible hand at 200% crop — verify 5-finger count, natural length ratios & taper, subtle nails, PIP/DIP/MCP knuckle creases, palm/thumb integration, correct left/right chirality, and cloth-pinch or prop-hold contact shadow/deformation.
+   - **Elena Barrette Close-Up Check:** Inspect Elena's slim rounded matte-gold barrette at neutral and max head yaw (~32°) — verify capsule/oval silhouette with fully rounded ends (ZERO sharp points/horns), natural head curvature/hair-flow alignment, hair-strand overlap on lower edge, soft highlight + contact shadow, and zero crescent remnants in hair layers.
+5. Log any known defects honestly in `production_docs/PHASE1_QA_REPORT.md` — never hide defects or label placeholders as final.
