@@ -1,0 +1,326 @@
+{
+ "lessons": [
+  {
+   "id": "mouth-not-pasted",
+   "check": "mouth_blob",
+   "limit": 0.12,
+   "rule": "The mouth is drawn live in the face colours. Never paste a dark mouth over a finished portrait.",
+   "source": "Cosmos v10 video, second 9",
+   "date": "2026-12-22",
+   "topic": "engine2d",
+   "builtin": "drawn mouths are removed from the plates, the live mouth is the only one"
+  },
+  {
+   "id": "turn-without-jump",
+   "check": "turn_smooth",
+   "limit": 4.0,
+   "rule": "A head turn moves through every angle. Never switch from one drawing to the next.",
+   "source": "Cosmos v10 video, frames 360 to 378",
+   "date": "2026-12-22",
+   "topic": "engine2d",
+   "builtin": "ViewSet bends one drawing into the next"
+  },
+  {
+   "id": "elbow-one-piece",
+   "check": "elbow_clean",
+   "limit": 0.2,
+   "rule": "Creases start at the inner corner of the bend and never cross in the middle of the elbow.",
+   "source": "engine2d first pose sheet",
+   "date": "2026-12-22",
+   "topic": "engine2d",
+   "builtin": "sleeves are one tube"
+  },
+  {
+   "id": "background-reaches-edges",
+   "check": "picture_edges",
+   "limit": 0.35,
+   "rule": "Keep the camera inside the background picture for the whole move.",
+   "source": "engine2d Newton test, first framing of the wide shot",
+   "date": "2026-12-22",
+   "topic": "engine2d"
+  },
+  {
+   "id": "skin-not-burnt",
+   "check": "face_exposure",
+   "limit": 0.05,
+   "rule": "Strong light must keep the skin colour, never turn it into a flat bright patch.",
+   "source": "engine2d Newton test, first light setup",
+   "date": "2026-12-22",
+   "topic": "engine2d"
+  },
+  {
+   "id": "head-inside-frame",
+   "check": "head_in_frame",
+   "limit": 0.01,
+   "rule": "Leave air above the hair in close shots.",
+   "source": "engine2d Newton test, first close shot",
+   "date": "2026-12-22",
+   "topic": "engine2d"
+  },
+  {
+   "id": "fingers-move-direct",
+   "topic": "engine2d",
+   "check": "finger_detour",
+   "limit": 45.0,
+   "rule": "Write only the held hand shapes in handTrack. Fingers go straight from one shape to the next.",
+   "source": "Paran, Newton test 1, second 11 to 14.5",
+   "date": "2026-12-22",
+   "builtin": "Character.handTrack moves wrist angles and fingers straight between held shapes"
+  },
+  {
+   "id": "body-in-ratio",
+   "topic": "engine2d",
+   "check": "body_ratios",
+   "limit": 0.0,
+   "rule": "Every body part keeps its natural length against the others. Change character.json until proportions.py finds nothing wrong.",
+   "source": "Paran, Einstein with a long neck, 2026-12-22",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "natural-size-in-scene",
+   "topic": "engine2d",
+   "check": "size_in_scene",
+   "limit": 0.12,
+   "rule": "Name two objects of known size in the picture and take pxPerCm from E.floorScale at the place where the feet stand. Never choose the size by eye.",
+   "source": "Paran, size of people in a wide scene, 2026-12-22",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "feet-do-not-slide",
+   "topic": "engine2d",
+   "check": "feet_slide",
+   "limit": 1.0,
+   "rule": "A standing foot is nailed to the floor. Let E.actor walk; never move a character by shifting it, and never make steps longer than the legs reach.",
+   "source": "Stage 2, 2026-12-23",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "no-rest-between-drawings",
+   "topic": "engine2d",
+   "check": "view_rest",
+   "limit": 4.0,
+   "rule": "A head or body never rests at an angle where two drawings are mixed. E.actor moves such targets aside.",
+   "source": "Scene test, 2026-12-23",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "hand-moves-calmly",
+   "topic": "engine2d",
+   "check": "hand_step",
+   "limit": 0.35,
+   "rule": "Give a hand time: a gesture to the face needs about 0.9 seconds.",
+   "source": "Paran, hand fault in the Newton test; scene test 2026-12-23",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "far-arm-behind-legs",
+   "topic": "engine2d",
+   "check": "far_arm_order",
+   "limit": 0.0,
+   "rule": "The far arm hangs behind the legs, also below the coat.",
+   "source": "Paran, 2026-12-23: left hand came out on the right side",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "light-soft-on-face",
+   "topic": "light",
+   "check": "light_edge",
+   "limit": 0.34,
+   "rule": "Light on a face fades softly round its form. Never cut it off with a hard line.",
+   "source": "Paran, 2026-12-23: the lighting on face and body looked unnatural with a sharp edge",
+   "date": "2026-12-23",
+   "builtin": "stage.js lights each body part as a round shape (Character.volumes) with a soft edge"
+  },
+  {
+   "id": "calm-step-length",
+   "topic": "engine2d",
+   "check": "step_length",
+   "limit": 0.75,
+   "rule": "A calm step is at most three quarters of a leg long. More distance means more steps, not longer ones.",
+   "source": "Paran, 2026-12-23: legs are expanding too far",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "trunk-leans-forward",
+   "topic": "engine2d",
+   "check": "trunk_back",
+   "limit": 0.1,
+   "rule": "Who walks leans forward 4 to 8 degrees all the time. The upper body never tips back over a step.",
+   "source": "Paran, 2026-12-23: upper body moves backward while walking",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "head-stays-in-range",
+   "topic": "engine2d",
+   "check": "head_range",
+   "limit": 104.0,
+   "rule": "The head never turns past 100 degrees from the camera, because no back of a head is drawn. The eyes do the rest.",
+   "source": "Paran, 2026-12-23: head movement not good, neck broken in a turn",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "neck-keeps-its-size",
+   "topic": "engine2d",
+   "check": "neck_steady",
+   "limit": 1.0,
+   "rule": "The neck is one oval column measured from the front and the side drawing. Every drawing is fitted to it, so it never swells or jumps in a turn.",
+   "source": "Paran, 2026-12-23: the neck expands like a balloon during the head turn",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "fingers-stay-whole",
+   "topic": "engine2d",
+   "check": "grip_true",
+   "limit": 0.6,
+   "rule": "A hand closes round the real shape of a thing (E.gripFor) and the thing covers only what is behind it. Never draw a thing over or under a whole finger.",
+   "source": "Paran, picture of a cut finger on the apple, 2026-12-23 13:40",
+   "date": "2026-12-23",
+   "builtin": "hand.js: gripFor bends each finger until it touches; drawHand brings the parts before the thing back on top"
+  },
+  {
+   "id": "nobody-walks-through",
+   "topic": "engine2d",
+   "check": "own_place",
+   "limit": 5,
+   "rule": "Every person is a body with weight: passers-by see each other in time and step aside, actors go round furniture and people. Never give a person a path without the physics (core/physics.js).",
+   "source": "Paran, street film, 2026-12-23 15:03",
+   "date": "2026-12-23",
+   "builtin": "crowd.js plays the crowd in E.Sim, motion.js route() bends a walk round what stands in the way"
+  },
+  {
+   "id": "writing-large-enough",
+   "topic": "engine2d",
+   "check": "maths_readable",
+   "limit": 0.0,
+   "rule": "Writing on a board: the largest letter of every word at least 18 px high in 1080 px.",
+   "source": "checked-in-test-scene",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "nobody-hides-the-formula",
+   "topic": "engine2d",
+   "check": "maths_free",
+   "limit": 0.04,
+   "rule": "Nobody stands, points or holds an arm in front of the writing.",
+   "source": "checked-in-test-scene",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "finger-meets-target",
+   "topic": "engine2d",
+   "check": "points_true",
+   "limit": 8.0,
+   "rule": "A pointing finger shows exactly at its target, also when the target moves.",
+   "source": "checked-in-test-scene",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "board-writing-grows",
+   "topic": "engine2d",
+   "check": "maths_grows",
+   "limit": 0.0,
+   "rule": "Nothing on a board is suddenly there: write, draw, fade in or grow it.",
+   "source": "checked-in-test-scene",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "chalk-on-the-line",
+   "topic": "engine2d",
+   "check": "writes_true",
+   "limit": 3.0,
+   "rule": "The pen or the chalk is where the line grows: a person who writes stands within reach of the whole line.",
+   "source": "checked-in-test-scene",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "no-needless-turning",
+   "topic": "engine2d",
+   "check": "turns_needed",
+   "limit": 35.0,
+   "rule": "Nobody turns round without a reason: always the short way.",
+   "source": "Paran, 2026-12-25 17:27, first lesson preview: movements unnatural, turning round without a reason",
+   "date": "2026-12-25",
+   "builtin": "Actor.way takes the short side, near places are reached with steps to the side"
+  },
+  {
+   "id": "turn-while-walking",
+   "topic": "engine2d",
+   "check": "turns_walking",
+   "limit": 75.0,
+   "rule": "A turn belongs to the first and last steps of a walk, never on the spot before it.",
+   "source": "Paran, 2026-12-25 17:27, first lesson preview: movements unnatural, turning round without a reason",
+   "date": "2026-12-25",
+   "builtin": "Actor.walk plans both turns into the steps"
+  },
+  {
+   "id": "head-goes-first",
+   "topic": "engine2d",
+   "check": "head_first",
+   "limit": 4.0,
+   "rule": "Eyes and head go into a turn before the body, the feet come last.",
+   "source": "Paran, 2026-12-25 17:27, first lesson preview: movements unnatural, turning round without a reason",
+   "date": "2026-12-25",
+   "builtin": "Actor.aim looks .3 s ahead"
+  },
+  {
+   "id": "idle-arm-hangs-loose",
+   "topic": "engine2d",
+   "check": "arm_loose",
+   "limit": 1.5,
+   "rule": "An arm that only carries something small hangs loose at the side.",
+   "source": "Paran, 2026-12-25 17:27, first lesson preview: movements unnatural, turning round without a reason",
+   "date": "2026-12-25",
+   "builtin": "GESTURES.carry"
+  },
+  {
+   "id": "pen-rises-over-the-hand",
+   "topic": "engine2d",
+   "check": "pen_in_hand",
+   "limit": 2.0,
+   "rule": "A pen rests in the fork of thumb and index finger and rises over the hand.",
+   "source": "Paran, 2026-12-25 17:27, first lesson preview: movements unnatural, turning round without a reason",
+   "date": "2026-12-25",
+   "builtin": "E.penAxis follows the hand"
+  },
+  {
+   "id": "eyes-on-the-work",
+   "topic": "engine2d",
+   "check": "eyes_on_work",
+   "limit": 25.0,
+   "rule": "Who writes looks at the point of the pen or the chalk.",
+   "source": "Paran, 2026-12-25 18:16, second lesson preview: eyes not on the paper, out of the board",
+   "date": "2026-12-25",
+   "builtin": "write and chalk give the head the point itself (Actor.headAim)"
+  },
+  {
+   "id": "behind-stays-behind",
+   "topic": "engine2d",
+   "check": "stays_behind",
+   "limit": 1.0,
+   "rule": "What stands behind is painted first. A long thing (cart, horse, stall) has floor space, never one middle point.",
+   "source": "Paran, 2026-12-25 19:19: the horse car over Einstein's body",
+   "date": "2026-12-25",
+   "builtin": "inOrder in core/cinema.js sorts by floor space"
+  },
+  {
+   "id": "hands-hold-the-load",
+   "topic": "engine2d",
+   "check": "load_in_hands",
+   "limit": 2.0,
+   "rule": "A carried box moves with the chest and both hands lie on its sides until the moment it is let go (hold: 'name').",
+   "source": "Paran, 2026-12-25 19:19: the apple crate floats before the collision",
+   "date": "2026-12-25",
+   "builtin": "carryLoad in core/gait.js"
+  },
+  {
+   "id": "held-hands-touch",
+   "topic": "engine2d",
+   "check": "hands_meet",
+   "limit": 4.0,
+   "rule": "Two people hand in hand really touch, also while they start, walk in step and stop.",
+   "source": "engine check, 2026-12-25",
+   "date": "2026-12-25",
+   "builtin": "plan() corrects a holding arm five times a second"
+  }
+ ]
+}

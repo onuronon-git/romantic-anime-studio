@@ -1,0 +1,27 @@
+{
+ "set": { "image": "assets/background.jpg", "width": 1344, "floor": 690, "ground": [{ "y": 725, "px": 220, "cm": 76 }, { "y": 602, "px": 412, "cm": 205 }], "brightness": 1 },
+ "light": "candle",
+ "things": {
+  "apple": { "is": "apple", "at": [-12, 78.5, 8], "r": 4.2 },
+  "table": { "is": "table", "at": [-10, 0], "height": 74, "r": 26 },
+  "chair": { "is": "chair", "at": [-150, -8], "yaw": 60, "height": 46 }
+ },
+ "actors": {
+  "host": { "character": "clerk", "at": [-82, 12], "yaw": 60, "do": [
+    [0.0, "look", "apple"], [0.5, "pick", "apple"], [3.0, "look", "camera"], [4.9, "look", "apple"], [6.3, "look", "guest"], [6.3, "feel", "surprised"], [8.5, "feel", "neutral"],
+    [13.2, "nod", 1], [14.3, "feel", "happy"], [16.2, "look", "apple"], [18.2, "look", "guest"], [24.8, "look", "apple"], [26.6, "look", "guest"], [28.3, "sit", "chair"], [29.0, "look", "camera"], [32.2, "look", "guest"] ] },
+  "guest": { "character": "lady", "at": [300, 40], "yaw": -90, "do": [
+    [5.2, "walk", [92, 44]], ["after", "turn", -62], [5.2, "look", "host"], [9.0, "gesture", "explain", 1.4], [11.6, "gesture", "finger", 1.2], [17.6, "gesture", "think", 3.6], [23.2, "gesture", "both", 2.6], [22.8, "feel", "happy"], [31.8, "nod", 1] ] }
+ },
+ "voice": [],
+ "shots": [
+  { "id": "1 wide, apple", "from": 0, "on": "host", "size": "wide", "shift": [0.12, 0], "push": 0.93, "f": 5.6 },
+  { "id": "2 medium host", "from": 3.1, "on": "host", "size": "medium", "shift": [0.08, 0], "push": 0.92, "f": 2.8 },
+  { "id": "3 full, guest walks in", "from": 6.0, "on": [10, 80, 0], "size": 262, "shift": [0, 0], "shiftTo": [0.08, 0], "f": 5.6 },
+  { "id": "4 close guest", "from": 8.8, "on": "guest", "size": "bust", "shift": [-0.1, 0], "push": 0.9, "f": 2 },
+  { "id": "5 medium host", "from": 14.2, "on": "host", "size": "bust", "shift": [0.1, 0], "push": 0.92, "f": 2 },
+  { "id": "6 two people, focus moves", "from": 18.0, "on": "host+guest", "size": 150, "f": 1.2, "focus": [[18, "host"], [19.6, "host"], [20.6, "guest"]] },
+  { "id": "7 tight guest", "from": 22.7, "on": "guest", "size": "close", "shift": [-0.08, 0], "push": 0.9, "f": 1.8 },
+  { "id": "8 wide, host sits", "from": 28.2, "on": "host+guest", "size": 250, "follow": true, "push": 0.96, "f": 5.6 }
+ ]
+}

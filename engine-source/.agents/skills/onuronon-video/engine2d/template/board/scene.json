@@ -1,0 +1,13 @@
+{
+ "set": { "draw": "room", "time": "day", "weather": "clear" },
+ "duration": 15,
+ "things": { "board": { "is": "board", "at": [14, -46], "width": 190, "height": 88, "maths": "lesson.py", "start": 0.7 } },
+ "actors": { "teacher": { "character": "clerk", "at": [-127, 10], "yaw": 42, "do": [
+   [0, "look", "camera"], ["board:law-0.1", "look", "board:law"], [3.6, "point", "board:time2", 1.4],
+   ["board:grow-0.9", "point", "board:point", 3.9], ["after-0.5", "look", "camera"], ["after-0.5", "feel", "happy"] ] } },
+ "shots": [
+  { "id": "1 class", "from": 0, "on": [-24, 114, -20], "size": 190, "push": 0.94, "f": 16 },
+  { "id": "2 formula", "from": 3.3, "on": [-62, 146, -20], "size": 122, "push": 0.95, "f": 16 },
+  { "id": "3 curve", "from": 6.5, "on": [-16, 122, -20], "size": 178, "push": 0.92, "f": 16 }
+ ]
+}

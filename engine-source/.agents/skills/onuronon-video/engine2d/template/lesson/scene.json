@@ -1,0 +1,205 @@
+{
+ "set": {
+  "draw": "room",
+  "time": "day",
+  "weather": "clear"
+ },
+ "duration": 52,
+ "auto": true,
+ "things": {
+  "table": {
+   "is": "table",
+   "at": [
+    -172,
+    14
+   ],
+   "height": 78,
+   "r": 30
+  },
+  "note": {
+   "is": "paper",
+   "at": [
+    -166,
+    78.4,
+    16
+   ],
+   "r": 14,
+   "maths": "lesson.py",
+   "class": "Paper"
+  },
+  "quill": {
+   "is": "quill",
+   "at": [
+    -150,
+    78.6,
+    22
+   ],
+   "yaw": 40
+  },
+  "board": {
+   "is": "board",
+   "at": [
+    22,
+    -46
+   ],
+   "width": 186,
+   "height": 88,
+   "maths": "lesson.py",
+   "class": "Board",
+   "full": [
+    [
+     "board:grow-0.9",
+     "board:law+2.4"
+    ]
+   ]
+  },
+  "chalk": {
+   "is": "chalk",
+   "at": "board"
+  },
+  "idea": {
+   "is": "maths",
+   "at": [
+    214,
+    20
+   ],
+   "width": 66,
+   "height": 132,
+   "maths": "lesson.py",
+   "class": "Air",
+   "start": "board:law+9.6"
+  }
+ },
+ "actors": {
+  "teacher": {
+   "character": "clerk",
+   "at": [
+    -118,
+    22
+   ],
+   "yaw": -40,
+   "do": [
+    [
+     0.1,
+     "pick",
+     "quill"
+    ],
+    [
+     "after",
+     "write",
+     "note"
+    ],
+    [
+     "after",
+     "put",
+     "table"
+    ],
+    [
+     "after",
+     "pick",
+     "chalk"
+    ],
+    [
+     "after",
+     "write",
+     "board"
+    ],
+    [
+     "after",
+     "walk",
+     [
+      -94,
+      -19
+     ]
+    ],
+    [
+     "after",
+     "turn",
+     60
+    ],
+    [
+     "board:law+3.1",
+     "point",
+     "board:law",
+     2.8,
+     {
+      "move": "under"
+     }
+    ]
+   ]
+  },
+  "guest": {
+   "character": "lady",
+   "at": [
+    160,
+    14
+   ],
+   "yaw": -40,
+   "do": [
+    [
+     "board:law+8.6",
+     "turn",
+     35
+    ],
+    [
+     "idea:pen-0.6",
+     "look",
+     "idea:result"
+    ],
+    [
+     "idea:pen+1.6",
+     "feel",
+     "happy"
+    ],
+    [
+     "idea:pen+2.6",
+     "look",
+     "camera"
+    ]
+   ]
+  }
+ },
+ "shots": [
+  {
+   "from": 0,
+   "on": "teacher",
+   "size": 175,
+   "f": 16
+  },
+  {
+   "from": 3.2,
+   "on": "note",
+   "size": 34,
+   "angle": 62,
+   "turn": 90
+  },
+  {
+   "from": 8,
+   "on": [
+    -20,
+    112,
+    -10
+   ],
+   "size": 235,
+   "f": 16
+  },
+  {
+   "from": "board:law+3.2",
+   "on": "board",
+   "size": "board",
+   "glide": 2,
+   "f": 16
+  },
+  {
+   "from": "board:law+8.2",
+   "on": [
+    188,
+    140,
+    14
+   ],
+   "size": 120,
+   "glide": 2.6,
+   "f": 8
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "set": {
+  "draw": "room",
+  "time": "night",
+  "weather": "storm",
+  "strikes": [
+   2.9,
+   8.1
+  ]
+ },
+ "style": {
+  "drawings": 15
+ },
+ "actors": {
+  "lead": {
+   "character": "clerk",
+   "at": [
+    -190,
+    20
+   ],
+   "yaw": 70,
+   "do": [
+    [
+     0.3,
+     "walk",
+     [
+      -40,
+      20
+     ]
+    ],
+    [
+     "after-0.2",
+     "turn",
+     25
+    ],
+    [
+     "after-0.1",
+     "gesture",
+     "explain",
+     0.9
+    ],
+    [
+     4.2,
+     "look",
+     "camera"
+    ],
+    [
+     5.6,
+     "feel",
+     "determined"
+    ],
+    [
+     5.7,
+     "bang"
+    ],
+    [
+     7.4,
+     "look",
+     [
+      148,
+      110,
+      -96
+     ]
+    ],
+    [
+     7.5,
+     "feel",
+     "thinking"
+    ],
+    [
+     8.4,
+     "gesture",
+     "point",
+     0.8
+    ],
+    [
+     9.8,
+     "look",
+     "camera"
+    ]
+   ]
+  }
+ },
+ "voice": [],
+ "shots": [
+  {
+   "id": "wide",
+   "from": 0,
+   "on": [
+    -10,
+    125,
+    0
+   ],
+   "size": 285,
+   "push": 0.94
+  },
+  {
+   "id": "medium",
+   "from": 4.1,
+   "on": "lead",
+   "size": "medium",
+   "shift": [
+    0.1,
+    0
+   ]
+  },
+  {
+   "id": "close",
+   "from": 7.3,
+   "on": "lead",
+   "size": "bust",
+   "shift": [
+    0.12,
+    0
+   ]
+  }
+ ]
+}

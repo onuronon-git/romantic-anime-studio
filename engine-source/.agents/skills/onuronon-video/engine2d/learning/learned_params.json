@@ -1,0 +1,15 @@
+{
+ "speech": {
+  "gain": 1.0,
+  "floor": 0.05,
+  "lead": 0.0,
+  "window": 0.03
+ },
+ "look": {
+  "ambient": 1,
+  "key": 1,
+  "rim": 1,
+  "background": 0.6,
+  "vignette": 0.72
+ }
+}

@@ -1,0 +1,152 @@
+{"when": "2026-12-22T18:38:17", "event": "tune", "group": "speech", "start": {"gain": 1, "floor": 0.5, "lead": 0.02, "window": 0.055}, "best": {"gain": 0.9, "floor": 0.05, "lead": 0.08, "window": 0.1}, "search": [0.3581077911965016, 0.2117852833246985], "unseen": [0.33102759209875987, 0.25204555404513673], "tries": 24, "kept": true}
+{"when": "2026-12-22T18:38:56", "event": "tune", "group": "speech", "start": {"gain": 1, "floor": 0.5, "lead": 0.02, "window": 0.055}, "best": {"gain": 1.0, "floor": 0.05, "lead": 0.0, "window": 0.03}, "search": [0.5810023643740713, 0.44188169103419755], "unseen": [0.41965733320603427, 0.37503549446235157], "tries": 23, "kept": true}
+{"when": "2026-12-22T18:40:26", "event": "tune", "group": "look", "start": {"ambient": 1, "key": 1, "rim": 1, "background": 0.82, "vignette": 0.72}, "best": {"ambient": 1, "key": 1, "rim": 1, "background": 0.6, "vignette": 0.72}, "search": [0.6498634334781875, 0.4729921770696566], "unseen": [0.6156721459049972, 0.4258135588765538], "tries": 21, "kept": true}
+{"when": "2026-12-22T18:46:31", "event": "lesson", "id": "mouth-not-pasted", "rule": "The mouth is drawn live in the face colours. Never paste a dark mouth over a finished portrait.", "bad": 0.1787558396852717, "good": 0.00830188679245283}
+{"when": "2026-12-22T18:46:31", "event": "lesson", "id": "turn-without-jump", "rule": "A head turn moves through every angle. Never switch from one drawing to the next.", "bad": 10.321549415588379, "good": 2.354745388031006}
+{"when": "2026-12-22T18:46:32", "event": "lesson", "id": "elbow-one-piece", "rule": "Creases start at the inner corner of the bend and never cross in the middle of the elbow.", "bad": 0.375743162901308, "good": 0.1206896551724138}
+{"when": "2026-12-22T18:46:32", "event": "lesson", "id": "background-reaches-edges", "rule": "Keep the camera inside the background picture for the whole move.", "bad": 0.5953455226356287, "good": 0.0}
+{"when": "2026-12-22T18:46:32", "event": "lesson", "id": "skin-not-burnt", "rule": "Strong light must keep the skin colour, never turn it into a flat bright patch.", "bad": 0.7149205244227869, "good": 0.0}
+{"when": "2026-12-22T18:46:33", "event": "lesson", "id": "head-inside-frame", "rule": "Leave air above the hair in close shots.", "bad": 0.05038461538461538, "good": 0.0}
+{"when": "2026-12-22T18:46:33", "event": "lesson", "id": "hand-never-snaps", "rule": "When a hand changes from following the arm to its own direction, blend it in over at least 0.4 seconds.", "bad": 0.3969261957551201, "good": 0.14876779789128183}
+{"when": "2026-12-22T19:16:06", "event": "lesson", "id": "fingers-move-direct", "rule": "Write only the held hand shapes in handTrack. Fingers go straight from one shape to the next.", "bad": 279.55600000000004, "good": 2.842170943040401e-14}
+{"when": "2026-12-22T19:16:15", "event": "builtin", "id": "mouth-not-pasted", "how": "drawn mouths are removed from the plates, the live mouth is the only one"}
+{"when": "2026-12-22T19:16:15", "event": "builtin", "id": "turn-without-jump", "how": "ViewSet bends one drawing into the next"}
+{"when": "2026-12-22T19:16:15", "event": "builtin", "id": "elbow-one-piece", "how": "sleeves are one tube"}
+{"when": "2026-12-22T19:16:16", "event": "builtin", "id": "fingers-move-direct", "how": "Character.handTrack moves wrist angles and fingers straight between held shapes"}
+{"when": "2026-12-22T19:16:57", "event": "film", "project": "project", "first_check": true, "checks": 13, "faults": 0}
+{"when": "2026-12-22T19:17:38", "event": "film", "project": "project", "first_check": false, "checks": 13, "faults": 0}
+{"when": "2026-12-22T19:18:32", "event": "film", "project": "project", "first_check": false, "checks": 13, "faults": 0}
+{"when": "2026-12-22T21:00:34", "event": "film", "project": "project", "first_check": true, "checks": 13, "faults": 0}
+{"when": "2026-12-22T22:42:09", "event": "lesson", "id": "body-in-ratio", "rule": "Every body part keeps its natural length against the others. Change character.json until proportions.py finds nothing wrong.", "bad": 0.567, "good": 0.0}
+{"when": "2026-12-22T22:42:09", "event": "lesson", "id": "natural-size-in-scene", "rule": "Name two objects of known size in the picture and take pxPerCm from E.floorScale at the place where the feet stand. Never choose the size by eye.", "bad": 0.350134551502443, "good": 7.22160871646782e-05}
+{"when": "2026-12-22T22:42:49", "event": "film", "project": "project", "first_check": false, "checks": 15, "faults": 2}
+{"when": "2026-12-22T22:43:53", "event": "film", "project": "project", "first_check": false, "checks": 15, "faults": 1}
+{"when": "2026-12-22T22:46:27", "event": "film", "project": "project", "first_check": false, "checks": 15, "faults": 0}
+{"when": "2026-12-22T22:47:33", "event": "film", "project": "project", "first_check": false, "checks": 15, "faults": 0}
+{"when": "2026-12-22T23:12:29", "event": "film", "project": "project", "first_check": false, "checks": 15, "faults": 0}
+{"when": "2026-12-22T23:14:12", "event": "film", "project": "project", "first_check": false, "checks": 15, "faults": 0}
+{"when": "2026-12-22T23:35:22", "event": "film", "project": "project", "first_check": false, "checks": 15, "faults": 0}
+{"when": "2026-12-22T23:36:02", "event": "film", "project": "film", "first_check": true, "checks": 15, "faults": 4}
+{"when": "2026-12-22T23:37:44", "event": "film", "project": "project", "first_check": false, "checks": 16, "faults": 0}
+{"when": "2026-12-22T23:38:23", "event": "film", "project": "film", "first_check": false, "checks": 16, "faults": 1}
+{"when": "2026-12-22T23:39:57", "event": "film", "project": "film", "first_check": false, "checks": 16, "faults": 0}
+{"when": "2026-12-22T23:40:00", "event": "lesson", "id": "feet-do-not-slide", "rule": "A standing foot is nailed to the floor. Let E.actor walk; never move a character by shifting it, and never make steps longer than the legs reach.", "bad": 14.034, "good": 0.0}
+{"when": "2026-12-22T23:40:01", "event": "lesson", "id": "no-rest-between-drawings", "rule": "A head or body never rests at an angle where two drawings are mixed. E.actor moves such targets aside.", "bad": 139.0, "good": 1.0}
+{"when": "2026-12-22T23:40:01", "event": "lesson", "id": "hand-moves-calmly", "rule": "Give a hand time: a gesture to the face needs about 0.9 seconds.", "bad": 0.8566177677354119, "good": 0.3082920693109052}
+{"when": "2026-12-22T23:41:27", "event": "film", "project": "film", "first_check": false, "checks": 16, "faults": 0}
+{"when": "2026-12-22T23:42:46", "event": "film", "project": "filmt", "first_check": true, "checks": 16, "faults": 0}
+{"when": "2026-12-22T23:43:34", "event": "film", "project": "project", "first_check": false, "checks": 16, "faults": 0}
+{"when": "2026-12-22T23:44:00", "event": "film", "project": "t1", "first_check": true, "checks": 15, "faults": 0}
+{"when": "2026-12-22T23:45:30", "event": "film", "project": "newton-einstein-engine2d", "first_check": true, "checks": 16, "faults": 0}
+{"when": "2026-12-22T23:58:05", "event": "lesson", "id": "far-arm-behind-legs", "rule": "The far arm hangs behind the legs, also below the coat.", "bad": 0.8272058823529411, "good": 0.0}
+{"when": "2026-12-22T23:59:18", "event": "film", "project": "project", "first_check": false, "checks": 17, "faults": 0}
+{"when": "2026-12-22T23:59:56", "event": "film", "project": "filmt", "first_check": false, "checks": 17, "faults": 0}
+{"when": "2026-12-23T00:00:00", "event": "film", "project": "film", "first_check": false, "checks": 17, "faults": 0}
+{"when": "2026-12-23T00:33:34", "event": "film", "project": "film", "first_check": false, "checks": 17, "faults": 0}
+{"when": "2026-12-23T00:51:16", "event": "film", "project": "film", "first_check": false, "checks": 17, "faults": 0}
+{"when": "2026-12-23T10:40:24", "event": "film", "project": "act", "first_check": true, "checks": 16, "faults": 5}
+{"when": "2026-12-23T10:42:49", "event": "film", "project": "film", "first_check": false, "checks": 17, "faults": 1}
+{"when": "2026-12-23T10:44:45", "event": "film", "project": "film", "first_check": false, "checks": 17, "faults": 0}
+{"when": "2026-12-23T10:45:56", "event": "film", "project": "act", "first_check": false, "checks": 16, "faults": 3}
+{"when": "2026-12-23T10:47:53", "event": "film", "project": "act", "first_check": false, "checks": 16, "faults": 2}
+{"when": "2026-12-23T10:49:23", "event": "film", "project": "act", "first_check": false, "checks": 16, "faults": 0}
+{"when": "2026-12-23T10:58:13", "event": "lesson", "id": "light-soft-on-face", "rule": "Light on a face fades softly round its form. Never cut it off with a hard line.", "bad": 0.5447075366973877, "good": 0.2365848869085312}
+{"when": "2026-12-23T10:58:23", "event": "builtin", "id": "light-soft-on-face", "how": "stage.js lights each body part as a round shape (Character.volumes) with a soft edge"}
+{"when": "2026-12-23T11:33:10", "event": "lesson", "id": "calm-step-length", "rule": "A calm step is at most three quarters of a leg long. More distance means more steps, not longer ones.", "bad": 0.8803444444444444, "good": 0.5534444444444445}
+{"when": "2026-12-23T11:33:10", "event": "lesson", "id": "trunk-leans-forward", "rule": "Who walks leans forward 4 to 8 degrees all the time. The upper body never tips back over a step.", "bad": 0.46099999999999985, "good": 0.0}
+{"when": "2026-12-23T11:33:11", "event": "lesson", "id": "head-stays-in-range", "rule": "The head never turns past 100 degrees from the camera, because no back of a head is drawn. The eyes do the rest.", "bad": 104.026, "good": 99.862}
+{"when": "2026-12-23T11:52:39", "event": "lesson", "id": "neck-keeps-its-size", "rule": "The neck is one oval column measured from the front and the side drawing. Every drawing is fitted to it, so it never swells or jumps in a turn.", "bad": 5.504466572503973, "good": 0.23683130085654192}
+{"when": "2026-12-23T12:09:23", "event": "film", "project": "duo", "first_check": true, "checks": 24, "faults": 1}
+{"when": "2026-12-23T12:18:17", "event": "film", "project": "act", "first_check": false, "checks": 23, "faults": 0}
+{"when": "2026-12-23T12:18:19", "event": "film", "project": "act2", "first_check": true, "checks": 23, "faults": 0}
+{"when": "2026-12-23T12:20:13", "event": "film", "project": "film", "first_check": false, "checks": 23, "faults": 0}
+{"when": "2026-12-23T12:21:24", "event": "film", "project": "filmt", "first_check": false, "checks": 23, "faults": 0}
+{"when": "2026-12-23T12:21:30", "event": "film", "project": "duo", "first_check": false, "checks": 24, "faults": 1}
+{"when": "2026-12-23T12:23:42", "event": "film", "project": "b", "first_check": true, "checks": 24, "faults": 1}
+{"when": "2026-12-23T12:25:40", "event": "film", "project": "c", "first_check": true, "checks": 24, "faults": 1}
+{"when": "2026-12-23T12:25:51", "event": "film", "project": "duo", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T12:28:55", "event": "film", "project": "c", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T12:30:50", "event": "film", "project": "film", "first_check": false, "checks": 23, "faults": 0}
+{"when": "2026-12-23T12:31:57", "event": "film", "project": "duo", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T12:33:43", "event": "film", "project": "filmt", "first_check": false, "checks": 23, "faults": 0}
+{"when": "2026-12-23T12:33:53", "event": "film", "project": "act", "first_check": false, "checks": 23, "faults": 0}
+{"when": "2026-12-23T12:52:52", "event": "lesson", "id": "fingers-stay-whole", "rule": "A hand closes round the real shape of a thing (E.gripFor) and the thing covers only what is behind it. Never draw a thing over or under a whole finger.", "bad": 1.36, "good": 0.27}
+{"when": "2026-12-23T12:52:52", "event": "builtin", "id": "fingers-stay-whole", "how": "hand.js: gripFor bends each finger until it touches; drawHand brings the parts before the thing back on top"}
+{"when": "2026-12-23T12:54:02", "event": "film", "project": "act", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T12:54:45", "event": "film", "project": "obj", "first_check": true, "checks": 24, "faults": 4}
+{"when": "2026-12-23T12:55:13", "event": "film", "project": "act2", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T12:56:27", "event": "film", "project": "film", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T12:57:21", "event": "film", "project": "obj", "first_check": false, "checks": 24, "faults": 2}
+{"when": "2026-12-23T12:57:53", "event": "film", "project": "duo", "first_check": false, "checks": 25, "faults": 1}
+{"when": "2026-12-23T13:00:04", "event": "film", "project": "obj", "first_check": false, "checks": 24, "faults": 1}
+{"when": "2026-12-23T13:00:45", "event": "film", "project": "duo", "first_check": false, "checks": 25, "faults": 0}
+{"when": "2026-12-23T13:32:00", "event": "film", "project": "obj", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T13:32:46", "event": "film", "project": "duo", "first_check": false, "checks": 25, "faults": 0}
+{"when": "2026-12-23T13:33:17", "event": "film", "project": "act2", "first_check": false, "checks": 24, "faults": 1}
+{"when": "2026-12-23T13:34:03", "event": "film", "project": "act", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T13:35:19", "event": "film", "project": "film", "first_check": false, "checks": 24, "faults": 1}
+{"when": "2026-12-23T13:35:48", "event": "film", "project": "town", "first_check": true, "checks": 25, "faults": 1}
+{"when": "2026-12-23T13:37:11", "event": "film", "project": "film", "first_check": false, "checks": 24, "faults": 1}
+{"when": "2026-12-23T13:37:19", "event": "film", "project": "act2", "first_check": false, "checks": 24, "faults": 1}
+{"when": "2026-12-23T13:39:00", "event": "film", "project": "film", "first_check": false, "checks": 24, "faults": 1}
+{"when": "2026-12-23T13:39:08", "event": "film", "project": "act2", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T13:41:35", "event": "film", "project": "duo", "first_check": false, "checks": 25, "faults": 0}
+{"when": "2026-12-23T13:42:03", "event": "film", "project": "clip", "first_check": true, "checks": 25, "faults": 0}
+{"when": "2026-12-23T13:43:17", "event": "film", "project": "act", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T13:45:39", "event": "film", "project": "film", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T13:47:42", "event": "film", "project": "clip", "first_check": false, "checks": 25, "faults": 0}
+{"when": "2026-12-23T13:49:09", "event": "film", "project": "act2", "first_check": false, "checks": 24, "faults": 0}
+{"when": "2026-12-23T15:04:41", "event": "film", "project": "obj", "first_check": false, "checks": 25, "faults": 0}
+{"when": "2026-12-23T15:06:32", "event": "film", "project": "act2", "first_check": false, "checks": 25, "faults": 0}
+{"when": "2026-12-23T15:07:09", "event": "film", "project": "clip", "first_check": false, "checks": 26, "faults": 0}
+{"when": "2026-12-23T15:08:50", "event": "film", "project": "film", "first_check": false, "checks": 25, "faults": 0}
+{"when": "2026-12-23T15:10:11", "event": "film", "project": "duo", "first_check": false, "checks": 26, "faults": 0}
+{"when": "2026-12-23T15:45:10", "event": "film", "project": "g1", "first_check": true, "checks": 26, "faults": 2}
+{"when": "2026-12-23T15:49:04", "event": "film", "project": "g1", "first_check": false, "checks": 26, "faults": 1}
+{"when": "2026-12-23T15:51:20", "event": "film", "project": "g1", "first_check": false, "checks": 26, "faults": 1}
+{"when": "2026-12-23T15:56:06", "event": "film", "project": "g1", "first_check": false, "checks": 26, "faults": 0}
+{"when": "2026-12-25T15:13:38", "event": "lesson", "id": "writing-large-enough", "rule": "Writing on a board: the largest letter of every word at least 18 px high in 1080 px.", "bad": 7.2330000000000005, "good": 0.0}
+{"when": "2026-12-25T15:13:39", "event": "lesson", "id": "nobody-hides-the-formula", "rule": "Nobody stands, points or holds an arm in front of the writing.", "bad": 0.125, "good": 0.0}
+{"when": "2026-12-25T15:13:39", "event": "lesson", "id": "finger-meets-target", "rule": "A pointing finger shows exactly at its target, also when the target moves.", "bad": 23.595, "good": 2.379}
+{"when": "2026-12-25T15:13:39", "event": "lesson", "id": "board-writing-grows", "rule": "Nothing on a board is suddenly there: write, draw, fade in or grow it.", "bad": 1.0, "good": 0.0}
+{"when": "2026-12-25T15:16:28", "event": "film", "project": "scene", "first_check": true, "checks": 29, "faults": 1}
+{"when": "2026-12-25T15:19:50", "event": "film", "project": "scene", "first_check": false, "checks": 29, "faults": 0}
+{"when": "2026-12-25T15:43:37", "event": "film", "project": "all", "first_check": true, "checks": 30, "faults": 0}
+{"when": "2026-12-25T15:47:15", "event": "film", "project": "ln_good", "first_check": true, "checks": 30, "faults": 0}
+{"when": "2026-12-25T15:48:19", "event": "film", "project": "ln_bad", "first_check": true, "checks": 30, "faults": 1}
+{"when": "2026-12-25T15:49:07", "event": "lesson", "id": "chalk-on-the-line", "rule": "The pen or the chalk is where the line grows: a person who writes stands within reach of the whole line.", "bad": 31.077, "good": 2.179}
+{"when": "2026-12-25T16:13:05", "event": "film", "project": "all", "first_check": false, "checks": 30, "faults": 0}
+{"when": "2026-12-25T16:43:50", "event": "film", "project": "all", "first_check": false, "checks": 30, "faults": 2}
+{"when": "2026-12-25T16:48:32", "event": "film", "project": "w0", "first_check": true, "checks": 36, "faults": 0}
+{"when": "2026-12-25T16:51:07", "event": "film", "project": "all", "first_check": false, "checks": 36, "faults": 1}
+{"when": "2026-12-25T16:53:34", "event": "film", "project": "all", "first_check": false, "checks": 36, "faults": 0}
+{"when": "2026-12-25T16:53:35", "event": "film", "project": "talk", "first_check": true, "checks": 37, "faults": 0}
+{"when": "2026-12-25T16:56:41", "event": "lesson", "id": "no-needless-turning", "rule": "Nobody turns round without a reason: always the short way.", "bad": 60.607, "good": 0.0}
+{"when": "2026-12-25T16:56:41", "event": "builtin", "id": "no-needless-turning", "how": "Actor.way takes the short side, near places are reached with steps to the side"}
+{"when": "2026-12-25T16:56:42", "event": "lesson", "id": "turn-while-walking", "rule": "A turn belongs to the first and last steps of a walk, never on the spot before it.", "bad": 148.095, "good": 63.798}
+{"when": "2026-12-25T16:56:42", "event": "builtin", "id": "turn-while-walking", "how": "Actor.walk plans both turns into the steps"}
+{"when": "2026-12-25T16:56:43", "event": "lesson", "id": "head-goes-first", "rule": "Eyes and head go into a turn before the body, the feet come last.", "bad": 4.094, "good": 0.0}
+{"when": "2026-12-25T16:56:43", "event": "builtin", "id": "head-goes-first", "how": "Actor.aim looks .3 s ahead"}
+{"when": "2026-12-25T16:56:44", "event": "lesson", "id": "idle-arm-hangs-loose", "rule": "An arm that only carries something small hangs loose at the side.", "bad": 27.25, "good": 0.0}
+{"when": "2026-12-25T16:56:44", "event": "builtin", "id": "idle-arm-hangs-loose", "how": "GESTURES.carry"}
+{"when": "2026-12-25T16:56:45", "event": "lesson", "id": "pen-rises-over-the-hand", "rule": "A pen rests in the fork of thumb and index finger and rises over the hand.", "bad": 7.072, "good": 0.398}
+{"when": "2026-12-25T16:56:45", "event": "builtin", "id": "pen-rises-over-the-hand", "how": "E.penAxis follows the hand"}
+{"when": "2026-12-25T17:22:59", "event": "film", "project": "all", "first_check": false, "checks": 37, "faults": 1}
+{"when": "2026-12-25T17:25:40", "event": "film", "project": "all", "first_check": false, "checks": 37, "faults": 0}
+{"when": "2026-12-25T17:29:00", "event": "lesson", "id": "eyes-on-the-work", "rule": "Who writes looks at the point of the pen or the chalk.", "bad": 90.938, "good": 15.202}
+{"when": "2026-12-25T17:29:00", "event": "builtin", "id": "eyes-on-the-work", "how": "write and chalk give the head the point itself (Actor.headAim)"}
+{"when": "2026-12-25T17:33:43", "event": "film", "project": "all", "first_check": false, "checks": 37, "faults": 0}
+{"when": "2026-12-25T17:53:59", "event": "film", "project": "all", "first_check": false, "checks": 37, "faults": 0}
+{"when": "2026-12-25T18:00:30", "event": "film", "project": "all", "first_check": false, "checks": 37, "faults": 0}
+{"when": "2026-12-25T18:39:33", "event": "film", "project": "wi", "first_check": true, "checks": 37, "faults": 1}
+{"when": "2026-12-25T19:45:31", "event": "lesson", "id": "behind-stays-behind", "rule": "What stands behind is painted first. A long thing (cart, horse, stall) has floor space, never one middle point.", "bad": 31.066, "good": 0.0}
+{"when": "2026-12-25T19:45:31", "event": "lesson", "id": "hands-hold-the-load", "rule": "A carried box moves with the chest and both hands lie on its sides until the moment it is let go (hold: 'name').", "bad": 5.838, "good": 1.105}
+{"when": "2026-12-25T19:45:31", "event": "lesson", "id": "held-hands-touch", "rule": "Two people hand in hand really touch, also while they start, walk in step and stop.", "bad": 7.207, "good": 2.481}
+{"when": "2026-12-25T19:45:37", "event": "builtin", "id": "behind-stays-behind", "how": "inOrder in core/cinema.js sorts by floor space"}
+{"when": "2026-12-25T19:45:37", "event": "builtin", "id": "hands-hold-the-load", "how": "carryLoad in core/gait.js"}
+{"when": "2026-12-25T19:45:38", "event": "builtin", "id": "held-hands-touch", "how": "plan() corrects a holding arm five times a second"}
+{"when": "2026-12-25T19:46:46", "event": "film", "project": "wi", "first_check": false, "checks": 40, "faults": 0}
+{"when": "2026-12-25T19:47:28", "event": "film", "project": "sp", "first_check": true, "checks": 30, "faults": 0}
+{"when": "2026-12-25T19:52:18", "event": "film", "project": "pv3", "first_check": true, "checks": 30, "faults": 1}
+{"when": "2026-12-25T20:01:58", "event": "film", "project": "pv3", "first_check": false, "checks": 30, "faults": 0}
+{"when": "2026-12-25T20:02:36", "event": "film", "project": "wi", "first_check": false, "checks": 40, "faults": 0}
