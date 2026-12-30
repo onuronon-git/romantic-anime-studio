@@ -1,0 +1,125 @@
+{
+ "checked": "2026-12-24",
+ "note": "Written with care from the licence texts, but this is not legal advice. Licences of websites change: read them again before a large release.",
+ "licences": [
+  {"name": "CC0 1.0", "match": ["CC0", "CC 0"], "ok": true, "credit": false, "youtube": true, "facebook": true, "url": "https://creativecommons.org/publicdomain/zero/1.0/", "may": "Use, change and publish it, also in films that earn money. No permission and no credit needed.", "must_not": "Do not claim that the author supports your film. Trademarks and the rights of people who can be recognised are not covered."},
+  {"name": "Public domain", "match": ["PUBLIC DOMAIN", "PD"], "ok": true, "credit": false, "youtube": true, "facebook": true, "may": "Free for every use.", "must_not": "Check that the recording itself is free, not only the old music in it: a new recording of Bach has its own rights."},
+  {"name": "NASA material", "match": ["NASA"], "ok": true, "credit": true, "youtube": true, "facebook": true, "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/", "may": "NASA pictures, films and sounds are generally not protected by copyright in the USA, also for films that earn money. Name NASA as the source.", "must_not": "Do not let it look as if NASA supports the film, and do not use the NASA logo as decoration. Material of others inside NASA pages (it says so in the description) is not free. Astronauts who can be recognised must not advertise anything."},
+  {"name": "Pixabay Content License", "match": ["PIXABAY"], "ok": true, "credit": false, "youtube": true, "facebook": true, "url": "https://pixabay.com/service/license-summary/", "may": "Use and change it in films that earn money. No credit needed.", "must_not": "Never pass the file on by itself. Brands, logos and people who can be recognised must not appear in a way that hurts them or suggests that they support something."},
+  {"name": "Pexels License", "match": ["PEXELS"], "ok": true, "credit": false, "youtube": true, "facebook": true, "url": "https://www.pexels.com/license/", "may": "Use and change it in films that earn money. No credit needed.", "must_not": "Never sell the unchanged file. People who can be recognised must not appear in a bad light, and nothing may suggest that they or a brand support the film."},
+  {"name": "Own work", "match": ["OWN"], "ok": true, "credit": false, "youtube": true, "facebook": true, "may": "Your own recording, or made by this engine.", "must_not": "Other people whose voice is heard must have agreed."},
+  {"name": "Bought or written permission", "match": ["LICENSED"], "ok": true, "credit": false, "proof": true, "youtube": true, "facebook": true, "may": "What your contract or receipt says.", "must_not": "Keep the receipt. Write where it is in the field \"proof\"."},
+  {"name": "CC BY", "match": ["CC BY 4", "CC BY 3", "CC BY 2", "CC BY 1", "CC BY"], "ok": true, "credit": true, "youtube": true, "facebook": true, "url": "https://creativecommons.org/licenses/by/4.0/", "may": "Use, change and publish it, also in films that earn money.", "must_not": "The credit is a duty: title, author, link, licence and \"changed\" if you changed it. Without it the right to use it ends."},
+  {"name": "YouTube Audio Library", "match": ["YOUTUBE AUDIO LIBRARY"], "ok": true, "credit": false, "youtube": true, "facebook": false, "url": "https://support.google.com/youtube/answer/3376882", "may": "Use it in films on YouTube that earn money. Tracks marked with a CC sign need the credit that YouTube shows.", "must_not": "YouTube promises nothing for Facebook or other places."},
+  {"name": "Sonniss GDC sounds", "match": ["SONNISS"], "ok": true, "credit": false, "youtube": true, "facebook": true, "url": "https://sonniss.com/gdc-bundle-license/", "may": "Use it in films that earn money, no credit needed.", "must_not": "Never pass the sounds on as sounds, never use them to train AI. Not part of this library."},
+  {"name": "MiniMax voice, paid plan", "match": ["MINIMAX PAID"], "ok": true, "credit": false, "proof": true, "youtube": true, "facebook": true, "url": "https://www.minimax.io/audio/doc/terms-of-service.html", "may": "Commercial use comes with a paid plan. Write plan and date in the field \"proof\".", "must_not": "The general terms say \"personal, non-commercial use only\". A voice made with the free plan must not be used in a film that earns money. A copied voice needs the consent of the person."},
+  {"name": "Cloned voice (narrator of this engine)", "match": ["CLONED VOICE"], "ok": true, "credit": true, "proof": true, "youtube": true, "facebook": true, "url": "https://huggingface.co/maya-research/maya2-native", "may": "The tool Maya 2 Native is Apache 2.0, also for films that earn money. \"proof\" says whose voice it is and where the permission is.", "must_not": "Only your own voice, or a written permission for commercial AI use. The makers ask you to tell listeners that the voice is synthetic: paste the credit. YouTube asks for no AI label when you clone your own voice; another person's voice can need one. In the European Union a cloned voice that sounds real can need a clear notice at the beginning"},
+  {"name": "CC BY-SA (share alike)", "match": ["CC BY-SA", "CC BY SA"], "ok": false, "credit": true, "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en", "why": "sound that runs in time with a picture makes the film an adaptation, so the whole film would have to be given away under the same licence"},
+  {"name": "CC BY-ND (no changes)", "match": ["CC BY-ND", "CC BY ND", "CC BY-NC-ND"], "ok": false, "url": "https://creativecommons.org/licenses/by-nd/4.0/legalcode.en", "why": "using it in time with a picture counts as a change, and changes may not be published"},
+  {"name": "Any NC licence (not commercial)", "match": ["CC BY-NC", "CC-NC", "NONCOMMERCIAL", "NON-COMMERCIAL"], "ok": false, "why": "it forbids use that earns money, also through advertising"},
+  {"name": "MiniMax voice, free plan", "match": ["MINIMAX"], "ok": false, "url": "https://www.minimax.io/audio/doc/terms-of-service.html", "why": "the terms of the service say personal, non-commercial use only; make it again with a paid plan, then write MINIMAX PAID and the proof"},
+  {"name": "Edge read-aloud voices (edge-tts)", "match": ["EDGE", "MICROSOFT EDGE"], "ok": false, "url": "https://learn.microsoft.com/en-us/answers/questions/2088770/are-opensource-edge-tts-free-for-commercial-use", "why": "using them without an Azure Speech account may break the terms of Microsoft; the same voices are cleared through a paid Azure account (then write LICENSED and the proof)"},
+  {"name": "MIT", "match": ["MIT", "ISC"], "ok": true, "credit": false, "youtube": true, "facebook": true, "url": "https://opensource.org/license/mit", "may": "Icons and drawings under MIT: use, change and publish them, also in films that earn money.", "must_not": "The licence text goes along only when the files themselves are given away, not with a film."},
+  {"name": "Apache 2.0", "match": ["APACHE"], "ok": true, "credit": false, "youtube": true, "facebook": true, "url": "https://www.apache.org/licenses/LICENSE-2.0", "may": "Icons and drawings under Apache 2.0: use, change and publish them, also in films that earn money.", "must_not": "Trademarks (names and signs of companies) are not covered."}
+ ],
+ "voices": [
+ {
+  "voice": "Your own recorded voice",
+  "use": "yes",
+  "write": "OWN",
+  "note": "The safest choice, also in Bengali"
+ },
+ {
+  "voice": "Your cloned voice (`speak.py`, Maya 2 Native), Bengali and English",
+  "use": "yes, with permission",
+  "write": "CLONED VOICE",
+  "note": "Free. Rules: https://support.google.com/youtube/answer/14328491 (YouTube), https://artificialintelligenceact.eu/transparency-rules-article-50/ (EU). Written into sound.json by itself, with the proof from Voices/NAME/voice.json",
+  "url": "https://huggingface.co/maya-research/maya2-native"
+ },
+ {
+  "voice": "Piper en_US-ljspeech",
+  "use": "yes",
+  "write": "Public domain",
+  "note": "Free, English, runs on the computer. Trained from the beginning on public domain recordings",
+  "url": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models"
+ },
+ {
+  "voice": "MiniMax (also the file in Voice_Sub_titles)",
+  "use": "only paid plan",
+  "write": "MINIMAX PAID",
+  "note": "Check with which plan the file was made. Free plan: not for a channel that earns money",
+  "url": "https://www.minimax.io/audio/doc/terms-of-service.html"
+ },
+ {
+  "voice": "Azure Speech (same voices as Edge, Bengali too)",
+  "use": "yes, with an Azure account",
+  "write": "LICENSED",
+  "note": "Costs money after a free monthly amount. Read the current terms when you open the account",
+  "url": "https://learn.microsoft.com/en-us/answers/questions/2088770/are-opensource-edge-tts-free-for-commercial-use"
+ },
+ {
+  "voice": "edge-tts (Andrew, Brian, Ryan, Pradeep, Nabanita)",
+  "use": "test only",
+  "write": "EDGE",
+  "note": "Good for timing a draft. Replace before publishing"
+ },
+ {
+  "voice": "Piper en_GB-alan",
+  "use": "no",
+  "write": "",
+  "note": "Its model card keeps all rights. It is in some old demo films: do not publish those on a channel that earns money"
+ },
+ {
+  "voice": "Piper en_US-joe, en_US-lessac, en_US-ryan",
+  "use": "no",
+  "write": "",
+  "note": "Joe is built on the Lessac voice, whose licence forbids commercial use. Avoid every voice that was fine-tuned from Lessac"
+ },
+ {
+  "voice": "Kokoro (skill onetake)",
+  "use": "model yes, skill no",
+  "write": "",
+  "note": "The model is Apache 2.0, but the skill onetake is free for noncommercial use only. No Bengali"
+ }
+],
+ "sources": [
+ {
+  "source": "Library of this engine",
+  "use": "yes",
+  "note": "Every recording is CC0. Author and link of each one are in the list below"
+ },
+ {
+  "source": "Music of this engine",
+  "use": "yes",
+  "note": "Written by rules in composer.py, played with CC0 instruments. No AI music, nobody else has rights in it"
+ },
+ {
+  "source": "Calculated sounds (way B)",
+  "use": "yes",
+  "note": "Only formulas, no recording at all"
+ },
+ {
+  "source": "YouTube Audio Library",
+  "use": "YouTube only",
+  "note": "Good for YouTube. For a film that also goes to Facebook use the music of this engine",
+  "url": "https://support.google.com/youtube/answer/3376882"
+ },
+ {
+  "source": "Freesound.org, by hand",
+  "use": "look at each sound",
+  "note": "CC0: free. CC BY: with credit. CC BY-NC: no. The automatic interface of the site is free only for non-commercial use, so this engine does not use it",
+  "url": "https://freesound.org/help/faq/"
+ },
+ {
+  "source": "Sonniss GDC packs",
+  "use": "yes, with care",
+  "note": "Allowed in films, never pass the files on, strict words about AI. Not used here",
+  "url": "https://sonniss.com/gdc-bundle-license/"
+ },
+ {
+  "source": "Songs from streaming, films, other channels",
+  "use": "no",
+  "note": "Also not for a few seconds"
+ }
+]
+}

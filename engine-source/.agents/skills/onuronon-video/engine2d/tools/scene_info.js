@@ -1,0 +1,4 @@
+#!/usr/bin/env node
+/* node scene_info.js <project>   reads the scene as the film does and prints one JSON: { error } or { notes, end, duration, lines, shots }. Used by film.py. */
+const { open } = require('./lib.js'); (async () => { console.error = () => {}; const o = await open(process.argv[2], 'index.html');
+  const r = await o.page.evaluate(async () => { try { await __ready; } catch (e) { return { error: String(e.message || e) }; } return { notes: __notes, end: __plan.end, duration: +document.querySelector('[data-composition-id]').dataset.duration, lines: __plan.lines.map(l => ({ i: l.i, who: l.who, t0: l.t0, t1: l.t1 })), shots: __shots.map((s, i) => ({ id: s.id, from: s.from, to: s.to })) }; }); console.log(JSON.stringify(r)); await o.close(); })().catch(e => { console.log(JSON.stringify({ error: String(e.message || e) })); process.exit(0); });

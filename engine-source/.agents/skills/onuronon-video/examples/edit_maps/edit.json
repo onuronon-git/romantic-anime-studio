@@ -1,0 +1,5 @@
+{"size": [1920, 1080], "fps": 30, "vignette": 0, "beat": {"bpm": 96, "first": 0}, "main": [{"id": "w", "dur": 14, "world": {"accent": "#ff5a36", "pulse": 0.3, "stations": [
+ {"id": "globe", "ground": "dark", "layers": [
+  {"map": {"style": "space", "at": [40, 25], "span": 140, "moves": [{"t": 1.2, "at": "Venice", "span": 24, "dur": 2.4}], "places": [{"at": "Venice", "text": "Venice", "t": 3.2, "pulse": true}]}, "name": "m", "full": true}]},
+ {"id": "sheet", "ready": "sheet", "t": 5, "title": "By sea", "map": {"at": [22, 39], "span": 22, "year": 1300, "borders": "none", "routes": [{"name": "ship", "through": ["Venice", "Istanbul"], "sea": true, "t": 0.6, "dur": 3, "line": "dash"}], "places": [{"at": "Venice", "text": "Venice", "t": 0.3, "size": 0.065}, {"at": "Istanbul", "text": "Constantinople", "t": 2.6, "size": 0.065, "side": "top"}]}},
+ {"id": "chart", "ready": "chart", "t": 10, "chart": {"kind": "bars", "title": "Days on the way", "sub": "made-up numbers, only an example", "items": [{"name": "By land", "value": 90, "t": 0.6}, {"name": "By sea", "value": 38, "hot": true, "t": 1.4}]}}]}}], "over": []}

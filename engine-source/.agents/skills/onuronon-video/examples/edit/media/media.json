@@ -1,0 +1,32 @@
+{
+ "control_1.jpg": {
+  "kind": "photo",
+  "title": "View of Mission Control during lunar surface Apollo 11 EVA",
+  "author": "NASA/JSC",
+  "licence": "NASA",
+  "url": "https://images.nasa.gov/details/S69-39593",
+  "source": "NASA",
+  "year": "1969",
+  "sound": false,
+  "w": 4093,
+  "h": 2698,
+  "fps": 25.0,
+  "dur": 0.04,
+  "date": "2026-12-25"
+ },
+ "control_2.jpg": {
+  "kind": "photo",
+  "title": "View of Mission Control Center celebrating conclusion of Apollo 11 mission",
+  "author": "NASA/JSC",
+  "licence": "NASA",
+  "url": "https://images.nasa.gov/details/s69-40022",
+  "source": "NASA",
+  "year": "1969",
+  "sound": false,
+  "w": 5752,
+  "h": 3743,
+  "fps": 25.0,
+  "dur": 0.04,
+  "date": "2026-12-25"
+ }
+}

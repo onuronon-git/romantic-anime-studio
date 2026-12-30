@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="./onuronon_cinema2d.css" />
+    <link rel="stylesheet" href="./onuronon_mograph.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="./onuronon_cinema2d.js"></script>
+    <script src="./onuronon_mograph.js"></script>
+    <style>
+      .hud-tag {
+        position: absolute; left: 44px; top: 32px; z-index: 60;
+        padding: 10px 18px; border-radius: 10px;
+        background: rgba(5, 11, 22, 0.78); border: 1px solid rgba(154, 212, 245, 0.34);
+        backdrop-filter: blur(8px); font-family: "Segoe UI", system-ui, sans-serif; color: #eef5ff;
+      }
+      .hud-tag .k { font-size: 13px; letter-spacing: 0.14em; color: #f6c46a; font-weight: 700; }
+      .hud-tag .v { font-size: 15px; color: #dbe9f8; margin-top: 3px; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="10.0" data-width="1920" data-height="1080" data-engine-tier="mograph">
+      <section id="el-stage" class="c2d-viewport mg-theme-dark">
+        <div class="c2d-camera-rig">
+          <div class="c2d-plane mg-grid-bg" data-z="-260" style="inset:-24%;width:148%;height:148%;background-color:#070c15;">
+            <div style="position:absolute;inset:0;background:radial-gradient(circle at 55% 42%, rgba(0,229,255,0.10) 0%, rgba(244,185,66,0.08) 38%, rgba(4,8,14,0.88) 78%);"></div>
+          </div>
+
+          <div class="c2d-plane c2d-plane-exact" data-z="0">
+            <!-- === PHASE 1 INDIVIDUAL ELEMENTS (Each enters & exits with its OWN transition style!) === -->
+            <div id="p1-header" style="position:absolute;left:130px;top:145px;width:1200px;opacity:0;">
+              <div class="mg-kicker">PER-ELEMENT CHOREOGRAPHY · ENTER: MASK-LEFT / EXIT: MASK-UP</div>
+              <div class="mg-headline" style="font-size:58px;margin-top:6px;color:#ffffff;">INDEPENDENT <span style="color:#F4B942;">ELEMENT</span> TRANSITIONS</div>
+            </div>
+
+            <div id="p1-chart-card" class="mg-glass-card mg-glass-card-gold" style="position:absolute;left:130px;top:325px;width:930px;height:520px;padding:24px 26px;box-sizing:border-box;opacity:0;">
+              <div class="mg-kicker" style="font-size:13px;">ENTER: SLIDE-RIGHT · EXIT: SLIDE-LEFT</div>
+              <div style="font-size:26px;font-weight:800;color:#fff;margin-top:2px;">Relativistic Momentum Growth</div>
+              <div id="p1-chart" style="width:100%;height:415px;margin-top:6px;"></div>
+            </div>
+
+            <div id="p1-metric-card" class="mg-glass-card mg-glass-card-cyan" style="position:absolute;right:130px;top:325px;width:675px;height:215px;padding:26px 28px;box-sizing:border-box;opacity:0;">
+              <div class="mg-kicker" style="font-size:13px;color:#00E5FF;">ENTER: POP-SCALE · EXIT: BLUR-FOCUS</div>
+              <div class="mg-num" id="p1-stat" style="font-size:66px;font-weight:900;color:#ffffff;margin-top:10px;">0 km/s</div>
+              <div style="font-size:18px;color:#ACEAD7;margin-top:4px;font-weight:600;">Vacuum Speed Constant (c)</div>
+            </div>
+
+            <div id="p1-orbit-card" class="mg-glass-card" style="position:absolute;right:130px;top:568px;width:675px;height:277px;padding:22px 26px;box-sizing:border-box;opacity:0;">
+              <div class="mg-kicker" style="font-size:13px;">ENTER: IRIS-CIRCLE · EXIT: FLIP-3D</div>
+              <svg viewBox="0 0 620 205" style="width:100%;height:205px;margin-top:6px;">
+                <circle cx="310" cy="104" r="66" fill="rgba(0,229,255,0.12)" stroke="#00E5FF" stroke-width="2.2" />
+                <ellipse cx="310" cy="104" rx="185" ry="42" fill="none" stroke="#F4B942" stroke-width="2.4" transform="rotate(-14 310 104)" />
+                <ellipse cx="310" cy="104" rx="185" ry="42" fill="none" stroke="#ACEAD7" stroke-width="1.8" transform="rotate(18 310 104)" />
+                <circle cx="310" cy="104" r="14" fill="#F4B942" />
+                <circle cx="484" cy="60" r="8" fill="#00E5FF" />
+              </svg>
+            </div>
+
+            <!-- === PHASE 2 INDIVIDUAL ELEMENTS (Swap smoothly onto the SAME frame while Phase 1 exits!) === -->
+            <div id="p2-header" style="position:absolute;left:130px;top:145px;width:1660px;text-align:center;opacity:0;">
+              <div class="mg-kicker" style="color:#00E5FF;">ENTER: BLUR-FOCUS · ON-DEMAND SUBTLE FLOAT + MICRO-IMPACT</div>
+              <div class="mg-headline" style="font-size:54px;margin-top:6px;color:#ffffff;">MIXED <span style="color:#00E5FF;">STYLES</span> ON ONE STEADY STAGE</div>
+            </div>
+
+            <div id="p2-ui-box" style="position:absolute;left:130px;top:315px;opacity:0;"></div>
+
+            <div id="p2-stat-box" class="mg-glass-card mg-glass-card-gold" style="position:absolute;right:130px;top:315px;width:620px;height:405px;padding:30px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;opacity:0;">
+              <div class="mg-kicker" style="font-size:13px;">ENTER: ZOOM-DROP + SUBTLE 2.5px IMPACT</div>
+              <div style="font-size:28px;font-weight:800;color:#fff;margin:10px 0 22px;">All Camera &amp; Shake Tools Active On Demand</div>
+              <div id="p2-brush"></div>
+              <div style="font-size:18px;color:#9bb1c9;margin-top:22px;line-height:1.45;">Combine per-element enter/exit choreography, single-page glides, subtle shake, or 3D cameras whenever a beat needs them.</div>
+            </div>
+
+            <div id="p2-flow-wrap" style="position:absolute;left:130px;top:772px;width:1660px;display:flex;justify-content:center;opacity:0;">
+              <div id="p2-flow"></div>
+            </div>
+          </div>
+        </div>
+
+        <canvas id="grain-canvas" class="c2d-film-grain"></canvas>
+        <div class="c2d-vignette-48"></div>
+        <div class="hud-tag">
+          <div class="k">ONURONON MOTION GRAPHICS v1.3 // PER-ELEMENT CHOREOGRAPHY</div>
+          <div class="v" id="el-slate">PHASE 1 · INDEPENDENT MASK, SLIDE, POP-SCALE &amp; IRIS-CIRCLE ENTERS</div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      const C2D = window.OnurononCinema2D;
+      const MG = window.OnurononMoGraph;
+      const tl = gsap.timeline({ paused: true });
+      const grainEl = document.getElementById("grain-canvas");
+      const slateEl = document.getElementById("el-slate");
+
+      // Subtle, refined studio handheld float (0.12) stays active & natural — zero jarring wobble!
+      const stage = C2D.createCinemaStage("#el-stage", { lens: "50mm", focusZ: 0, fStop: 3.5, handheld: 0.12 });
+
+      // Build Phase 1 Chart & Stat
+      const p1Chart = MG.createLineAreaChart(document.getElementById("p1-chart"), {
+        color: "#F4B942",
+        points: [
+          { label: "0.2c", value: 16 }, { label: "0.5c", value: 30 },
+          { label: "0.75c", value: 52 }, { label: "0.9c", value: 78 }, { label: "0.99c", value: 105 },
+        ],
+        yMax: 112, yLabels: ["1γ", "2γ", "4γ", "6γ", "8γ"],
+        peakDisplayValue: 7.09, peakFormat: { suffix: " γ", decimals: 2 },
+      });
+      MG.animateLineAreaChart(tl, p1Chart, 0.75, 1.65);
+      MG.animateOdometer(tl, "#p1-stat", 0, 299792, 1.00, 1.35, { suffix: " km/s" });
+
+      // Build Phase 2 Compact UI Card, Brush Stat & Bottom Flowchart
+      const uiWin = MG.createUIWindow(document.getElementById("p2-ui-box"), {
+        width: 980,
+        metrics: [
+          { k: "ELEMENT STYLES", v: "13 Presets", d: "Independent Enter/Exit" },
+          { k: "CANVAS MODE", v: "Dual Engine", d: "Single-Page + Per-Item" },
+          { k: "CAMERA DYNAMICS", v: "On Demand", d: "3D + Subtle Shake Ready" },
+        ],
+        feed: [
+          { title: "mask-left / blur-focus / flip-3d / iris-circle", badge: "ACTIVE", toggle: false },
+          { title: "Single-Page Infinite Canvas Glide (Keynote)", badge: "ACTIVE", toggle: false },
+        ],
+        toastText: "Per-Element Choreography Ready",
+      });
+      // Hide extra feed height cleanly for compact 2-row card
+      uiWin.shell.querySelector(".mg-ui-feed-viewport").style.height = "132px";
+      const cursor = MG.createAnimatedCursor(uiWin.shell);
+      gsap.set(cursor.cursor, { x: 820, y: 360 });
+      MG.animateCursorMove(tl, cursor, 885, 312, 6.20, 0.65, { click: true });
+      MG.animateUIToggle(tl, uiWin.feedRows[0], 6.88);
+      MG.popToast(tl, uiWin.toast, 7.15);
+
+      const p2Brush = MG.createBrushStat(document.getElementById("p2-brush"), {
+        color: "gold", from: 0, to: 13, suffix: " Styles", fontSize: 54,
+      });
+      // Subtle, tasteful 2.8px micro-impact shake on demand!
+      MG.animateBrushStat(tl, p2Brush, 6.05, { wipeDur: 0.45, countDur: 0.95, stage, shakeAmp: 2.8 });
+
+      const p2Flow = MG.createFlowPipeline(document.getElementById("p2-flow"), {
+        nodes: [
+          { icon: "spark", title: "Per-Element",  sub: "13 Enter & Exit Styles" },
+          { icon: "globe", title: "Single-Page",  sub: "Infinite Canvas Glides" },
+          { icon: "bolt",  title: "Cross-Engine", sub: "Cartoon · Manim · Doc" },
+        ],
+      });
+      MG.animateFlowPipeline(tl, p2Flow, 6.45);
+
+      // === ONE-CALL INDEPENDENT PER-ELEMENT CHOREOGRAPHY ===
+      MG.choreographStage(tl, [
+        // Phase 1 enters with 4 different styles & exits independently with 4 different styles!
+        { target: "#p1-header",      enterAt: 0.15, enterStyle: "mask-left",   enterDur: 0.60, exitAt: 4.15, exitStyle: "mask-up",    exitDur: 0.48 },
+        { target: "#p1-chart-card",  enterAt: 0.45, enterStyle: "slide-right", enterDur: 0.65, exitAt: 4.30, exitStyle: "slide-left", exitDur: 0.52 },
+        { target: "#p1-metric-card", enterAt: 0.85, enterStyle: "pop-scale",   enterDur: 0.55, exitAt: 4.42, exitStyle: "blur-focus", exitDur: 0.48 },
+        { target: "#p1-orbit-card",  enterAt: 1.25, enterStyle: "iris-circle", enterDur: 0.68, exitAt: 4.55, exitStyle: "flip-3d",    exitDur: 0.50 },
+
+        // Phase 2 elements choreograph smoothly onto the SAME frame with distinct enter styles!
+        { target: "#p2-header",      enterAt: 5.05, enterStyle: "blur-focus",  enterDur: 0.60 },
+        { target: "#p2-ui-box",      enterAt: 5.35, enterStyle: "flip-3d",     enterDur: 0.65 },
+        { target: "#p2-stat-box",    enterAt: 5.75, enterStyle: "zoom-drop",   enterDur: 0.55 },
+        { target: "#p2-flow-wrap",   enterAt: 6.25, enterStyle: "slide-up",    enterDur: 0.55 },
+      ]);
+
+      // Gentle smooth camera push across Phase 1 -> Phase 2
+      tl.to(stage.state, { camZ: 28, duration: 10.0, ease: "sine.inOut" }, 0);
+      tl.to(stage.state, {
+        t: 10.0, duration: 10.0, ease: "none",
+        onUpdate: () => {
+          const t = stage.state.t;
+          if (t < 4.15) slateEl.textContent = "PHASE 1 · INDEPENDENT MASK, SLIDE, POP-SCALE & IRIS-CIRCLE ENTERS";
+          else if (t < 5.05) slateEl.textContent = "INDEPENDENT EXITS · MASK-UP, SLIDE-LEFT, BLUR-FOCUS & FLIP-3D";
+          else slateEl.textContent = "PHASE 2 · BLUR-FOCUS, FLIP-3D, ZOOM-DROP + SUBTLE ON-DEMAND PULSE";
+          stage.render();
+          C2D.renderFilmGrain(grainEl, t, 10);
+        },
+      }, 0);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

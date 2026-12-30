@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Onuronon After-Effects Historical Map v2.0 + NASA Video B-Roll Showcase</title>
+    <link rel="stylesheet" href="./onuronon_mograph.css" />
+    <link rel="stylesheet" href="./onuronon_typography.css" />
+    <link rel="stylesheet" href="./onuronon_maps.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="./geo/world_50m.js"></script>
+    <script src="./onuronon_cinema2d.js"></script>
+    <script src="./onuronon_mograph.js"></script>
+    <script src="./onuronon_typography.js"></script>
+    <script src="./onuronon_maps.js"></script>
+    <script src="./beat_cues.js"></script>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000d1c; }
+
+      .map-title-block {
+        position: absolute;
+        left: 48px;
+        top: 38px;
+        z-index: 35;
+        max-width: 790px;
+        padding: 18px 26px 20px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, rgba(1, 14, 30, 0.86) 0%, rgba(1, 14, 30, 0.54) 100%);
+        border: 1px solid rgba(110, 210, 245, 0.24);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48);
+        pointer-events: none;
+      }
+      .map-title-kicker {
+        font-size: 19px;
+        margin-bottom: 8px;
+      }
+      .map-title-main {
+        font-size: 56px;
+        line-height: 1.08;
+        text-shadow: 0 8px 28px rgba(0, 0, 0, 0.72);
+      }
+      .map-title-bn {
+        margin-top: 8px;
+        font-size: 24px;
+        color: #94C5E8;
+        opacity: 0;
+        text-shadow: 0 4px 16px rgba(0, 0, 0, 0.75);
+      }
+
+      /* Live NASA Public Domain B-Roll Documentary PiP Card */
+      #nasa-broll-card {
+        right: 48px;
+        top: 225px;
+        width: 590px;
+        height: 342px;
+      }
+      .broll-tag {
+        position: absolute;
+        top: 12px;
+        left: 14px;
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: rgba(2, 12, 26, 0.84);
+        border: 1px solid rgba(0, 229, 255, 0.50);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #00E5FF;
+      }
+
+      #caption-mount.ot-caption-layer {
+        bottom: 42px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="17.4" data-width="1920" data-height="1080" style="width:1920px;height:1080px;position:relative;overflow:hidden;">
+      <div id="map-mount" style="width:1920px;height:1080px;position:absolute;inset:0;"></div>
+
+      <div class="map-title-block">
+        <div id="map-kicker" class="ot-kicker map-title-kicker"></div>
+        <div id="map-headline" class="ot-display map-title-main"></div>
+        <div id="map-sub-bn" class="ot-body ot-bn map-title-bn">১৯১৯ সালের সূর্যগ্রহণ অভিযান · গ্রিনউইচ → সোব্রাল ও প্রিন্সিপে</div>
+      </div>
+
+      <div id="nasa-broll-card" class="omap-broll-pip">
+        <video src="./nasa_eclipse_broll.mp4" data-start="12.6" data-duration="4.8" muted playsinline></video>
+        <div class="broll-tag">● NASA PUBLIC DOMAIN · VIDEO B-ROLL</div>
+        <div class="omap-broll-caption">SOLAR CORONA &amp; TOTALITY OBSERVATION · ARCHIVAL B-ROLL</div>
+      </div>
+
+      <div id="caption-mount" class="ot-caption-layer"></div>
+      <canvas id="grain-canvas" class="c2d-film-grain" style="z-index:60;"></canvas>
+    </div>
+
+    <script>
+      const C2D = window.OnurononCinema2D;
+      const MG = window.OnurononMoGraph;
+      const OT = window.OnurononTypography;
+      const OM = window.OnurononMaps;
+      const CUES = window.ONURONON_CUES;
+
+      const tl = gsap.timeline({ paused: true });
+      const grainEl = document.getElementById("grain-canvas");
+
+      // 1. Offline Natural Earth 50m Map (242 Countries & Islands)
+      const map = OM.createGeoMap("#map-mount", {
+        width: 1920,
+        height: 1080,
+        theme: "navy-cosmos",
+        projection: "mercator",
+        showGraticule: true,
+        showCompass: true,
+      });
+
+      const dateHud = map.createDateHud({
+        kicker: "EXPEDITION LOG",
+        initialDate: "MAR 1919",
+        showCoords: true,
+      });
+
+      // 2. High-Detail 50m Country Highlights (True Inline Colors + Tiny-Island Halo for Príncipe!)
+      map.addRegionHighlight("GBR", { fill: "rgba(244, 185, 66, 0.30)", stroke: "#F4B942" });
+      map.addRegionHighlight("BRA", { fill: "rgba(0, 229, 255, 0.24)", stroke: "#00E5FF" });
+      map.addRegionHighlight("STP", { fill: "rgba(244, 185, 66, 0.65)", stroke: "#FFD166", strokeWidth: 2.4, islandHalo: true });
+
+      // 3. Screen-Space 3D-Projected Bilingual Location Pins
+      map.addLocationPin("greenwich", {
+        lon: -0.0005,
+        lat: 51.4769,
+        label: "Greenwich Observatory",
+        sublabel: "51.48° N · LONDON, UK",
+        color: "#F4B942",
+        pos: "top-right",
+      });
+      map.addLocationPin("sobral", {
+        lon: -40.3497,
+        lat: -3.6880,
+        label: "Sobral · সোব্রাল",
+        sublabel: "3.69° S · BRAZIL TEAM",
+        color: "#00E5FF",
+        pos: "bottom-left",
+      });
+      map.addLocationPin("principe", {
+        lon: 7.4050,
+        lat: 1.6200,
+        label: "Príncipe · প্রিন্সিপে দ্বীপ",
+        sublabel: "1.62° N · EDDINGTON TEAM",
+        color: "#F4B942",
+        pos: "bottom-left",
+      });
+
+      // 4. Sea Voyages & Historically Accurate May 29, 1919 Solar Eclipse Path of Totality
+      //    (Pacific Sunrise off Peru [-79.5,-18.8] -> Sobral -> Atlantic Peak [-16.7,+4.4] -> Príncipe -> Indian Ocean Sunset [44.5,-15.0])
+      map.addExpeditionRoute("voyage-sobral", {
+        waypoints: [
+          [-0.0005, 51.4769],
+          [-24.0, 23.0],
+          [-40.3497, -3.6880],
+        ],
+        color: "#00E5FF",
+        tracer: "ship",
+      });
+      map.addExpeditionRoute("voyage-principe", {
+        waypoints: [
+          [-0.0005, 51.4769],
+          [-16.9087, 32.6669], // Madeira
+          [-14.5, 10.0],
+          [7.4050, 1.6200],
+        ],
+        color: "#F4B942",
+        tracer: "ship",
+      });
+      map.addExpeditionRoute("eclipse-totality", {
+        waypoints: [
+          [-79.5, -18.8],     // Sunrise start: South Pacific off Peru
+          [-61.0, -12.6],     // Bolivia / Amazon
+          [-40.3497, -3.6880],// EXACT hit: Sobral, Brazil
+          [-16.7, 4.4],       // Mid-Atlantic Maximum Totality (6m 51s)
+          [7.4050, 1.6200],   // EXACT hit: Príncipe Island
+          [26.5, -5.2],       // Central Africa
+          [44.5, -15.0],      // Sunset end: Indian Ocean / Mozambique Channel
+        ],
+        color: "#FFD166",
+        dashed: true,
+        dashArray: "10 7",
+        endCaps: true,
+        tracer: "dot",
+      });
+
+      map.addAreaPulse("pulse-sobral", { lon: -40.3497, lat: -3.6880, maxRadiusPx: 42, color: "#00E5FF" });
+      map.addAreaPulse("pulse-principe", { lon: 7.4050, lat: 1.6200, maxRadiusPx: 28, color: "#F4B942" });
+
+      // 5. AFTER-EFFECTS 3D KEYFRAME CAMERA RIG (Close-up zooms + Parabolic Van-Wijk flyTo + 3D Pitch!)
+      const tGreenwich = CUES.at("greenwich", 3.99);
+      const tSobral = CUES.at("sobral", 7.45);
+      const tPrincipe = CUES.at("principe", 10.48);
+      const tTotality = CUES.at("totality", 13.01);
+
+      // Shot 1 (0.0s -> 3.9s): Wide Atlantic Establishment -> Dive closely into Greenwich & UK (5.6x, 24° 3D tilt!)
+      map.setCameraLonLat(-14, 30, 1.85, 0, 0);
+      map.flyTo(0.85, 2.85, { lon: -1.8, lat: 52.0, zoom: 5.6, pitch: 24, bearing: -5, ease: "ae-smooth", arcZoom: false });
+      map.holdDrift(4.55, { dZoom: 0.35, dLat: -0.25 });
+
+      // Shot 2 (4.55s -> 7.65s): Parabolic Van-Wijk Flight across Atlantic (pull up to 1.95x!) -> Dive closely into Sobral, Brazil (5.2x, 22° tilt!)
+      map.flyTo(4.55, 3.10, { lon: -41.5, lat: -4.2, zoom: 5.2, pitch: 22, bearing: 4, ease: "ae-smooth", arcZoom: 1.95 });
+      map.holdDrift(8.15, { dZoom: 0.30, dLon: 0.35 });
+
+      // Shot 3 (8.15s -> 11.15s): Parabolic Flight across Equatorial Atlantic -> TIGHT 12.5x CLOSE-UP ON TINY PRÍNCIPE ISLAND (30° 3D tilt!)
+      map.flyTo(8.15, 2.95, { lon: 7.20, lat: 1.15, zoom: 12.5, pitch: 30, bearing: -4, ease: "ae-smooth", arcZoom: 2.35 });
+      map.holdDrift(12.20, { dZoom: 0.85, dLat: 0.08 });
+
+      // Shot 4 (12.20s -> 14.35s): Grand Cinematic Pull-Out back to flat 0° atlas framing ENTIRE 1919 Eclipse Path + unclipped Brazil + NASA PiP!
+      map.flyToBounds(
+        12.20,
+        2.15,
+        [[-80, -34], [-40, 5], [14, 8], [45, -15]],
+        { padLeft: 0.04, padRight: 0.34, padTop: 0.19, padBottom: 0.16, pitch: 0, bearing: 0, ease: "ae-smooth", arcZoom: false }
+      );
+      map.holdDrift(17.40, { dZoom: 0.08 });
+
+      // Bind the stateless After-Effects camera track to the master timeline!
+      map.bindCameraClock(tl, 17.4);
+
+      // 6. Word-Synced Animations (Titles, Highlights, Routes, Pulses, NASA B-Roll & Captions)
+      OT.animateTrackingBloom(tl, "#map-kicker", "MAY 29, 1919 · AFTER-EFFECTS 3D MAP", 0.15, { duration: 0.85 });
+      OT.animateMaskReveal(tl, "#map-headline", "Voyage to Prove *Relativity*", 0.45, { duration: 0.56, stagger: 0.07 });
+      tl.to("#map-sub-bn", { opacity: 1, y: 0, duration: 0.65, ease: "power2.out" }, 1.15);
+
+      // UK & Greenwich
+      map.animateRegionHighlight(tl, "GBR", 2.90, 0.70);
+      map.animatePinDrop(tl, "greenwich", tGreenwich - 0.35);
+
+      // Voyage 1 -> Sobral, Brazil
+      map.animateRouteDraw(tl, "voyage-sobral", 4.65, 2.75, { ease: "power1.inOut", fadeTracerAtEnd: true });
+      map.animateDateCounter(tl, dateHud, 1919, 1919, 4.65, 5.8, { monthStart: 2, monthEnd: 4 });
+      map.animateRegionHighlight(tl, "BRA", tSobral - 0.55, 0.75);
+      map.animatePinDrop(tl, "sobral", tSobral - 0.15);
+
+      // Voyage 2 -> Tight Close-Up on Príncipe Island (`STP`)
+      map.animateRouteDraw(tl, "voyage-principe", 8.10, 2.65, { ease: "power1.inOut", fadeTracerAtEnd: true });
+      map.animateRegionHighlight(tl, "STP", tPrincipe - 0.45, 0.75);
+      map.animatePinDrop(tl, "principe", tPrincipe - 0.05);
+      map.animateAreaPulse(tl, "pulse-principe", tPrincipe + 0.35, 1.55);
+
+      // Grand Pull-Out + Exact Pacific->Sobral->Príncipe->Indian Ocean Totality Path + Real NASA Video B-Roll PiP!
+      map.animateRouteDraw(tl, "eclipse-totality", 12.65, 2.10, { ease: "power2.inOut", fadeTracerAtEnd: true });
+      map.animateAreaPulse(tl, "pulse-sobral", tTotality + 0.45, 1.55);
+      map.animateAreaPulse(tl, "pulse-principe", tTotality + 0.85, 1.55);
+      MG.enterElement(tl, "#nasa-broll-card", 13.15, { style: "slide-left", duration: 0.75, distance: 70 });
+
+      // Live English word-synced broadcast captions (`doc-pill`)
+      const capWords = (CUES.words || CUES.data.words || []).map((x) => ({
+        word: x.word || x.w,
+        start: x.start !== undefined ? x.start : x.t,
+        end: x.end !== undefined ? x.end : x.e,
+      }));
+      OT.renderCaptionTrack(tl, "#caption-mount", capWords, {
+        style: "doc-pill",
+        maxWords: 6,
+        activeColor: "#F4B942",
+      });
+
+      const clock = { t: 0 };
+      tl.to(clock, {
+        t: 17.4,
+        duration: 17.4,
+        ease: "none",
+        onUpdate: () => C2D.renderFilmGrain(grainEl, clock.t, 6),
+      }, 0);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

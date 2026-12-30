@@ -1,0 +1,22 @@
+{
+ "length": 24, "mode": "recorded", "publish": ["youtube", "facebook"], "seed": 7, "key": 62, "fade": 1.5,
+ "voice": [],
+ "sounds": [
+  {"kind": "train_horn", "t": 1.6, "m": 12, "pan": -0.4, "db": -3},
+  {"kind": "door", "t": 8.2, "m": 3, "pan": 0.3},
+  {"kind": "step_wood", "t": 9.1, "m": 3, "pan": 0.2}, {"kind": "step_wood", "t": 9.7, "m": 2.6, "pan": 0.1}, {"kind": "step_wood", "t": 10.3, "m": 2.3},
+  {"kind": "typewriter", "t": 11.4, "dur": 4.2, "m": 2.5, "pan": -0.2},
+  {"kind": "camera", "t": 17.0, "m": 1.5, "mode": "calculated"},
+  {"kind": "impact", "t": 18.0, "db": -3}
+ ],
+ "places": [
+  {"from": 0, "to": 8, "in": 1, "out": 1, "sounds": {"train": -32, "crowd": -40}},
+  {"from": 7.5, "to": 18, "sounds": {"clock": -38, "room": -42}},
+  {"from": 17.5, "to": 24, "in": 1, "out": 2, "sounds": {"sea": -34}}
+ ],
+ "music": [
+  {"from": 0, "to": 8, "mood": "wonder"},
+  {"from": 8, "to": 17, "mood": "mystery", "db": -3},
+  {"from": 18, "to": 24, "mood": "triumph", "swell": false, "end": "close"}
+ ]
+}

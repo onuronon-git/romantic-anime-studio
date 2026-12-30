@@ -1,0 +1,7 @@
+# A short script in two languages (references/voice.md)
+[calm] রাতের আকাশে যে তারাগুলো আমরা দেখি, তাদের আলো আসতে হাজার হাজার বছর লেগেছে।
+[amazed] ভাবা যায়! একটা মাত্র মস্তিষ্কে প্রায় ছিয়াশি শত কোটি স্নায়ুকোষ!
+
+[calm] The light of the stars we see tonight has travelled for thousands of years to reach us.
+[pause 1.5]
+[whispers] Be quiet and listen. Something is moving in the dark.

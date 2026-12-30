@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="./onuronon_cinema2d.css" />
+    <link rel="stylesheet" href="./onuronon_mograph.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="./onuronon_cinema2d.js"></script>
+    <script src="./onuronon_mograph.js"></script>
+    <style>
+      .hud-tag {
+        position: absolute; left: 44px; top: 32px; z-index: 80;
+        padding: 10px 18px; border-radius: 999px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+        color: #f3f9ff;
+      }
+      .hud-tag .k { font-size: 12px; letter-spacing: 0.14em; color: #ffe094; font-weight: 700; }
+      .hud-tag .v { font-size: 14px; color: #e2f2ff; margin-top: 2px; font-weight: 600; }
+      .sub-glass {
+        position: relative;
+        border-radius: 22px;
+        background: linear-gradient(145deg, rgba(255,255,255,0.18) 0%, rgba(180,228,255,0.06) 100%);
+        border: 1.5px solid rgba(255,255,255,0.34);
+        box-shadow: 0 18px 42px rgba(0,8,20,0.38), inset 1px 1px 0 rgba(255,255,255,0.58);
+        padding: 24px 26px;
+        box-sizing: border-box;
+        overflow: hidden;
+      }
+      .sub-glass-gold {
+        background: linear-gradient(145deg, rgba(255,236,195,0.22) 0%, rgba(244,185,66,0.09) 100%);
+        border-color: rgba(255,230,170,0.55);
+        box-shadow: 0 18px 48px rgba(0,8,20,0.42), 0 0 28px rgba(244,185,66,0.18), inset 1px 1px 0 rgba(255,248,225,0.72);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="14.0" data-width="1920" data-height="1080" data-engine-tier="mograph">
+      <section id="ot-stage" class="mg-liquid-stage">
+
+        <!-- DEPTH 0.35: Spatial Parallax Dot Lattice -->
+        <div class="mg-onetake-layer" data-depth="0.35">
+          <div class="mg-onetake-lattice"></div>
+        </div>
+
+        <!-- DEPTH 0.65: Luminous Drifting Refractive Orbs (Visibly Refracted Through All Liquid Glass!) -->
+        <div class="mg-onetake-layer" data-depth="0.65">
+          <div id="orb-1" class="mg-liquid-orb" style="left:210px;top:140px;width:620px;height:620px;background:radial-gradient(circle, rgba(0,229,255,0.58) 0%, rgba(16,96,210,0.22) 52%, transparent 74%);"></div>
+          <div id="orb-2" class="mg-liquid-orb" style="left:1080px;top:360px;width:680px;height:680px;background:radial-gradient(circle, rgba(244,185,66,0.56) 0%, rgba(224,96,60,0.20) 52%, transparent 74%);"></div>
+          <div id="orb-3" class="mg-liquid-orb" style="left:640px;top:620px;width:540px;height:540px;background:radial-gradient(circle, rgba(132,94,255,0.46) 0%, rgba(44,120,255,0.16) 55%, transparent 75%);"></div>
+        </div>
+
+        <!-- DEPTH 1.00: PRIMARY ONE-TAKE WORLD (Continuous Morph + ZoomThrough — ZERO Slideshow Cuts!) -->
+        <div class="mg-onetake-layer" data-depth="1.0">
+
+          <!-- HERO MORPHABLE LIQUID GLASS CONTAINER:
+               Starts as iOS Dynamic Island Pill (710, 496, 500x88, radius 999)
+               -> Morphs physically into full Liquid Glass Scientific OS Panel (320, 200, 1280x680, radius 36)! -->
+          <div id="hero-glass" class="mg-liquid-glass" style="position:absolute;left:710px;top:496px;width:500px;height:88px;border-radius:999px;">
+            <div class="mg-liquid-lens-rim"></div>
+            <div id="hero-sheen" class="mg-liquid-sheen"></div>
+
+            <!-- STATE 1 CONTENT: Floating Liquid Glass Pill Label -->
+            <div id="pill-content" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:14px;z-index:2;white-space:nowrap;">
+              <span style="width:12px;height:12px;border-radius:50%;background:#00E5FF;box-shadow:0 0 18px #00E5FF;"></span>
+              <span style="font-size:21px;font-weight:700;letter-spacing:0.06em;color:#ffffff;">QUANTUM HORIZON</span>
+              <span style="font-size:15px;font-weight:700;padding:5px 14px;border-radius:999px;background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.35);color:#ffe4a0;">EXPLORE</span>
+            </div>
+
+            <!-- STATE 2 CONTENT: Expanded Liquid Glass Control Center (Revealed inside the SAME morphed glass!) -->
+            <div id="panel-content" style="position:absolute;inset:0;padding:34px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:26px;opacity:0;z-index:2;">
+              <!-- Top Bar + Floating Liquid Glass Segmented Dock -->
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <div>
+                  <div style="font-size:13px;letter-spacing:0.16em;color:#9deeff;font-weight:700;">LIQUID GLASS TELEMETRY OS</div>
+                  <div style="font-size:34px;font-weight:800;letter-spacing:-0.02em;margin-top:2px;">Relativistic Field Monitor</div>
+                </div>
+                <div id="dock-mount"></div>
+              </div>
+
+              <!-- 3 Refractive Liquid Glass Sub-Cards (Camera will zoomThrough right into Card 3!) -->
+              <div style="display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:22px;flex:1;">
+                <div class="sub-glass">
+                  <div style="font-size:13px;letter-spacing:0.12em;color:#9deeff;font-weight:700;">SPACETIME CURVATURE</div>
+                  <div id="m1-val" class="mg-num" style="font-size:52px;font-weight:800;margin-top:16px;">0.00"</div>
+                  <div style="font-size:17px;color:rgba(230,245,255,0.78);margin-top:8px;">Solar limb deflection</div>
+                  <div style="margin-top:46px;height:8px;border-radius:999px;background:rgba(255,255,255,0.14);overflow:hidden;">
+                    <div id="m1-bar" style="width:0%;height:100%;border-radius:999px;background:linear-gradient(90deg,#00E5FF,#9df7ff);box-shadow:0 0 18px #00E5FF;"></div>
+                  </div>
+                </div>
+
+                <div class="sub-glass">
+                  <div style="font-size:13px;letter-spacing:0.12em;color:#d6b8ff;font-weight:700;">TIME DILATION FACTOR</div>
+                  <div id="m2-val" class="mg-num" style="font-size:52px;font-weight:800;margin-top:16px;">1.00 γ</div>
+                  <div style="font-size:17px;color:rgba(230,245,255,0.78);margin-top:8px;">At 0.99c orbital velocity</div>
+                  <div style="margin-top:46px;height:8px;border-radius:999px;background:rgba(255,255,255,0.14);overflow:hidden;">
+                    <div id="m2-bar" style="width:0%;height:100%;border-radius:999px;background:linear-gradient(90deg,#a378ff,#e2ccff);box-shadow:0 0 18px #a378ff;"></div>
+                  </div>
+                </div>
+
+                <!-- CARD 3: ZOOM-THROUGH TARGET! (Center in world coords ≈ x=1332, y=580) -->
+                <div id="zoom-card" class="sub-glass sub-glass-gold">
+                  <div id="zc-sheen" class="mg-liquid-sheen"></div>
+                  <!-- Compact Summary (visible before dive) -->
+                  <div id="zc-summary" style="position:relative;z-index:2;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;">
+                      <span style="font-size:13px;letter-spacing:0.12em;color:#ffe094;font-weight:700;">ORBITAL RESONANCE</span>
+                      <span style="font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(244,185,66,0.22);border:1px solid rgba(255,224,148,0.55);color:#fff2cc;font-weight:700;">DIVE IN →</span>
+                    </div>
+                    <div id="m3-val" class="mg-num" style="font-size:54px;font-weight:900;color:#ffe4a0;margin-top:14px;">0×</div>
+                    <div style="font-size:17px;color:rgba(255,244,220,0.84);margin-top:6px;">Click to enter live harmonic curve</div>
+                  </div>
+
+                  <!-- Deep Live Chart INSIDE Card 3 (Crisp vector SVG scaled cleanly when camera dives 2.55x!) -->
+                  <div id="zc-deep-chart-wrap" style="position:absolute;inset:24px 22px 18px;opacity:0;z-index:3;display:flex;flex-direction:column;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;">
+                      <div>
+                        <div style="font-size:10px;letter-spacing:0.14em;color:#ffe094;font-weight:700;">ONE-TAKE ZOOM-THROUGH</div>
+                        <div style="font-size:21px;font-weight:800;color:#ffffff;margin-top:2px;">Harmonic Precision Curve</div>
+                      </div>
+                      <span style="font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(0,229,255,0.22);border:1px solid rgba(130,240,255,0.55);color:#d6fbff;">LIVE</span>
+                    </div>
+                    <div id="zc-chart" style="flex:1;width:100%;margin-top:8px;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Vector Cursor (Lives in World Space) -->
+          <div id="world-cursor-host" style="position:absolute;inset:0;pointer-events:none;z-index:20;"></div>
+        </div>
+
+        <!-- CARRY 3: IRIS STAGE BLOOM FROM PEAK CHART DOT (Zero Slideshow Cut!) -->
+        <div id="iris-finale" style="position:absolute;inset:0;z-index:35;clip-path:circle(0% at 74% 38%);background:radial-gradient(ellipse at 50% 45%, #122a4e 0%, #061022 65%, #030710 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;">
+          <!-- Luminous orbs inside finale behind Liquid Glass Bento -->
+          <div class="mg-liquid-orb" style="left:360px;top:180px;width:540px;height:540px;background:radial-gradient(circle, rgba(0,229,255,0.48) 0%, transparent 72%);"></div>
+          <div class="mg-liquid-orb" style="left:1020px;top:360px;width:560px;height:560px;background:radial-gradient(circle, rgba(244,185,66,0.48) 0%, transparent 72%);"></div>
+
+          <div id="fin-card" class="mg-liquid-glass" style="width:1180px;padding:54px 64px;text-align:center;">
+            <div class="mg-liquid-lens-rim"></div>
+            <div id="fin-sheen" class="mg-liquid-sheen"></div>
+            <div style="position:relative;z-index:2;">
+              <div style="font-size:15px;letter-spacing:0.20em;color:#9deeff;font-weight:700;">ONURONON ENGINE v2.0 · ZERO SLIDESHOW CUTS</div>
+              <div style="font-size:66px;font-weight:900;letter-spacing:-0.025em;margin-top:12px;line-height:1.06;">
+                Liquid Glass <span style="color:#ffe094;">&amp;</span> One-Take Motion
+              </div>
+              <div style="display:flex;justify-content:center;gap:18px;margin-top:34px;">
+                <span class="mg-liquid-glass" style="padding:12px 26px;border-radius:999px;font-size:18px;font-weight:700;">✦ Container Morph</span>
+                <span class="mg-liquid-glass mg-liquid-glass-warm" style="padding:12px 26px;border-radius:999px;font-size:18px;font-weight:700;color:#fff4d4;">✦ Zoom-Through Dive</span>
+                <span class="mg-liquid-glass" style="padding:12px 26px;border-radius:999px;font-size:18px;font-weight:700;">✦ Focal Iris Bloom</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <canvas id="grain-canvas" class="c2d-film-grain" style="z-index:60;"></canvas>
+        <div class="hud-tag mg-liquid-glass">
+          <div class="k">ONURONON MOGRAPH v2.0 // LIQUID GLASS + ONE-TAKE CARRY</div>
+          <div class="v" id="ot-slate">PHASE 1 · LIQUID GLASS CAPSULE</div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      const C2D = window.OnurononCinema2D;
+      const MG = window.OnurononMoGraph;
+      MG.injectLiquidGlassFilters(document.body);
+
+      const tl = gsap.timeline({ paused: true });
+      const grainEl = document.getElementById("grain-canvas");
+      const slateEl = document.getElementById("ot-slate");
+      const otCam = MG.createOneTakeCamera("#ot-stage", { viewportW: 1920, viewportH: 1080 });
+
+      // Build Floating Liquid Glass Segmented Control Dock
+      const dock = MG.createLiquidGlassDock(document.getElementById("dock-mount"), ["Overview", "Telemetry", "Relativity"]);
+      gsap.set(dock.thumb, { x: 0, width: dock.btns[0].offsetWidth || 124 });
+
+      // Build Deep Chart Inside Zoom-Through Card 3
+      const deepChart = MG.createLineAreaChart(document.getElementById("zc-chart"), {
+        width: 560, height: 260, color: "#F4B942",
+        points: [
+          { label: "t₀", value: 18 }, { label: "t₁", value: 36 },
+          { label: "t₂", value: 58 }, { label: "t₃", value: 82 }, { label: "t₄", value: 104 },
+        ],
+        yMax: 112, yLabels: ["0", "25", "50", "75", "100"],
+        peakDisplayValue: 102400, peakFormat: { suffix: "×", decimals: 0 },
+      });
+
+      // World-space animated cursor
+      const cursor = MG.createAnimatedCursor(document.getElementById("world-cursor-host"));
+      gsap.set(cursor.cursor, { x: 1320, y: 780, opacity: 0 });
+
+      // Ambient drifting luminous orbs behind glass
+      tl.to("#orb-1", { x: 160, y: 90, duration: 14.0, ease: "sine.inOut" }, 0);
+      tl.to("#orb-2", { x: -180, y: -110, duration: 14.0, ease: "sine.inOut" }, 0);
+      tl.to("#orb-3", { x: 120, y: -140, duration: 14.0, ease: "sine.inOut" }, 0);
+
+      // === PHASE 1 (0.0s - 2.0s): Liquid Glass Capsule Enters + Sheen + Cursor Click ===
+      tl.fromTo("#hero-glass", { scale: 0.84, opacity: 0 }, { scale: 1.0, opacity: 1, duration: 0.72, ease: "back.out(1.4)" }, 0.15);
+      MG.animateLiquidSheen(tl, "#hero-sheen", 0.55, 1.25);
+      tl.to(cursor.cursor, { opacity: 1, duration: 0.3 }, 0.90);
+      MG.animateCursorMove(tl, cursor, 1085, 540, 1.05, 0.72, { click: true });
+
+      // === CARRY 1 (2.0s - 3.0s): `morphContainer` — Pill PHYSICALLY MORPHS into Full Liquid Glass OS Panel! ===
+      MG.morphContainer(
+        tl, "#hero-glass",
+        { left: 320, top: 200, width: 1280, height: 680, borderRadius: 36 },
+        2.00, 0.95,
+        { fadeOutContent: "#pill-content", fadeInContent: "#panel-content", ease: "expo.inOut" }
+      );
+      MG.animateLiquidSheen(tl, "#hero-sheen", 2.70, 1.30);
+      otCam.moveTo(tl, { x: 960, y: 540, zoom: 1.03 }, 2.00, 1.10, "power2.inOut");
+
+      // Roll metrics & progress bars inside the Liquid Glass Control Center
+      MG.animateOdometer(tl, "#m1-val", 0, 1.75, 2.95, 1.25, { decimals: 2, suffix: '"' });
+      tl.to("#m1-bar", { width: "86%", duration: 1.25, ease: "power3.out" }, 2.95);
+      MG.animateOdometer(tl, "#m2-val", 1.0, 7.09, 3.15, 1.25, { decimals: 2, suffix: " γ" });
+      tl.to("#m2-bar", { width: "92%", duration: 1.25, ease: "power3.out" }, 3.15);
+      MG.animateOdometer(tl, "#m3-val", 0, 102400, 3.35, 1.35, { suffix: "×" });
+
+      // Slide Liquid Glass Dock Thumb fluidly (Overview -> Telemetry) & Click Card 3!
+      MG.animateCursorMove(tl, cursor, 1298, 280, 4.15, 0.58, { click: true });
+      MG.moveLiquidDockThumb(tl, dock, 1, 4.74, 0.56);
+      MG.animateLiquidSheen(tl, "#zc-sheen", 5.15, 1.05);
+      MG.animateCursorMove(tl, cursor, 1345, 575, 5.45, 0.65, { click: true });
+      tl.to(cursor.cursor, { opacity: 0, duration: 0.25 }, 6.30);
+
+      // === CARRY 2 (6.35s - 7.60s): `zoomThrough` — Camera Dives STRAIGHT INTO Card 3 (Zero Cut!) ===
+      // Card 3 world center is (1345, 588); zoom 2.02x frames the entire card title + glowing chart cleanly with zero clipping!
+      otCam.zoomThrough(tl, 1345, 588, 2.02, 6.35, 1.25, "expo.inOut");
+      tl.to("#zc-summary", { opacity: 0, y: -12, duration: 0.45, ease: "power2.in" }, 6.65);
+      tl.to("#zc-deep-chart-wrap", { opacity: 1, duration: 0.55, ease: "power2.out" }, 7.05);
+      MG.animateLineAreaChart(tl, deepChart, 7.35, 2.15);
+
+      // === CARRY 3 (10.55s - 11.65s): `irisStage` Blooms Outward from Peak Chart Dot into Finale! ===
+      MG.irisStage(tl, "#iris-finale", 74, 38, 10.55, 1.05, "expo.inOut");
+      tl.fromTo("#fin-card", { scale: 0.92, opacity: 0.4 }, { scale: 1.0, opacity: 1, duration: 0.85, ease: "power3.out" }, 10.95);
+      MG.animateLiquidSheen(tl, "#fin-sheen", 11.55, 1.35);
+
+      // === LINEAR WALL-CLOCK MASTER TWEEN (14.0s) ===
+      tl.to(otCam.cam, {
+        t: 14.0, duration: 14.0, ease: "none",
+        onUpdate: () => {
+          const t = otCam.cam.t;
+          if (t < 2.00) slateEl.textContent = "PHASE 1 · APPLE iOS LIQUID GLASS CAPSULE";
+          else if (t < 3.05) slateEl.textContent = "ONE-TAKE CARRY 1 · CONTAINER MORPH (PILL -> OS PANEL)";
+          else if (t < 6.35) slateEl.textContent = "PHASE 2 · LIQUID GLASS CONTROL CENTER & SLIDING DOCK";
+          else if (t < 7.65) slateEl.textContent = "ONE-TAKE CARRY 2 · ZOOM-THROUGH DIVE INTO GLASS CARD";
+          else if (t < 10.55) slateEl.textContent = "PHASE 3 · LIVE HARMONIC CURVE INSIDE REFRACTIVE CHAMBER";
+          else slateEl.textContent = "ONE-TAKE CARRY 3 · FOCAL IRIS BLOOM -> LIQUID GLASS FINALE";
+          otCam.render();
+          C2D.renderFilmGrain(grainEl, t, 9);
+        },
+      }, 0);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

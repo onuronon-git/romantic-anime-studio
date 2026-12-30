@@ -1,0 +1,84 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "voice": {
+  "file": "voice.mp3",
+  "licence": "public domain",
+  "credit": "Piper en_US-ljspeech"
+ },
+ "grade": "film",
+ "captions": false,
+ "style": {
+  "accent": "#D8AE4E"
+ },
+ "main": [
+  {
+   "id": "moon",
+   "look": {
+    "style": "navy",
+    "photos": [
+     {
+      "file": "control_1.jpg"
+     }
+    ],
+    "text": [
+     "1969",
+     "Mission control, Houston"
+    ]
+   },
+   "until": "Its working"
+  },
+  {
+   "id": "memory",
+   "file": "control_1.jpg",
+   "at": [
+    0.32,
+    0.7
+   ],
+   "zoom": [
+    1.5,
+    1.65
+   ],
+   "until": "And still"
+  },
+  {
+   "id": "land",
+   "file": "control_2.jpg",
+   "join": "ink"
+  }
+ ],
+ "over": [
+  {
+   "on": "only four",
+   "until": "And still",
+   "card": {
+    "style": "count",
+    "value": 4,
+    "suffix": " KB",
+    "text": "of working memory",
+    "at": [
+     0.74,
+     0.4
+    ]
+   }
+  },
+  {
+   "on": "helped two men",
+   "card": {
+    "style": "key",
+    "text": [
+     "helped",
+     "!two men",
+     "to land"
+    ],
+    "at": [
+     0.08,
+     0.66
+    ]
+   }
+  }
+ ]
+}

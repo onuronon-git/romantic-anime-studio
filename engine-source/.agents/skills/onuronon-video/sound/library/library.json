@@ -1,0 +1,7717 @@
+{
+"instruments": {
+"piano": [
+{
+"file": "piano/22_0_0.flac",
+"note": 22,
+"layer": 0,
+"cents": -24.0,
+"peak": 0.439,
+"source": "vcsl"
+},
+{
+"file": "piano/22_1_0.flac",
+"note": 22,
+"layer": 1,
+"cents": -24.0,
+"peak": 0.506,
+"source": "vcsl"
+},
+{
+"file": "piano/34_0_0.flac",
+"note": 34,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.9,
+"source": "vcsl"
+},
+{
+"file": "piano/34_1_0.flac",
+"note": 34,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.899,
+"source": "vcsl"
+},
+{
+"file": "piano/46_0_0.flac",
+"note": 46,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.459,
+"source": "vcsl"
+},
+{
+"file": "piano/46_1_0.flac",
+"note": 46,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.582,
+"source": "vcsl"
+},
+{
+"file": "piano/58_0_0.flac",
+"note": 58,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.534,
+"source": "vcsl"
+},
+{
+"file": "piano/58_1_0.flac",
+"note": 58,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.587,
+"source": "vcsl"
+},
+{
+"file": "piano/70_0_0.flac",
+"note": 70,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.449,
+"source": "vcsl"
+},
+{
+"file": "piano/70_1_0.flac",
+"note": 70,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.568,
+"source": "vcsl"
+},
+{
+"file": "piano/82_0_0.flac",
+"note": 82,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.563,
+"source": "vcsl"
+},
+{
+"file": "piano/82_1_0.flac",
+"note": 82,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.563,
+"source": "vcsl"
+},
+{
+"file": "piano/94_0_0.flac",
+"note": 94,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.527,
+"source": "vcsl"
+},
+{
+"file": "piano/94_1_0.flac",
+"note": 94,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.607,
+"source": "vcsl"
+},
+{
+"file": "piano/24_0_0.flac",
+"note": 24,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.531,
+"source": "vcsl"
+},
+{
+"file": "piano/24_1_0.flac",
+"note": 24,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.552,
+"source": "vcsl"
+},
+{
+"file": "piano/36_0_0.flac",
+"note": 36,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.648,
+"source": "vcsl"
+},
+{
+"file": "piano/36_1_0.flac",
+"note": 36,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.761,
+"source": "vcsl"
+},
+{
+"file": "piano/48_0_0.flac",
+"note": 48,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.559,
+"source": "vcsl"
+},
+{
+"file": "piano/48_1_0.flac",
+"note": 48,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.605,
+"source": "vcsl"
+},
+{
+"file": "piano/60_0_0.flac",
+"note": 60,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.631,
+"source": "vcsl"
+},
+{
+"file": "piano/60_1_0.flac",
+"note": 60,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.743,
+"source": "vcsl"
+},
+{
+"file": "piano/72_0_0.flac",
+"note": 72,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.689,
+"source": "vcsl"
+},
+{
+"file": "piano/72_1_0.flac",
+"note": 72,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.86,
+"source": "vcsl"
+},
+{
+"file": "piano/84_0_0.flac",
+"note": 84,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.541,
+"source": "vcsl"
+},
+{
+"file": "piano/84_1_0.flac",
+"note": 84,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.532,
+"source": "vcsl"
+},
+{
+"file": "piano/96_0_0.flac",
+"note": 96,
+"layer": 0,
+"cents": 16.0,
+"peak": 0.569,
+"source": "vcsl"
+},
+{
+"file": "piano/96_1_0.flac",
+"note": 96,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.633,
+"source": "vcsl"
+},
+{
+"file": "piano/26_0_0.flac",
+"note": 26,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.66,
+"source": "vcsl"
+},
+{
+"file": "piano/26_1_0.flac",
+"note": 26,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.737,
+"source": "vcsl"
+},
+{
+"file": "piano/38_0_0.flac",
+"note": 38,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.67,
+"source": "vcsl"
+},
+{
+"file": "piano/38_1_0.flac",
+"note": 38,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.661,
+"source": "vcsl"
+},
+{
+"file": "piano/50_0_0.flac",
+"note": 50,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.575,
+"source": "vcsl"
+},
+{
+"file": "piano/50_1_0.flac",
+"note": 50,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.691,
+"source": "vcsl"
+},
+{
+"file": "piano/62_0_0.flac",
+"note": 62,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.591,
+"source": "vcsl"
+},
+{
+"file": "piano/62_1_0.flac",
+"note": 62,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.636,
+"source": "vcsl"
+},
+{
+"file": "piano/74_0_0.flac",
+"note": 74,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.511,
+"source": "vcsl"
+},
+{
+"file": "piano/74_1_0.flac",
+"note": 74,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.56,
+"source": "vcsl"
+},
+{
+"file": "piano/86_0_0.flac",
+"note": 86,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.561,
+"source": "vcsl"
+},
+{
+"file": "piano/86_1_0.flac",
+"note": 86,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.641,
+"source": "vcsl"
+},
+{
+"file": "piano/98_0_0.flac",
+"note": 98,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.6,
+"source": "vcsl"
+},
+{
+"file": "piano/98_1_0.flac",
+"note": 98,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.718,
+"source": "vcsl"
+},
+{
+"file": "piano/28_0_0.flac",
+"note": 28,
+"layer": 0,
+"cents": -20.0,
+"peak": 0.722,
+"source": "vcsl"
+},
+{
+"file": "piano/28_1_0.flac",
+"note": 28,
+"layer": 1,
+"cents": -16.0,
+"peak": 0.792,
+"source": "vcsl"
+},
+{
+"file": "piano/40_0_0.flac",
+"note": 40,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.607,
+"source": "vcsl"
+},
+{
+"file": "piano/40_1_0.flac",
+"note": 40,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.724,
+"source": "vcsl"
+},
+{
+"file": "piano/52_0_0.flac",
+"note": 52,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.505,
+"source": "vcsl"
+},
+{
+"file": "piano/52_1_0.flac",
+"note": 52,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.626,
+"source": "vcsl"
+},
+{
+"file": "piano/64_0_0.flac",
+"note": 64,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.679,
+"source": "vcsl"
+},
+{
+"file": "piano/64_1_0.flac",
+"note": 64,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.71,
+"source": "vcsl"
+},
+{
+"file": "piano/76_0_0.flac",
+"note": 76,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.413,
+"source": "vcsl"
+},
+{
+"file": "piano/76_1_0.flac",
+"note": 76,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.465,
+"source": "vcsl"
+},
+{
+"file": "piano/88_0_0.flac",
+"note": 88,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.476,
+"source": "vcsl"
+},
+{
+"file": "piano/88_1_0.flac",
+"note": 88,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.495,
+"source": "vcsl"
+},
+{
+"file": "piano/100_0_0.flac",
+"note": 100,
+"layer": 0,
+"cents": 16.0,
+"peak": 0.379,
+"source": "vcsl"
+},
+{
+"file": "piano/100_1_0.flac",
+"note": 100,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.456,
+"source": "vcsl"
+},
+{
+"file": "piano/30_0_0.flac",
+"note": 30,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.756,
+"source": "vcsl"
+},
+{
+"file": "piano/30_1_0.flac",
+"note": 30,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.9,
+"source": "vcsl"
+},
+{
+"file": "piano/42_0_0.flac",
+"note": 42,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.851,
+"source": "vcsl"
+},
+{
+"file": "piano/42_1_0.flac",
+"note": 42,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.861,
+"source": "vcsl"
+},
+{
+"file": "piano/54_0_0.flac",
+"note": 54,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.462,
+"source": "vcsl"
+},
+{
+"file": "piano/54_1_0.flac",
+"note": 54,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.502,
+"source": "vcsl"
+},
+{
+"file": "piano/66_0_0.flac",
+"note": 66,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.477,
+"source": "vcsl"
+},
+{
+"file": "piano/66_1_0.flac",
+"note": 66,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.645,
+"source": "vcsl"
+},
+{
+"file": "piano/78_0_0.flac",
+"note": 78,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.611,
+"source": "vcsl"
+},
+{
+"file": "piano/78_1_0.flac",
+"note": 78,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.703,
+"source": "vcsl"
+},
+{
+"file": "piano/90_0_0.flac",
+"note": 90,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.318,
+"source": "vcsl"
+},
+{
+"file": "piano/90_1_0.flac",
+"note": 90,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.33,
+"source": "vcsl"
+},
+{
+"file": "piano/102_0_0.flac",
+"note": 102,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.396,
+"source": "vcsl"
+},
+{
+"file": "piano/102_1_0.flac",
+"note": 102,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.406,
+"source": "vcsl"
+},
+{
+"file": "piano/32_0_0.flac",
+"note": 32,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.763,
+"source": "vcsl"
+},
+{
+"file": "piano/32_1_0.flac",
+"note": 32,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.9,
+"source": "vcsl"
+},
+{
+"file": "piano/44_0_0.flac",
+"note": 44,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.638,
+"source": "vcsl"
+},
+{
+"file": "piano/44_1_0.flac",
+"note": 44,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.68,
+"source": "vcsl"
+},
+{
+"file": "piano/56_0_0.flac",
+"note": 56,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.46,
+"source": "vcsl"
+},
+{
+"file": "piano/56_1_0.flac",
+"note": 56,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.517,
+"source": "vcsl"
+},
+{
+"file": "piano/68_0_0.flac",
+"note": 68,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.631,
+"source": "vcsl"
+},
+{
+"file": "piano/68_1_0.flac",
+"note": 68,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.816,
+"source": "vcsl"
+},
+{
+"file": "piano/80_0_0.flac",
+"note": 80,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.581,
+"source": "vcsl"
+},
+{
+"file": "piano/80_1_0.flac",
+"note": 80,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.649,
+"source": "vcsl"
+},
+{
+"file": "piano/92_0_0.flac",
+"note": 92,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.374,
+"source": "vcsl"
+},
+{
+"file": "piano/92_1_0.flac",
+"note": 92,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.414,
+"source": "vcsl"
+},
+{
+"file": "piano/104_0_0.flac",
+"note": 104,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.571,
+"source": "vcsl"
+},
+{
+"file": "piano/104_1_0.flac",
+"note": 104,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.641,
+"source": "vcsl"
+}
+],
+"harp": [
+{
+"file": "harp/45_1_0.flac",
+"note": 45,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.234,
+"source": "vcsl"
+},
+{
+"file": "harp/45_0_0.flac",
+"note": 45,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.096,
+"source": "vcsl"
+},
+{
+"file": "harp/69_1_0.flac",
+"note": 69,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.9,
+"source": "vcsl"
+},
+{
+"file": "harp/69_0_0.flac",
+"note": 69,
+"layer": 0,
+"cents": -12.0,
+"peak": 0.421,
+"source": "vcsl"
+},
+{
+"file": "harp/93_1_0.flac",
+"note": 93,
+"layer": 1,
+"cents": -20.0,
+"peak": 0.244,
+"source": "vcsl"
+},
+{
+"file": "harp/93_0_0.flac",
+"note": 93,
+"layer": 0,
+"cents": -20.0,
+"peak": 0.144,
+"source": "vcsl"
+},
+{
+"file": "harp/35_1_0.flac",
+"note": 35,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.114,
+"source": "vcsl"
+},
+{
+"file": "harp/35_0_0.flac",
+"note": 35,
+"layer": 0,
+"cents": -20.0,
+"peak": 0.025,
+"source": "vcsl"
+},
+{
+"file": "harp/59_1_0.flac",
+"note": 59,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.255,
+"source": "vcsl"
+},
+{
+"file": "harp/59_0_0.flac",
+"note": 59,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.154,
+"source": "vcsl"
+},
+{
+"file": "harp/83_1_0.flac",
+"note": 83,
+"layer": 1,
+"cents": -16.0,
+"peak": 0.303,
+"source": "vcsl"
+},
+{
+"file": "harp/83_0_0.flac",
+"note": 83,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.139,
+"source": "vcsl"
+},
+{
+"file": "harp/95_1_0.flac",
+"note": 95,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.606,
+"source": "vcsl"
+},
+{
+"file": "harp/95_0_0.flac",
+"note": 95,
+"layer": 0,
+"cents": -12.0,
+"peak": 0.126,
+"source": "vcsl"
+},
+{
+"file": "harp/48_1_0.flac",
+"note": 48,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.204,
+"source": "vcsl"
+},
+{
+"file": "harp/48_0_0.flac",
+"note": 48,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.053,
+"source": "vcsl"
+},
+{
+"file": "harp/72_1_0.flac",
+"note": 72,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.869,
+"source": "vcsl"
+},
+{
+"file": "harp/72_0_0.flac",
+"note": 72,
+"layer": 0,
+"cents": -12.0,
+"peak": 0.355,
+"source": "vcsl"
+},
+{
+"file": "harp/38_1_0.flac",
+"note": 38,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.255,
+"source": "vcsl"
+},
+{
+"file": "harp/38_0_0.flac",
+"note": 38,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.057,
+"source": "vcsl"
+},
+{
+"file": "harp/62_1_0.flac",
+"note": 62,
+"layer": 1,
+"cents": -16.0,
+"peak": 0.625,
+"source": "vcsl"
+},
+{
+"file": "harp/62_0_0.flac",
+"note": 62,
+"layer": 0,
+"cents": -12.0,
+"peak": 0.242,
+"source": "vcsl"
+},
+{
+"file": "harp/86_1_0.flac",
+"note": 86,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.467,
+"source": "vcsl"
+},
+{
+"file": "harp/86_0_0.flac",
+"note": 86,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.21,
+"source": "vcsl"
+},
+{
+"file": "harp/98_1_0.flac",
+"note": 98,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.201,
+"source": "vcsl"
+},
+{
+"file": "harp/28_1_0.flac",
+"note": 28,
+"layer": 1,
+"cents": -28.0,
+"peak": 0.065,
+"source": "vcsl"
+},
+{
+"file": "harp/52_1_0.flac",
+"note": 52,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.238,
+"source": "vcsl"
+},
+{
+"file": "harp/52_0_0.flac",
+"note": 52,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.111,
+"source": "vcsl"
+},
+{
+"file": "harp/76_1_0.flac",
+"note": 76,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.629,
+"source": "vcsl"
+},
+{
+"file": "harp/76_0_0.flac",
+"note": 76,
+"layer": 0,
+"cents": -12.0,
+"peak": 0.261,
+"source": "vcsl"
+},
+{
+"file": "harp/41_1_0.flac",
+"note": 41,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.161,
+"source": "vcsl"
+},
+{
+"file": "harp/41_0_0.flac",
+"note": 41,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.038,
+"source": "vcsl"
+},
+{
+"file": "harp/65_1_0.flac",
+"note": 65,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.5,
+"source": "vcsl"
+},
+{
+"file": "harp/65_0_0.flac",
+"note": 65,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.246,
+"source": "vcsl"
+},
+{
+"file": "harp/89_1_0.flac",
+"note": 89,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.463,
+"source": "vcsl"
+},
+{
+"file": "harp/89_0_0.flac",
+"note": 89,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.131,
+"source": "vcsl"
+},
+{
+"file": "harp/101_1_0.flac",
+"note": 101,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.442,
+"source": "vcsl"
+},
+{
+"file": "harp/31_1_0.flac",
+"note": 31,
+"layer": 1,
+"cents": -28.0,
+"peak": 0.086,
+"source": "vcsl"
+},
+{
+"file": "harp/55_1_0.flac",
+"note": 55,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.47,
+"source": "vcsl"
+},
+{
+"file": "harp/55_0_0.flac",
+"note": 55,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.17,
+"source": "vcsl"
+},
+{
+"file": "harp/79_1_0.flac",
+"note": 79,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.458,
+"source": "vcsl"
+},
+{
+"file": "harp/79_0_0.flac",
+"note": 79,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.226,
+"source": "vcsl"
+}
+],
+"violins": [
+{
+"file": "violins/57_0_0.flac",
+"note": 57,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.246,
+"source": "vsco"
+},
+{
+"file": "violins/57_1_0.flac",
+"note": 57,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.451,
+"source": "vsco"
+},
+{
+"file": "violins/69_0_0.flac",
+"note": 69,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.367,
+"source": "vsco"
+},
+{
+"file": "violins/69_1_0.flac",
+"note": 69,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.583,
+"source": "vsco"
+},
+{
+"file": "violins/59_0_0.flac",
+"note": 59,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.219,
+"source": "vsco"
+},
+{
+"file": "violins/59_1_0.flac",
+"note": 59,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.568,
+"source": "vsco"
+},
+{
+"file": "violins/83_0_0.flac",
+"note": 83,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.184,
+"source": "vsco"
+},
+{
+"file": "violins/83_1_0.flac",
+"note": 83,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.788,
+"source": "vsco"
+},
+{
+"file": "violins/72_0_0.flac",
+"note": 72,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.42,
+"source": "vsco"
+},
+{
+"file": "violins/72_1_0.flac",
+"note": 72,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "violins/62_0_0.flac",
+"note": 62,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.279,
+"source": "vsco"
+},
+{
+"file": "violins/62_1_0.flac",
+"note": 62,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.442,
+"source": "vsco"
+},
+{
+"file": "violins/86_0_0.flac",
+"note": 86,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.355,
+"source": "vsco"
+},
+{
+"file": "violins/86_1_0.flac",
+"note": 86,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.843,
+"source": "vsco"
+},
+{
+"file": "violins/76_0_0.flac",
+"note": 76,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.283,
+"source": "vsco"
+},
+{
+"file": "violins/76_1_0.flac",
+"note": 76,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.502,
+"source": "vsco"
+},
+{
+"file": "violins/66_0_0.flac",
+"note": 66,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.226,
+"source": "vsco"
+},
+{
+"file": "violins/66_1_0.flac",
+"note": 66,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.579,
+"source": "vsco"
+},
+{
+"file": "violins/55_0_0.flac",
+"note": 55,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.177,
+"source": "vsco"
+},
+{
+"file": "violins/55_1_0.flac",
+"note": 55,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.441,
+"source": "vsco"
+},
+{
+"file": "violins/79_0_0.flac",
+"note": 79,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.414,
+"source": "vsco"
+},
+{
+"file": "violins/79_1_0.flac",
+"note": 79,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.775,
+"source": "vsco"
+}
+],
+"violas": [
+{
+"file": "violas/69_0_0.flac",
+"note": 69,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.068,
+"source": "vsco"
+},
+{
+"file": "violas/69_1_0.flac",
+"note": 69,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "violas/59_0_0.flac",
+"note": 59,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.094,
+"source": "vsco"
+},
+{
+"file": "violas/59_1_0.flac",
+"note": 59,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.683,
+"source": "vsco"
+},
+{
+"file": "violas/83_0_0.flac",
+"note": 83,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.066,
+"source": "vsco"
+},
+{
+"file": "violas/83_1_0.flac",
+"note": 83,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.418,
+"source": "vsco"
+},
+{
+"file": "violas/48_0_0.flac",
+"note": 48,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.078,
+"source": "vsco"
+},
+{
+"file": "violas/48_1_0.flac",
+"note": 48,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.531,
+"source": "vsco"
+},
+{
+"file": "violas/72_0_0.flac",
+"note": 72,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.115,
+"source": "vsco"
+},
+{
+"file": "violas/72_1_0.flac",
+"note": 72,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.635,
+"source": "vsco"
+},
+{
+"file": "violas/50_0_0.flac",
+"note": 50,
+"layer": 0,
+"cents": -0.0,
+"peak": 0.115,
+"source": "vsco"
+},
+{
+"file": "violas/50_1_0.flac",
+"note": 50,
+"layer": 1,
+"cents": -0.0,
+"peak": 0.576,
+"source": "vsco"
+},
+{
+"file": "violas/62_0_0.flac",
+"note": 62,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.085,
+"source": "vsco"
+},
+{
+"file": "violas/62_1_0.flac",
+"note": 62,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.533,
+"source": "vsco"
+},
+{
+"file": "violas/86_0_0.flac",
+"note": 86,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.08,
+"source": "vsco"
+},
+{
+"file": "violas/86_1_0.flac",
+"note": 86,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.459,
+"source": "vsco"
+},
+{
+"file": "violas/52_0_0.flac",
+"note": 52,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.083,
+"source": "vsco"
+},
+{
+"file": "violas/52_1_0.flac",
+"note": 52,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.622,
+"source": "vsco"
+},
+{
+"file": "violas/76_0_0.flac",
+"note": 76,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.083,
+"source": "vsco"
+},
+{
+"file": "violas/76_1_0.flac",
+"note": 76,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.646,
+"source": "vsco"
+},
+{
+"file": "violas/65_0_0.flac",
+"note": 65,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.095,
+"source": "vsco"
+},
+{
+"file": "violas/65_1_0.flac",
+"note": 65,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.615,
+"source": "vsco"
+},
+{
+"file": "violas/55_0_0.flac",
+"note": 55,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.141,
+"source": "vsco"
+},
+{
+"file": "violas/55_1_0.flac",
+"note": 55,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.697,
+"source": "vsco"
+},
+{
+"file": "violas/79_0_0.flac",
+"note": 79,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.213,
+"source": "vsco"
+},
+{
+"file": "violas/79_1_0.flac",
+"note": 79,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.603,
+"source": "vsco"
+}
+],
+"cellos": [
+{
+"file": "cellos/57_0_0.flac",
+"note": 57,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.077,
+"source": "vsco"
+},
+{
+"file": "cellos/57_1_0.flac",
+"note": 57,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.621,
+"source": "vsco"
+},
+{
+"file": "cellos/47_0_0.flac",
+"note": 47,
+"layer": 0,
+"cents": -0.0,
+"peak": 0.122,
+"source": "vsco"
+},
+{
+"file": "cellos/47_1_0.flac",
+"note": 47,
+"layer": 1,
+"cents": -0.0,
+"peak": 0.702,
+"source": "vsco"
+},
+{
+"file": "cellos/71_0_0.flac",
+"note": 71,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.081,
+"source": "vsco"
+},
+{
+"file": "cellos/71_1_0.flac",
+"note": 71,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.513,
+"source": "vsco"
+},
+{
+"file": "cellos/36_0_0.flac",
+"note": 36,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.205,
+"source": "vsco"
+},
+{
+"file": "cellos/36_1_0.flac",
+"note": 36,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.844,
+"source": "vsco"
+},
+{
+"file": "cellos/60_0_0.flac",
+"note": 60,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.112,
+"source": "vsco"
+},
+{
+"file": "cellos/60_1_0.flac",
+"note": 60,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.644,
+"source": "vsco"
+},
+{
+"file": "cellos/50_0_0.flac",
+"note": 50,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.154,
+"source": "vsco"
+},
+{
+"file": "cellos/50_1_0.flac",
+"note": 50,
+"layer": 1,
+"cents": -0.0,
+"peak": 0.797,
+"source": "vsco"
+},
+{
+"file": "cellos/74_0_0.flac",
+"note": 74,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.089,
+"source": "vsco"
+},
+{
+"file": "cellos/74_1_0.flac",
+"note": 74,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.42,
+"source": "vsco"
+},
+{
+"file": "cellos/40_0_0.flac",
+"note": 40,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.078,
+"source": "vsco"
+},
+{
+"file": "cellos/40_0_1.flac",
+"note": 40,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.108,
+"source": "vsco"
+},
+{
+"file": "cellos/40_1_0.flac",
+"note": 40,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.723,
+"source": "vsco"
+},
+{
+"file": "cellos/64_0_0.flac",
+"note": 64,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.143,
+"source": "vsco"
+},
+{
+"file": "cellos/64_1_0.flac",
+"note": 64,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "cellos/53_0_0.flac",
+"note": 53,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.098,
+"source": "vsco"
+},
+{
+"file": "cellos/53_1_0.flac",
+"note": 53,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.646,
+"source": "vsco"
+},
+{
+"file": "cellos/77_0_0.flac",
+"note": 77,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.072,
+"source": "vsco"
+},
+{
+"file": "cellos/77_1_0.flac",
+"note": 77,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.395,
+"source": "vsco"
+},
+{
+"file": "cellos/43_0_0.flac",
+"note": 43,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.146,
+"source": "vsco"
+},
+{
+"file": "cellos/43_1_0.flac",
+"note": 43,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.737,
+"source": "vsco"
+},
+{
+"file": "cellos/67_0_0.flac",
+"note": 67,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.115,
+"source": "vsco"
+},
+{
+"file": "cellos/67_1_0.flac",
+"note": 67,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.662,
+"source": "vsco"
+}
+],
+"basses": [
+{
+"file": "basses/34_0_0.flac",
+"note": 34,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.149,
+"source": "vsco"
+},
+{
+"file": "basses/34_1_0.flac",
+"note": 34,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.559,
+"source": "vsco"
+},
+{
+"file": "basses/45_0_0.flac",
+"note": 45,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.385,
+"source": "vsco"
+},
+{
+"file": "basses/45_1_0.flac",
+"note": 45,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "basses/59_0_0.flac",
+"note": 59,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.204,
+"source": "vsco"
+},
+{
+"file": "basses/59_1_0.flac",
+"note": 59,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.824,
+"source": "vsco"
+},
+{
+"file": "basses/49_0_0.flac",
+"note": 49,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.151,
+"source": "vsco"
+},
+{
+"file": "basses/49_1_0.flac",
+"note": 49,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.357,
+"source": "vsco"
+},
+{
+"file": "basses/36_0_0.flac",
+"note": 36,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.123,
+"source": "vsco"
+},
+{
+"file": "basses/36_1_0.flac",
+"note": 36,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.503,
+"source": "vsco"
+},
+{
+"file": "basses/38_0_0.flac",
+"note": 38,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.088,
+"source": "vsco"
+},
+{
+"file": "basses/38_1_0.flac",
+"note": 38,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.362,
+"source": "vsco"
+},
+{
+"file": "basses/40_0_0.flac",
+"note": 40,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.05,
+"source": "vsco"
+},
+{
+"file": "basses/40_1_0.flac",
+"note": 40,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.346,
+"source": "vsco"
+},
+{
+"file": "basses/52_0_0.flac",
+"note": 52,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.132,
+"source": "vsco"
+},
+{
+"file": "basses/52_1_0.flac",
+"note": 52,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.295,
+"source": "vsco"
+},
+{
+"file": "basses/30_0_0.flac",
+"note": 30,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.076,
+"source": "vsco"
+},
+{
+"file": "basses/30_1_0.flac",
+"note": 30,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.413,
+"source": "vsco"
+},
+{
+"file": "basses/42_0_0.flac",
+"note": 42,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.107,
+"source": "vsco"
+},
+{
+"file": "basses/42_1_0.flac",
+"note": 42,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.273,
+"source": "vsco"
+},
+{
+"file": "basses/44_0_0.flac",
+"note": 44,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.199,
+"source": "vsco"
+},
+{
+"file": "basses/44_1_0.flac",
+"note": 44,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.819,
+"source": "vsco"
+},
+{
+"file": "basses/56_0_0.flac",
+"note": 56,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.182,
+"source": "vsco"
+},
+{
+"file": "basses/56_1_0.flac",
+"note": 56,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.686,
+"source": "vsco"
+},
+{
+"file": "basses/31_0_0.flac",
+"note": 31,
+"layer": 0,
+"cents": -0.0,
+"peak": 0.058,
+"source": "vsco"
+},
+{
+"file": "basses/31_1_0.flac",
+"note": 31,
+"layer": 1,
+"cents": -0.0,
+"peak": 0.347,
+"source": "vsco"
+}
+],
+"violins_short": [
+{
+"file": "violins_short/57_0_0.flac",
+"note": 57,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.223,
+"source": "vsco"
+},
+{
+"file": "violins_short/57_0_1.flac",
+"note": 57,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.15,
+"source": "vsco"
+},
+{
+"file": "violins_short/57_1_0.flac",
+"note": 57,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.349,
+"source": "vsco"
+},
+{
+"file": "violins_short/57_1_1.flac",
+"note": 57,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.522,
+"source": "vsco"
+},
+{
+"file": "violins_short/69_0_0.flac",
+"note": 69,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.111,
+"source": "vsco"
+},
+{
+"file": "violins_short/69_0_1.flac",
+"note": 69,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.103,
+"source": "vsco"
+},
+{
+"file": "violins_short/69_1_0.flac",
+"note": 69,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.418,
+"source": "vsco"
+},
+{
+"file": "violins_short/69_1_1.flac",
+"note": 69,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.363,
+"source": "vsco"
+},
+{
+"file": "violins_short/59_0_0.flac",
+"note": 59,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.345,
+"source": "vsco"
+},
+{
+"file": "violins_short/59_0_1.flac",
+"note": 59,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.33,
+"source": "vsco"
+},
+{
+"file": "violins_short/59_1_0.flac",
+"note": 59,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.632,
+"source": "vsco"
+},
+{
+"file": "violins_short/59_1_1.flac",
+"note": 59,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.828,
+"source": "vsco"
+},
+{
+"file": "violins_short/83_0_0.flac",
+"note": 83,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.262,
+"source": "vsco"
+},
+{
+"file": "violins_short/83_0_1.flac",
+"note": 83,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.296,
+"source": "vsco"
+},
+{
+"file": "violins_short/83_1_0.flac",
+"note": 83,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "violins_short/83_1_1.flac",
+"note": 83,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.594,
+"source": "vsco"
+},
+{
+"file": "violins_short/72_0_0.flac",
+"note": 72,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.214,
+"source": "vsco"
+},
+{
+"file": "violins_short/72_0_1.flac",
+"note": 72,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.187,
+"source": "vsco"
+},
+{
+"file": "violins_short/72_1_0.flac",
+"note": 72,
+"layer": 1,
+"cents": -20.0,
+"peak": 0.67,
+"source": "vsco"
+},
+{
+"file": "violins_short/72_1_1.flac",
+"note": 72,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.557,
+"source": "vsco"
+},
+{
+"file": "violins_short/62_0_0.flac",
+"note": 62,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.086,
+"source": "vsco"
+},
+{
+"file": "violins_short/62_0_1.flac",
+"note": 62,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.155,
+"source": "vsco"
+},
+{
+"file": "violins_short/62_1_0.flac",
+"note": 62,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.503,
+"source": "vsco"
+},
+{
+"file": "violins_short/62_1_1.flac",
+"note": 62,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.404,
+"source": "vsco"
+},
+{
+"file": "violins_short/86_0_0.flac",
+"note": 86,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.207,
+"source": "vsco"
+},
+{
+"file": "violins_short/86_0_1.flac",
+"note": 86,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.304,
+"source": "vsco"
+},
+{
+"file": "violins_short/86_1_0.flac",
+"note": 86,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.668,
+"source": "vsco"
+},
+{
+"file": "violins_short/86_1_1.flac",
+"note": 86,
+"layer": 1,
+"cents": -20.0,
+"peak": 0.677,
+"source": "vsco"
+},
+{
+"file": "violins_short/76_0_0.flac",
+"note": 76,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.154,
+"source": "vsco"
+},
+{
+"file": "violins_short/76_0_1.flac",
+"note": 76,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.282,
+"source": "vsco"
+},
+{
+"file": "violins_short/76_1_0.flac",
+"note": 76,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.412,
+"source": "vsco"
+},
+{
+"file": "violins_short/76_1_1.flac",
+"note": 76,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.336,
+"source": "vsco"
+},
+{
+"file": "violins_short/66_0_0.flac",
+"note": 66,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.101,
+"source": "vsco"
+},
+{
+"file": "violins_short/66_0_1.flac",
+"note": 66,
+"layer": 0,
+"cents": 16.0,
+"peak": 0.161,
+"source": "vsco"
+},
+{
+"file": "violins_short/66_1_0.flac",
+"note": 66,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.389,
+"source": "vsco"
+},
+{
+"file": "violins_short/66_1_1.flac",
+"note": 66,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.379,
+"source": "vsco"
+},
+{
+"file": "violins_short/55_0_0.flac",
+"note": 55,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.209,
+"source": "vsco"
+},
+{
+"file": "violins_short/55_0_1.flac",
+"note": 55,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.2,
+"source": "vsco"
+},
+{
+"file": "violins_short/55_1_0.flac",
+"note": 55,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.134,
+"source": "vsco"
+},
+{
+"file": "violins_short/55_1_1.flac",
+"note": 55,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.185,
+"source": "vsco"
+},
+{
+"file": "violins_short/79_0_0.flac",
+"note": 79,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.296,
+"source": "vsco"
+},
+{
+"file": "violins_short/79_0_1.flac",
+"note": 79,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.197,
+"source": "vsco"
+},
+{
+"file": "violins_short/79_1_0.flac",
+"note": 79,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.641,
+"source": "vsco"
+},
+{
+"file": "violins_short/79_1_1.flac",
+"note": 79,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.837,
+"source": "vsco"
+}
+],
+"violas_short": [
+{
+"file": "violas_short/69_0_0.flac",
+"note": 69,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.129,
+"source": "vsco"
+},
+{
+"file": "violas_short/69_0_1.flac",
+"note": 69,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.093,
+"source": "vsco"
+},
+{
+"file": "violas_short/69_1_0.flac",
+"note": 69,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.539,
+"source": "vsco"
+},
+{
+"file": "violas_short/69_1_1.flac",
+"note": 69,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.305,
+"source": "vsco"
+},
+{
+"file": "violas_short/59_0_0.flac",
+"note": 59,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.055,
+"source": "vsco"
+},
+{
+"file": "violas_short/59_0_1.flac",
+"note": 59,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.057,
+"source": "vsco"
+},
+{
+"file": "violas_short/59_1_0.flac",
+"note": 59,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.313,
+"source": "vsco"
+},
+{
+"file": "violas_short/59_1_1.flac",
+"note": 59,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.243,
+"source": "vsco"
+},
+{
+"file": "violas_short/83_0_0.flac",
+"note": 83,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.07,
+"source": "vsco"
+},
+{
+"file": "violas_short/83_0_1.flac",
+"note": 83,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.167,
+"source": "vsco"
+},
+{
+"file": "violas_short/83_1_0.flac",
+"note": 83,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.391,
+"source": "vsco"
+},
+{
+"file": "violas_short/83_1_1.flac",
+"note": 83,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.323,
+"source": "vsco"
+},
+{
+"file": "violas_short/48_0_0.flac",
+"note": 48,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.186,
+"source": "vsco"
+},
+{
+"file": "violas_short/48_0_1.flac",
+"note": 48,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.186,
+"source": "vsco"
+},
+{
+"file": "violas_short/48_1_0.flac",
+"note": 48,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.412,
+"source": "vsco"
+},
+{
+"file": "violas_short/48_1_1.flac",
+"note": 48,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.397,
+"source": "vsco"
+},
+{
+"file": "violas_short/72_0_0.flac",
+"note": 72,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.086,
+"source": "vsco"
+},
+{
+"file": "violas_short/72_0_1.flac",
+"note": 72,
+"layer": 0,
+"cents": -16.0,
+"peak": 0.076,
+"source": "vsco"
+},
+{
+"file": "violas_short/72_1_0.flac",
+"note": 72,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.387,
+"source": "vsco"
+},
+{
+"file": "violas_short/72_1_1.flac",
+"note": 72,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "violas_short/62_0_0.flac",
+"note": 62,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.075,
+"source": "vsco"
+},
+{
+"file": "violas_short/62_0_1.flac",
+"note": 62,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.069,
+"source": "vsco"
+},
+{
+"file": "violas_short/62_1_0.flac",
+"note": 62,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.304,
+"source": "vsco"
+},
+{
+"file": "violas_short/62_1_1.flac",
+"note": 62,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.219,
+"source": "vsco"
+},
+{
+"file": "violas_short/86_0_0.flac",
+"note": 86,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.082,
+"source": "vsco"
+},
+{
+"file": "violas_short/86_0_1.flac",
+"note": 86,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.102,
+"source": "vsco"
+},
+{
+"file": "violas_short/86_1_0.flac",
+"note": 86,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.629,
+"source": "vsco"
+},
+{
+"file": "violas_short/86_1_1.flac",
+"note": 86,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.449,
+"source": "vsco"
+},
+{
+"file": "violas_short/52_0_0.flac",
+"note": 52,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.042,
+"source": "vsco"
+},
+{
+"file": "violas_short/52_0_1.flac",
+"note": 52,
+"layer": 0,
+"cents": -28.0,
+"peak": 0.042,
+"source": "vsco"
+},
+{
+"file": "violas_short/52_1_0.flac",
+"note": 52,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.188,
+"source": "vsco"
+},
+{
+"file": "violas_short/52_1_1.flac",
+"note": 52,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.162,
+"source": "vsco"
+},
+{
+"file": "violas_short/76_0_0.flac",
+"note": 76,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.072,
+"source": "vsco"
+},
+{
+"file": "violas_short/76_0_1.flac",
+"note": 76,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.095,
+"source": "vsco"
+},
+{
+"file": "violas_short/76_1_0.flac",
+"note": 76,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.561,
+"source": "vsco"
+},
+{
+"file": "violas_short/76_1_1.flac",
+"note": 76,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.482,
+"source": "vsco"
+},
+{
+"file": "violas_short/65_0_0.flac",
+"note": 65,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.081,
+"source": "vsco"
+},
+{
+"file": "violas_short/65_0_1.flac",
+"note": 65,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.065,
+"source": "vsco"
+},
+{
+"file": "violas_short/65_1_0.flac",
+"note": 65,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.404,
+"source": "vsco"
+},
+{
+"file": "violas_short/65_1_1.flac",
+"note": 65,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.22,
+"source": "vsco"
+},
+{
+"file": "violas_short/55_0_0.flac",
+"note": 55,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.07,
+"source": "vsco"
+},
+{
+"file": "violas_short/55_0_1.flac",
+"note": 55,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.096,
+"source": "vsco"
+},
+{
+"file": "violas_short/55_1_0.flac",
+"note": 55,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.317,
+"source": "vsco"
+},
+{
+"file": "violas_short/55_1_1.flac",
+"note": 55,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.313,
+"source": "vsco"
+},
+{
+"file": "violas_short/79_0_0.flac",
+"note": 79,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.151,
+"source": "vsco"
+},
+{
+"file": "violas_short/79_0_1.flac",
+"note": 79,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.116,
+"source": "vsco"
+},
+{
+"file": "violas_short/79_1_0.flac",
+"note": 79,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.428,
+"source": "vsco"
+},
+{
+"file": "violas_short/79_1_1.flac",
+"note": 79,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.432,
+"source": "vsco"
+}
+],
+"cellos_short": [
+{
+"file": "cellos_short/57_0_0.flac",
+"note": 57,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.105,
+"source": "vsco"
+},
+{
+"file": "cellos_short/57_0_1.flac",
+"note": 57,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.153,
+"source": "vsco"
+},
+{
+"file": "cellos_short/57_1_0.flac",
+"note": 57,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.82,
+"source": "vsco"
+},
+{
+"file": "cellos_short/57_1_1.flac",
+"note": 57,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.858,
+"source": "vsco"
+},
+{
+"file": "cellos_short/47_0_0.flac",
+"note": 47,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.145,
+"source": "vsco"
+},
+{
+"file": "cellos_short/47_0_1.flac",
+"note": 47,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.146,
+"source": "vsco"
+},
+{
+"file": "cellos_short/47_1_0.flac",
+"note": 47,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.507,
+"source": "vsco"
+},
+{
+"file": "cellos_short/47_1_1.flac",
+"note": 47,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.506,
+"source": "vsco"
+},
+{
+"file": "cellos_short/71_0_0.flac",
+"note": 71,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.149,
+"source": "vsco"
+},
+{
+"file": "cellos_short/71_0_1.flac",
+"note": 71,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.156,
+"source": "vsco"
+},
+{
+"file": "cellos_short/71_1_0.flac",
+"note": 71,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.612,
+"source": "vsco"
+},
+{
+"file": "cellos_short/71_1_1.flac",
+"note": 71,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.638,
+"source": "vsco"
+},
+{
+"file": "cellos_short/36_0_0.flac",
+"note": 36,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.113,
+"source": "vsco"
+},
+{
+"file": "cellos_short/36_0_1.flac",
+"note": 36,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.152,
+"source": "vsco"
+},
+{
+"file": "cellos_short/36_1_0.flac",
+"note": 36,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.697,
+"source": "vsco"
+},
+{
+"file": "cellos_short/36_1_1.flac",
+"note": 36,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.776,
+"source": "vsco"
+},
+{
+"file": "cellos_short/60_0_0.flac",
+"note": 60,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.194,
+"source": "vsco"
+},
+{
+"file": "cellos_short/60_0_1.flac",
+"note": 60,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.208,
+"source": "vsco"
+},
+{
+"file": "cellos_short/60_1_0.flac",
+"note": 60,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.548,
+"source": "vsco"
+},
+{
+"file": "cellos_short/60_1_1.flac",
+"note": 60,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.55,
+"source": "vsco"
+},
+{
+"file": "cellos_short/50_0_0.flac",
+"note": 50,
+"layer": 0,
+"cents": -0.0,
+"peak": 0.139,
+"source": "vsco"
+},
+{
+"file": "cellos_short/50_0_1.flac",
+"note": 50,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.164,
+"source": "vsco"
+},
+{
+"file": "cellos_short/50_1_0.flac",
+"note": 50,
+"layer": 1,
+"cents": -0.0,
+"peak": 0.665,
+"source": "vsco"
+},
+{
+"file": "cellos_short/50_1_1.flac",
+"note": 50,
+"layer": 1,
+"cents": -0.0,
+"peak": 0.728,
+"source": "vsco"
+},
+{
+"file": "cellos_short/74_0_0.flac",
+"note": 74,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.131,
+"source": "vsco"
+},
+{
+"file": "cellos_short/74_0_1.flac",
+"note": 74,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.145,
+"source": "vsco"
+},
+{
+"file": "cellos_short/74_1_0.flac",
+"note": 74,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.632,
+"source": "vsco"
+},
+{
+"file": "cellos_short/74_1_1.flac",
+"note": 74,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.747,
+"source": "vsco"
+},
+{
+"file": "cellos_short/40_0_0.flac",
+"note": 40,
+"layer": 0,
+"cents": 28.0,
+"peak": 0.12,
+"source": "vsco"
+},
+{
+"file": "cellos_short/40_0_1.flac",
+"note": 40,
+"layer": 0,
+"cents": 16.0,
+"peak": 0.15,
+"source": "vsco"
+},
+{
+"file": "cellos_short/40_1_0.flac",
+"note": 40,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.569,
+"source": "vsco"
+},
+{
+"file": "cellos_short/40_1_1.flac",
+"note": 40,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.636,
+"source": "vsco"
+},
+{
+"file": "cellos_short/64_0_0.flac",
+"note": 64,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.125,
+"source": "vsco"
+},
+{
+"file": "cellos_short/64_0_1.flac",
+"note": 64,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.128,
+"source": "vsco"
+},
+{
+"file": "cellos_short/64_1_0.flac",
+"note": 64,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.558,
+"source": "vsco"
+},
+{
+"file": "cellos_short/64_1_1.flac",
+"note": 64,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.606,
+"source": "vsco"
+},
+{
+"file": "cellos_short/53_0_0.flac",
+"note": 53,
+"layer": 0,
+"cents": 16.0,
+"peak": 0.176,
+"source": "vsco"
+},
+{
+"file": "cellos_short/53_0_1.flac",
+"note": 53,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.174,
+"source": "vsco"
+},
+{
+"file": "cellos_short/53_1_0.flac",
+"note": 53,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.686,
+"source": "vsco"
+},
+{
+"file": "cellos_short/53_1_1.flac",
+"note": 53,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.703,
+"source": "vsco"
+},
+{
+"file": "cellos_short/77_0_0.flac",
+"note": 77,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.148,
+"source": "vsco"
+},
+{
+"file": "cellos_short/77_0_1.flac",
+"note": 77,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.188,
+"source": "vsco"
+},
+{
+"file": "cellos_short/77_1_0.flac",
+"note": 77,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.505,
+"source": "vsco"
+},
+{
+"file": "cellos_short/77_1_1.flac",
+"note": 77,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.581,
+"source": "vsco"
+},
+{
+"file": "cellos_short/43_0_0.flac",
+"note": 43,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.133,
+"source": "vsco"
+},
+{
+"file": "cellos_short/43_0_1.flac",
+"note": 43,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.125,
+"source": "vsco"
+},
+{
+"file": "cellos_short/43_1_0.flac",
+"note": 43,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.457,
+"source": "vsco"
+},
+{
+"file": "cellos_short/43_1_1.flac",
+"note": 43,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.607,
+"source": "vsco"
+},
+{
+"file": "cellos_short/67_0_0.flac",
+"note": 67,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.252,
+"source": "vsco"
+},
+{
+"file": "cellos_short/67_0_1.flac",
+"note": 67,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.257,
+"source": "vsco"
+},
+{
+"file": "cellos_short/67_1_0.flac",
+"note": 67,
+"layer": 1,
+"cents": -16.0,
+"peak": 0.885,
+"source": "vsco"
+},
+{
+"file": "cellos_short/67_1_1.flac",
+"note": 67,
+"layer": 1,
+"cents": -12.0,
+"peak": 0.9,
+"source": "vsco"
+}
+],
+"cellos_pizz": [
+{
+"file": "cellos_pizz/57_0_0.flac",
+"note": 57,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.227,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/57_0_1.flac",
+"note": 57,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.231,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/57_1_0.flac",
+"note": 57,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.592,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/57_1_1.flac",
+"note": 57,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.692,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/47_0_0.flac",
+"note": 47,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.162,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/47_0_1.flac",
+"note": 47,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.116,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/47_1_0.flac",
+"note": 47,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.487,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/47_1_1.flac",
+"note": 47,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.463,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/71_0_0.flac",
+"note": 71,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.095,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/71_0_1.flac",
+"note": 71,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.175,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/71_1_0.flac",
+"note": 71,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.357,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/71_1_1.flac",
+"note": 71,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.681,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/36_0_0.flac",
+"note": 36,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.158,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/36_0_1.flac",
+"note": 36,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.152,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/36_1_0.flac",
+"note": 36,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.529,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/36_1_1.flac",
+"note": 36,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.615,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/60_0_0.flac",
+"note": 60,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.224,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/60_0_1.flac",
+"note": 60,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.303,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/60_1_0.flac",
+"note": 60,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.882,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/60_1_1.flac",
+"note": 60,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/50_0_0.flac",
+"note": 50,
+"layer": 0,
+"cents": -0.0,
+"peak": 0.099,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/50_0_1.flac",
+"note": 50,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.277,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/50_1_0.flac",
+"note": 50,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.895,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/50_1_1.flac",
+"note": 50,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.487,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/74_0_0.flac",
+"note": 74,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.149,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/74_0_1.flac",
+"note": 74,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.258,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/74_1_0.flac",
+"note": 74,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.547,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/74_1_1.flac",
+"note": 74,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.697,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/40_0_0.flac",
+"note": 40,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.092,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/40_0_1.flac",
+"note": 40,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.101,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/40_1_0.flac",
+"note": 40,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.312,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/40_1_1.flac",
+"note": 40,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.321,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/64_0_0.flac",
+"note": 64,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.224,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/64_0_1.flac",
+"note": 64,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.595,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/64_1_0.flac",
+"note": 64,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.738,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/64_1_1.flac",
+"note": 64,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.876,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/53_0_0.flac",
+"note": 53,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.172,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/53_0_1.flac",
+"note": 53,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.177,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/53_1_0.flac",
+"note": 53,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.536,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/53_1_1.flac",
+"note": 53,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.56,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/77_0_0.flac",
+"note": 77,
+"layer": 0,
+"cents": 28.0,
+"peak": 0.112,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/77_0_1.flac",
+"note": 77,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.353,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/77_1_0.flac",
+"note": 77,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.825,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/77_1_1.flac",
+"note": 77,
+"layer": 1,
+"cents": 24.0,
+"peak": 0.839,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/43_0_0.flac",
+"note": 43,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.2,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/43_0_1.flac",
+"note": 43,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.267,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/43_1_0.flac",
+"note": 43,
+"layer": 1,
+"cents": -8.0,
+"peak": 0.493,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/43_1_1.flac",
+"note": 43,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.343,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/67_0_0.flac",
+"note": 67,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.246,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/67_0_1.flac",
+"note": 67,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.38,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/67_1_0.flac",
+"note": 67,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.561,
+"source": "vsco"
+},
+{
+"file": "cellos_pizz/67_1_1.flac",
+"note": 67,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.787,
+"source": "vsco"
+}
+],
+"basses_pizz": [
+{
+"file": "basses_pizz/34_0_0.flac",
+"note": 34,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.203,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/34_0_1.flac",
+"note": 34,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.294,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/34_1_0.flac",
+"note": 34,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/34_1_1.flac",
+"note": 34,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.669,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/45_0_0.flac",
+"note": 45,
+"layer": 0,
+"cents": 16.0,
+"peak": 0.583,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/45_0_1.flac",
+"note": 45,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.567,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/59_0_0.flac",
+"note": 59,
+"layer": 0,
+"cents": -16.0,
+"peak": 0.123,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/59_0_1.flac",
+"note": 59,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.181,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/49_0_0.flac",
+"note": 49,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.386,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/49_0_1.flac",
+"note": 49,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.421,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/36_0_0.flac",
+"note": 36,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.248,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/36_0_1.flac",
+"note": 36,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.396,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/36_1_0.flac",
+"note": 36,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.62,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/36_1_1.flac",
+"note": 36,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.529,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/38_0_0.flac",
+"note": 38,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.204,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/38_0_1.flac",
+"note": 38,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.261,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/28_0_0.flac",
+"note": 28,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.076,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/28_0_1.flac",
+"note": 28,
+"layer": 0,
+"cents": -0.0,
+"peak": 0.12,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/28_1_0.flac",
+"note": 28,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.861,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/28_1_1.flac",
+"note": 28,
+"layer": 1,
+"cents": -0.0,
+"peak": 0.681,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/40_0_0.flac",
+"note": 40,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.138,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/40_0_1.flac",
+"note": 40,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.217,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/40_1_0.flac",
+"note": 40,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.626,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/40_1_1.flac",
+"note": 40,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.846,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/52_0_0.flac",
+"note": 52,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.266,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/52_0_1.flac",
+"note": 52,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.298,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/30_0_0.flac",
+"note": 30,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.051,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/30_0_1.flac",
+"note": 30,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.072,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/30_1_0.flac",
+"note": 30,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.455,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/30_1_1.flac",
+"note": 30,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.536,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/42_0_0.flac",
+"note": 42,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.258,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/42_0_1.flac",
+"note": 42,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.21,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/44_0_0.flac",
+"note": 44,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.544,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/44_0_1.flac",
+"note": 44,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.423,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/56_0_0.flac",
+"note": 56,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.147,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/56_0_1.flac",
+"note": 56,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.143,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/31_0_0.flac",
+"note": 31,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.074,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/31_0_1.flac",
+"note": 31,
+"layer": 0,
+"cents": -16.0,
+"peak": 0.175,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/31_1_0.flac",
+"note": 31,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.518,
+"source": "vsco"
+},
+{
+"file": "basses_pizz/31_1_1.flac",
+"note": 31,
+"layer": 1,
+"cents": -0.0,
+"peak": 0.702,
+"source": "vsco"
+}
+],
+"flute": [
+{
+"file": "flute/69_0_0.flac",
+"note": 69,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.161,
+"source": "vsco"
+},
+{
+"file": "flute/81_0_0.flac",
+"note": 81,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.221,
+"source": "vsco"
+},
+{
+"file": "flute/93_0_0.flac",
+"note": 93,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.733,
+"source": "vsco"
+},
+{
+"file": "flute/60_0_0.flac",
+"note": 60,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.078,
+"source": "vsco"
+},
+{
+"file": "flute/72_0_0.flac",
+"note": 72,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.146,
+"source": "vsco"
+},
+{
+"file": "flute/72_0_1.flac",
+"note": 72,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.163,
+"source": "vsco"
+},
+{
+"file": "flute/84_0_0.flac",
+"note": 84,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.392,
+"source": "vsco"
+},
+{
+"file": "flute/96_0_0.flac",
+"note": 96,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "flute/64_0_0.flac",
+"note": 64,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.112,
+"source": "vsco"
+},
+{
+"file": "flute/76_0_0.flac",
+"note": 76,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.215,
+"source": "vsco"
+},
+{
+"file": "flute/76_0_1.flac",
+"note": 76,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.236,
+"source": "vsco"
+},
+{
+"file": "flute/88_0_0.flac",
+"note": 88,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.457,
+"source": "vsco"
+},
+{
+"file": "flute/88_0_1.flac",
+"note": 88,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.459,
+"source": "vsco"
+}
+],
+"clarinet": [
+{
+"file": "clarinet/58_0_0.flac",
+"note": 58,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.087,
+"source": "vsco"
+},
+{
+"file": "clarinet/58_1_0.flac",
+"note": 58,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.167,
+"source": "vsco"
+},
+{
+"file": "clarinet/70_0_0.flac",
+"note": 70,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.193,
+"source": "vsco"
+},
+{
+"file": "clarinet/70_1_0.flac",
+"note": 70,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.378,
+"source": "vsco"
+},
+{
+"file": "clarinet/82_0_0.flac",
+"note": 82,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.236,
+"source": "vsco"
+},
+{
+"file": "clarinet/82_1_0.flac",
+"note": 82,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.367,
+"source": "vsco"
+},
+{
+"file": "clarinet/50_0_0.flac",
+"note": 50,
+"layer": 0,
+"cents": -0.0,
+"peak": 0.138,
+"source": "vsco"
+},
+{
+"file": "clarinet/50_1_0.flac",
+"note": 50,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.31,
+"source": "vsco"
+},
+{
+"file": "clarinet/62_0_0.flac",
+"note": 62,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.174,
+"source": "vsco"
+},
+{
+"file": "clarinet/62_1_0.flac",
+"note": 62,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.358,
+"source": "vsco"
+},
+{
+"file": "clarinet/74_0_0.flac",
+"note": 74,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.24,
+"source": "vsco"
+},
+{
+"file": "clarinet/74_1_0.flac",
+"note": 74,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.378,
+"source": "vsco"
+},
+{
+"file": "clarinet/86_0_0.flac",
+"note": 86,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "clarinet/86_1_0.flac",
+"note": 86,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.727,
+"source": "vsco"
+},
+{
+"file": "clarinet/90_0_0.flac",
+"note": 90,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.515,
+"source": "vsco"
+},
+{
+"file": "clarinet/90_1_0.flac",
+"note": 90,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.792,
+"source": "vsco"
+},
+{
+"file": "clarinet/53_0_0.flac",
+"note": 53,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.113,
+"source": "vsco"
+},
+{
+"file": "clarinet/53_1_0.flac",
+"note": 53,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.261,
+"source": "vsco"
+},
+{
+"file": "clarinet/65_0_0.flac",
+"note": 65,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.162,
+"source": "vsco"
+},
+{
+"file": "clarinet/65_1_0.flac",
+"note": 65,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.268,
+"source": "vsco"
+},
+{
+"file": "clarinet/77_0_0.flac",
+"note": 77,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.189,
+"source": "vsco"
+},
+{
+"file": "clarinet/77_1_0.flac",
+"note": 77,
+"layer": 1,
+"cents": 4.0,
+"peak": 0.29,
+"source": "vsco"
+}
+],
+"horns": [
+{
+"file": "horns/46_0_0.flac",
+"note": 46,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.087,
+"source": "vsco"
+},
+{
+"file": "horns/46_1_0.flac",
+"note": 46,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.083,
+"source": "vsco"
+},
+{
+"file": "horns/33_0_0.flac",
+"note": 33,
+"layer": 0,
+"cents": -12.0,
+"peak": 0.219,
+"source": "vsco"
+},
+{
+"file": "horns/57_0_0.flac",
+"note": 57,
+"layer": 0,
+"cents": -8.0,
+"peak": 0.174,
+"source": "vsco"
+},
+{
+"file": "horns/57_1_0.flac",
+"note": 57,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.299,
+"source": "vsco"
+},
+{
+"file": "horns/36_0_0.flac",
+"note": 36,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.191,
+"source": "vsco"
+},
+{
+"file": "horns/36_1_0.flac",
+"note": 36,
+"layer": 1,
+"cents": 0.0,
+"peak": 0.308,
+"source": "vsco"
+},
+{
+"file": "horns/60_0_0.flac",
+"note": 60,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.177,
+"source": "vsco"
+},
+{
+"file": "horns/60_1_0.flac",
+"note": 60,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.259,
+"source": "vsco"
+},
+{
+"file": "horns/39_0_0.flac",
+"note": 39,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.174,
+"source": "vsco"
+},
+{
+"file": "horns/39_1_0.flac",
+"note": 39,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.403,
+"source": "vsco"
+},
+{
+"file": "horns/50_0_0.flac",
+"note": 50,
+"layer": 0,
+"cents": -0.0,
+"peak": 0.034,
+"source": "vsco"
+},
+{
+"file": "horns/50_1_0.flac",
+"note": 50,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.09,
+"source": "vsco"
+},
+{
+"file": "horns/74_0_0.flac",
+"note": 74,
+"layer": 0,
+"cents": 4.0,
+"peak": 0.9,
+"source": "vsco"
+},
+{
+"file": "horns/53_0_0.flac",
+"note": 53,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.083,
+"source": "vsco"
+},
+{
+"file": "horns/53_1_0.flac",
+"note": 53,
+"layer": 1,
+"cents": -4.0,
+"peak": 0.155,
+"source": "vsco"
+},
+{
+"file": "horns/77_0_0.flac",
+"note": 77,
+"layer": 0,
+"cents": 0.0,
+"peak": 0.663,
+"source": "vsco"
+},
+{
+"file": "horns/43_0_0.flac",
+"note": 43,
+"layer": 0,
+"cents": -4.0,
+"peak": 0.15,
+"source": "vsco"
+},
+{
+"file": "horns/43_1_0.flac",
+"note": 43,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.297,
+"source": "vsco"
+}
+],
+"glock": [
+{
+"file": "glock/84_1_0.flac",
+"note": 84,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.869,
+"source": "vcsl"
+},
+{
+"file": "glock/96_1_0.flac",
+"note": 96,
+"layer": 1,
+"cents": 16.0,
+"peak": 0.863,
+"source": "vcsl"
+},
+{
+"file": "glock/108_1_0.flac",
+"note": 108,
+"layer": 1,
+"cents": 24.0,
+"peak": 0.865,
+"source": "vcsl"
+},
+{
+"file": "glock/79_1_0.flac",
+"note": 79,
+"layer": 1,
+"cents": 8.0,
+"peak": 0.891,
+"source": "vcsl"
+},
+{
+"file": "glock/91_1_0.flac",
+"note": 91,
+"layer": 1,
+"cents": 12.0,
+"peak": 0.809,
+"source": "vcsl"
+},
+{
+"file": "glock/103_1_0.flac",
+"note": 103,
+"layer": 1,
+"cents": 16.0,
+"peak": 0.9,
+"source": "vcsl"
+},
+{
+"file": "glock/84_0_0.flac",
+"note": 84,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.184,
+"source": "vcsl"
+},
+{
+"file": "glock/96_0_0.flac",
+"note": 96,
+"layer": 0,
+"cents": 16.0,
+"peak": 0.242,
+"source": "vcsl"
+},
+{
+"file": "glock/108_0_0.flac",
+"note": 108,
+"layer": 0,
+"cents": 24.0,
+"peak": 0.28,
+"source": "vcsl"
+},
+{
+"file": "glock/79_0_0.flac",
+"note": 79,
+"layer": 0,
+"cents": 8.0,
+"peak": 0.217,
+"source": "vcsl"
+},
+{
+"file": "glock/91_0_0.flac",
+"note": 91,
+"layer": 0,
+"cents": 12.0,
+"peak": 0.268,
+"source": "vcsl"
+},
+{
+"file": "glock/103_0_0.flac",
+"note": 103,
+"layer": 0,
+"cents": 16.0,
+"peak": 0.254,
+"source": "vcsl"
+}
+]
+},
+"effects": {
+"timpani": [
+{
+"file": "timpani/0.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani1_Hit_v2_rr1_Sum.wav",
+"note": 41.45
+},
+{
+"file": "timpani/1.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani1_Hit_v2_rr2_Sum.wav",
+"note": 41.45
+},
+{
+"file": "timpani/2.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani1_Hit_v3_rr3_Sum.wav",
+"note": 41.47
+},
+{
+"file": "timpani/3.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani1_Hit_v3_rr4_Sum.wav",
+"note": 48.98
+},
+{
+"file": "timpani/4.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani1_Hit_v4_rr1_Sum.wav",
+"note": 41.53
+},
+{
+"file": "timpani/5.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani1_Hit_v4_rr2_Sum.wav",
+"note": 41.54
+},
+{
+"file": "timpani/6.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 3.49,
+"title": "Timpani3_Hit_v2_rr1_Sum.wav",
+"note": 49.47
+},
+{
+"file": "timpani/7.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani3_Hit_v2_rr2_Sum.wav",
+"note": 49.48
+},
+{
+"file": "timpani/8.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani3_Hit_v3_rr1_Sum.wav",
+"note": 49.49
+},
+{
+"file": "timpani/9.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani3_Hit_v3_rr2_Sum.wav",
+"note": 49.49
+},
+{
+"file": "timpani/10.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani3_Hit_v4_rr1_Sum.wav",
+"note": 49.54
+},
+{
+"file": "timpani/11.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani3_Hit_v4_rr2_Sum.wav",
+"note": 49.52
+},
+{
+"file": "timpani/12.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 3.4,
+"title": "Timpani5_Hit_v2_rr1_Sum.wav",
+"note": 54.46
+},
+{
+"file": "timpani/13.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani5_Hit_v2_rr2_Sum.wav",
+"note": 54.46
+},
+{
+"file": "timpani/14.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani5_Hit_v3_rr1_Sum.wav",
+"note": 54.46
+},
+{
+"file": "timpani/15.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani5_Hit_v3_rr2_Sum.wav",
+"note": 54.46
+},
+{
+"file": "timpani/16.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani5_Hit_v4_rr1_Sum.wav",
+"note": 52.07
+},
+{
+"file": "timpani/17.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "Timpani5_Hit_v4_rr2_Sum.wav",
+"note": 50.54
+}
+],
+"bassdrum": [
+{
+"file": "bassdrum/0.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 1.6,
+"title": "BDrumNew_hit_v2_rr1_Sum.wav"
+},
+{
+"file": "bassdrum/1.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 1.71,
+"title": "BDrumNew_hit_v2_rr2_Sum.wav"
+},
+{
+"file": "bassdrum/2.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 2.08,
+"title": "BDrumNew_hit_v3_rr1_Sum.wav"
+},
+{
+"file": "bassdrum/3.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 2.01,
+"title": "BDrumNew_hit_v3_rr2_Sum.wav"
+},
+{
+"file": "bassdrum/4.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 3.33,
+"title": "BDrumNew_hit_v5_rr1_Sum.wav"
+},
+{
+"file": "bassdrum/5.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 3.48,
+"title": "BDrumNew_hit_v5_rr2_Sum.wav"
+},
+{
+"file": "bassdrum/6.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "BDrumNew_hit_v7_rr1_Sum.wav"
+},
+{
+"file": "bassdrum/7.flac",
+"source": "vcsl",
+"top": 0.0,
+"dur": 4.0,
+"title": "BDrumNew_hit_v7_rr2_Sum.wav"
+}
+],
+"cymbal_swell": [
+{
+"file": "cymbal_swell/0.flac",
+"source": "vsco",
+"top": 1.8,
+"dur": 8.04,
+"title": "susp_hit_softmall_roll1.wav"
+},
+{
+"file": "cymbal_swell/1.flac",
+"source": "vsco",
+"top": 3.3,
+"dur": 9.0,
+"title": "susp_hit_softmall_roll2_cresc.wav"
+},
+{
+"file": "cymbal_swell/2.flac",
+"source": "vsco",
+"top": 3.5,
+"dur": 9.0,
+"title": "susp_hit_softmall_roll3_ff.wav"
+},
+{
+"file": "cymbal_swell/3.flac",
+"source": "vsco",
+"top": 8.95,
+"dur": 9.0,
+"title": "susp_hit_softmall_roll4_fff_long.wav"
+},
+{
+"file": "cymbal_swell/4.flac",
+"source": "vsco",
+"top": 1.65,
+"dur": 9.0,
+"title": "susp_hit_softmall_roll5_long_p.wav"
+},
+{
+"file": "cymbal_swell/5.flac",
+"source": "vsco",
+"top": 0.65,
+"dur": 7.99,
+"title": "susp_hit_woodmall_roll_cresc.wav"
+},
+{
+"file": "cymbal_swell/6.flac",
+"source": "vsco",
+"top": 0.75,
+"dur": 6.88,
+"title": "susp_hit_woodmall_roll_fx.wav"
+}
+],
+"step_stone": [
+{
+"file": "step_stone/0.flac",
+"source": "422756",
+"dur": 0.08
+},
+{
+"file": "step_stone/1.flac",
+"source": "422762",
+"dur": 0.08
+},
+{
+"file": "step_stone/2.flac",
+"source": "431902",
+"dur": 0.08
+},
+{
+"file": "step_stone/3.flac",
+"source": "431902",
+"dur": 0.08
+},
+{
+"file": "step_stone/4.flac",
+"source": "431902",
+"dur": 0.35
+},
+{
+"file": "step_stone/5.flac",
+"source": "431902",
+"dur": 0.09
+},
+{
+"file": "step_stone/6.flac",
+"source": "431902",
+"dur": 0.08
+},
+{
+"file": "step_stone/7.flac",
+"source": "219673",
+"dur": 0.35
+},
+{
+"file": "step_stone/8.flac",
+"source": "219673",
+"dur": 0.35
+},
+{
+"file": "step_stone/9.flac",
+"source": "219673",
+"dur": 0.35
+},
+{
+"file": "step_stone/10.flac",
+"source": "219673",
+"dur": 0.35
+},
+{
+"file": "step_stone/11.flac",
+"source": "219673",
+"dur": 0.35
+}
+],
+"hoof_grass": [
+{
+"file": "hoof_grass/0.flac",
+"source": "175356",
+"dur": 0.29
+},
+{
+"file": "hoof_grass/1.flac",
+"source": "175356",
+"dur": 0.3
+},
+{
+"file": "hoof_grass/2.flac",
+"source": "175356",
+"dur": 0.3
+},
+{
+"file": "hoof_grass/3.flac",
+"source": "175356",
+"dur": 0.3
+},
+{
+"file": "hoof_grass/4.flac",
+"source": "175356",
+"dur": 0.3
+},
+{
+"file": "hoof_grass/5.flac",
+"source": "175356",
+"dur": 0.28
+},
+{
+"file": "hoof_grass/6.flac",
+"source": "175356",
+"dur": 0.3
+},
+{
+"file": "hoof_grass/7.flac",
+"source": "175356",
+"dur": 0.3
+},
+{
+"file": "hoof_grass/8.flac",
+"source": "175356",
+"dur": 0.28
+},
+{
+"file": "hoof_grass/9.flac",
+"source": "175356",
+"dur": 0.24
+},
+{
+"file": "hoof_grass/10.flac",
+"source": "175356",
+"dur": 0.3
+},
+{
+"file": "hoof_grass/11.flac",
+"source": "237309",
+"dur": 0.24
+},
+{
+"file": "hoof_grass/12.flac",
+"source": "237309",
+"dur": 0.26
+},
+{
+"file": "hoof_grass/13.flac",
+"source": "237309",
+"dur": 0.27
+},
+{
+"file": "hoof_grass/14.flac",
+"source": "237309",
+"dur": 0.09
+},
+{
+"file": "hoof_grass/15.flac",
+"source": "237309",
+"dur": 0.1
+},
+{
+"file": "hoof_grass/16.flac",
+"source": "237309",
+"dur": 0.09
+},
+{
+"file": "hoof_grass/17.flac",
+"source": "237309",
+"dur": 0.29
+},
+{
+"file": "hoof_grass/18.flac",
+"source": "237309",
+"dur": 0.15
+},
+{
+"file": "hoof_grass/19.flac",
+"source": "237309",
+"dur": 0.14
+},
+{
+"file": "hoof_grass/20.flac",
+"source": "237309",
+"dur": 0.23
+},
+{
+"file": "hoof_grass/21.flac",
+"source": "237309",
+"dur": 0.29
+}
+],
+"hoof_stone": [
+{
+"file": "hoof_stone/0.flac",
+"source": "388391",
+"dur": 0.21
+},
+{
+"file": "hoof_stone/1.flac",
+"source": "388391",
+"dur": 0.29
+},
+{
+"file": "hoof_stone/2.flac",
+"source": "388391",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/3.flac",
+"source": "388391",
+"dur": 0.27
+},
+{
+"file": "hoof_stone/4.flac",
+"source": "182504",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/5.flac",
+"source": "182504",
+"dur": 0.17
+},
+{
+"file": "hoof_stone/6.flac",
+"source": "182504",
+"dur": 0.28
+},
+{
+"file": "hoof_stone/7.flac",
+"source": "182504",
+"dur": 0.15
+},
+{
+"file": "hoof_stone/8.flac",
+"source": "23500",
+"dur": 0.15
+},
+{
+"file": "hoof_stone/9.flac",
+"source": "23500",
+"dur": 0.26
+},
+{
+"file": "hoof_stone/10.flac",
+"source": "23500",
+"dur": 0.23
+},
+{
+"file": "hoof_stone/11.flac",
+"source": "23500",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/12.flac",
+"source": "53488",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/13.flac",
+"source": "53488",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/14.flac",
+"source": "53488",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/15.flac",
+"source": "53488",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/16.flac",
+"source": "345656",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/17.flac",
+"source": "345656",
+"dur": 0.2
+},
+{
+"file": "hoof_stone/18.flac",
+"source": "345656",
+"dur": 0.35
+},
+{
+"file": "hoof_stone/19.flac",
+"source": "345656",
+"dur": 0.08
+}
+],
+"neigh": [
+{
+"file": "neigh/0.flac",
+"source": "347036",
+"dur": 2.6
+},
+{
+"file": "neigh/1.flac",
+"source": "149024",
+"dur": 2.6
+}
+],
+"sheep": [
+{
+"file": "sheep/0.flac",
+"source": "28326",
+"dur": 1.32
+},
+{
+"file": "sheep/1.flac",
+"source": "428103",
+"dur": 1.8
+}
+],
+"bark": [
+{
+"file": "bark/0.flac",
+"source": "163459",
+"dur": 0.36
+},
+{
+"file": "bark/1.flac",
+"source": "163459",
+"dur": 0.34
+},
+{
+"file": "bark/2.flac",
+"source": "170015",
+"dur": 0.34
+},
+{
+"file": "bark/3.flac",
+"source": "270586",
+"dur": 0.3
+},
+{
+"file": "bark/4.flac",
+"source": "270586",
+"dur": 0.45
+},
+{
+"file": "bark/5.flac",
+"source": "270586",
+"dur": 0.31
+},
+{
+"file": "bark/6.flac",
+"source": "155312",
+"dur": 0.33
+},
+{
+"file": "bark/7.flac",
+"source": "155312",
+"dur": 0.15
+},
+{
+"file": "bark/8.flac",
+"source": "155312",
+"dur": 0.34
+},
+{
+"file": "bark/9.flac",
+"source": "364662",
+"dur": 0.29
+},
+{
+"file": "bark/10.flac",
+"source": "364662",
+"dur": 0.33
+},
+{
+"file": "bark/11.flac",
+"source": "364662",
+"dur": 0.45
+},
+{
+"file": "bark/12.flac",
+"source": "146343",
+"dur": 0.23
+},
+{
+"file": "bark/13.flac",
+"source": "146343",
+"dur": 0.33
+},
+{
+"file": "bark/14.flac",
+"source": "146343",
+"dur": 0.24
+}
+],
+"gasp": [
+{
+"file": "gasp/0.flac",
+"source": "324895",
+"dur": 2.2
+},
+{
+"file": "gasp/1.flac",
+"source": "333412",
+"dur": 2.2
+},
+{
+"file": "gasp/2.flac",
+"source": "333399",
+"dur": 2.2
+}
+],
+"bodyfall": [
+{
+"file": "bodyfall/0.flac",
+"source": "346692",
+"dur": 0.89
+},
+{
+"file": "bodyfall/1.flac",
+"source": "346693",
+"dur": 1.2
+},
+{
+"file": "bodyfall/2.flac",
+"source": "346694",
+"dur": 1.15
+},
+{
+"file": "bodyfall/3.flac",
+"source": "346695",
+"dur": 0.95
+},
+{
+"file": "bodyfall/4.flac",
+"source": "187136",
+"dur": 0.6
+}
+],
+"wood": [
+{
+"file": "wood/0.flac",
+"source": "406270",
+"dur": 0.66
+},
+{
+"file": "wood/1.flac",
+"source": "406271",
+"dur": 0.77
+},
+{
+"file": "wood/2.flac",
+"source": "406272",
+"dur": 0.74
+},
+{
+"file": "wood/3.flac",
+"source": "406273",
+"dur": 0.78
+},
+{
+"file": "wood/4.flac",
+"source": "406274",
+"dur": 0.52
+},
+{
+"file": "wood/5.flac",
+"source": "406275",
+"dur": 0.55
+},
+{
+"file": "wood/6.flac",
+"source": "406276",
+"dur": 0.75
+},
+{
+"file": "wood/7.flac",
+"source": "406277",
+"dur": 0.41
+},
+{
+"file": "wood/8.flac",
+"source": "406278",
+"dur": 0.35
+}
+],
+"crowd": [
+{
+"file": "crowd/0.flac",
+"source": "346960",
+"dur": 11.28,
+"bed": 1
+},
+{
+"file": "crowd/1.flac",
+"source": "244947",
+"dur": 12.0,
+"bed": 1
+},
+{
+"file": "crowd/2.flac",
+"source": "340928",
+"dur": 5.8,
+"bed": 1
+}
+],
+"birds": [
+{
+"file": "birds/0.flac",
+"source": "427085",
+"dur": 20.0,
+"bed": 1
+},
+{
+"file": "birds/1.flac",
+"source": "392635",
+"dur": 19.82,
+"bed": 1
+},
+{
+"file": "birds/2.flac",
+"source": "427040",
+"dur": 20.0,
+"bed": 1
+},
+{
+"file": "birds/3.flac",
+"source": "404453",
+"dur": 15.93,
+"bed": 1
+}
+],
+"wings": [
+{
+"file": "wings/0.flac",
+"source": "415019",
+"dur": 4.0,
+"long": 1
+},
+{
+"file": "wings/1.flac",
+"source": "120107",
+"dur": 4.0,
+"long": 1
+}
+],
+"bell": [
+{
+"file": "bell/0.flac",
+"source": "219047",
+"dur": 3.78,
+"long": 1
+},
+{
+"file": "bell/1.flac",
+"source": "219051",
+"dur": 6.0,
+"long": 1
+}
+],
+"rain": [
+{
+"file": "rain/0.flac",
+"source": "405460",
+"dur": 11.43,
+"bed": 1
+},
+{
+"file": "rain/1.flac",
+"source": "427549",
+"dur": 15.64,
+"bed": 1
+},
+{
+"file": "rain/2.flac",
+"source": "395937",
+"dur": 16.0,
+"bed": 1
+},
+{
+"file": "rain/3.flac",
+"source": "418099",
+"dur": 8.28,
+"bed": 1
+},
+{
+"file": "rain/4.flac",
+"source": "387225",
+"dur": 16.0,
+"bed": 1
+},
+{
+"file": "rain/5.flac",
+"source": "415236",
+"dur": 9.2,
+"bed": 1
+}
+],
+"thunder": [
+{
+"file": "thunder/0.flac",
+"source": "394071",
+"dur": 12.0,
+"long": 1
+},
+{
+"file": "thunder/1.flac",
+"source": "394070",
+"dur": 4.32,
+"long": 1
+},
+{
+"file": "thunder/2.flac",
+"source": "427417",
+"dur": 12.0,
+"long": 1
+},
+{
+"file": "thunder/3.flac",
+"source": "399326",
+"dur": 12.0,
+"long": 1
+},
+{
+"file": "thunder/4.flac",
+"source": "243778",
+"dur": 12.0,
+"long": 1
+},
+{
+"file": "thunder/5.flac",
+"source": "253953",
+"dur": 12.0,
+"long": 1
+},
+{
+"file": "thunder/6.flac",
+"source": "237409",
+"dur": 9.79,
+"long": 1
+},
+{
+"file": "thunder/7.flac",
+"source": "361772",
+"dur": 12.0,
+"long": 1
+}
+],
+"whoosh": [
+{
+"file": "whoosh/0.flac",
+"source": "395342",
+"dur": 0.46
+},
+{
+"file": "whoosh/1.flac",
+"source": "402238",
+"dur": 1.81
+}
+],
+"hey": [
+{
+"file": "hey/0.flac",
+"source": "45603",
+"dur": 0.51
+},
+{
+"file": "hey/1.flac",
+"source": "45605",
+"dur": 0.44
+}
+],
+"sea": [
+{
+"file": "sea/0.flac",
+"source": "425074",
+"dur": 16.0,
+"bed": 1
+},
+{
+"file": "sea/1.flac",
+"source": "222468",
+"dur": 13.94,
+"bed": 1
+},
+{
+"file": "sea/2.flac",
+"source": "425072",
+"dur": 16.0,
+"bed": 1
+}
+],
+"stream": [
+{
+"file": "stream/0.flac",
+"source": "411844",
+"dur": 20.0,
+"bed": 1
+},
+{
+"file": "stream/1.flac",
+"source": "349067",
+"dur": 20.0,
+"bed": 1
+},
+{
+"file": "stream/2.flac",
+"source": "412748",
+"dur": 20.0,
+"bed": 1
+}
+],
+"fire": [
+{
+"file": "fire/0.flac",
+"source": "400900",
+"dur": 23.85,
+"bed": 1
+}
+],
+"train": [
+{
+"file": "train/0.flac",
+"source": "388569",
+"dur": 20.0,
+"bed": 1
+},
+{
+"file": "train/1.flac",
+"source": "71242",
+"dur": 8.84,
+"bed": 1
+}
+],
+"crickets": [
+{
+"file": "crickets/0.flac",
+"source": "428679",
+"dur": 20.0,
+"bed": 1
+},
+{
+"file": "crickets/1.flac",
+"source": "134772",
+"dur": 20.0,
+"bed": 1
+}
+],
+"clock": [
+{
+"file": "clock/0.flac",
+"source": "249580",
+"dur": 22.0,
+"bed": 1
+},
+{
+"file": "clock/1.flac",
+"source": "417593",
+"dur": 22.0,
+"bed": 1
+}
+],
+"traffic": [
+{
+"file": "traffic/0.flac",
+"source": "382572",
+"dur": 15.63,
+"bed": 1
+},
+{
+"file": "traffic/1.flac",
+"source": "346610",
+"dur": 9.27,
+"bed": 1
+},
+{
+"file": "traffic/2.flac",
+"source": "425077",
+"dur": 16.0,
+"bed": 1
+}
+],
+"aircraft": [
+{
+"file": "aircraft/0.flac",
+"source": "251967",
+"dur": 18.0,
+"bed": 1
+},
+{
+"file": "aircraft/1.flac",
+"source": "187734",
+"dur": 17.96,
+"bed": 1
+}
+],
+"bees": [
+{
+"file": "bees/0.flac",
+"source": "401194",
+"dur": 20.0,
+"bed": 1
+}
+],
+"gulls": [
+{
+"file": "gulls/0.flac",
+"source": "379082",
+"dur": 5.8,
+"long": 1
+}
+],
+"train_horn": [
+{
+"file": "train_horn/0.flac",
+"source": "91558",
+"dur": 2.67
+},
+{
+"file": "train_horn/1.flac",
+"source": "91559",
+"dur": 6.0,
+"long": 1
+}
+],
+"steam_whistle": [
+{
+"file": "steam_whistle/0.flac",
+"source": "407394",
+"dur": 5.0,
+"long": 1
+},
+{
+"file": "steam_whistle/1.flac",
+"source": "209970",
+"dur": 3.32,
+"long": 1
+}
+],
+"ship_horn": [
+{
+"file": "ship_horn/0.flac",
+"source": "420716",
+"dur": 6.0,
+"long": 1
+},
+{
+"file": "ship_horn/1.flac",
+"source": "371290",
+"dur": 6.0,
+"long": 1
+}
+],
+"typewriter": [
+{
+"file": "typewriter/0.flac",
+"source": "138049",
+"dur": 6.0,
+"long": 1
+},
+{
+"file": "typewriter/1.flac",
+"source": "406241",
+"dur": 6.0,
+"long": 1
+},
+{
+"file": "typewriter/2.flac",
+"source": "204465",
+"dur": 6.0,
+"long": 1
+},
+{
+"file": "typewriter/3.flac",
+"source": "406242",
+"dur": 6.0,
+"long": 1
+}
+],
+"keyboard": [
+{
+"file": "keyboard/0.flac",
+"source": "387930",
+"dur": 6.0,
+"long": 1
+},
+{
+"file": "keyboard/1.flac",
+"source": "365487",
+"dur": 6.0,
+"long": 1
+},
+{
+"file": "keyboard/2.flac",
+"source": "331656",
+"dur": 6.0,
+"long": 1
+}
+],
+"camera": [
+{
+"file": "camera/0.flac",
+"source": "404844",
+"dur": 0.1
+},
+{
+"file": "camera/1.flac",
+"source": "404844",
+"dur": 0.23
+},
+{
+"file": "camera/2.flac",
+"source": "392838",
+"dur": 0.08
+},
+{
+"file": "camera/3.flac",
+"source": "392838",
+"dur": 0.11
+},
+{
+"file": "camera/4.flac",
+"source": "392838",
+"dur": 0.1
+},
+{
+"file": "camera/5.flac",
+"source": "392838",
+"dur": 0.11
+},
+{
+"file": "camera/6.flac",
+"source": "425245",
+"dur": 0.39
+},
+{
+"file": "camera/7.flac",
+"source": "425245",
+"dur": 0.21
+},
+{
+"file": "camera/8.flac",
+"source": "425245",
+"dur": 0.38
+},
+{
+"file": "camera/9.flac",
+"source": "425245",
+"dur": 0.21
+},
+{
+"file": "camera/10.flac",
+"source": "425245",
+"dur": 0.39
+}
+],
+"paper": [
+{
+"file": "paper/0.flac",
+"source": "152992",
+"dur": 2.6
+},
+{
+"file": "paper/1.flac",
+"source": "405320",
+"dur": 2.6
+},
+{
+"file": "paper/2.flac",
+"source": "429508",
+"dur": 2.6
+},
+{
+"file": "paper/3.flac",
+"source": "429509",
+"dur": 2.6
+}
+],
+"writing": [
+{
+"file": "writing/0.flac",
+"source": "387927",
+"dur": 8.0,
+"long": 1
+}
+],
+"chalk": [
+{
+"file": "chalk/0.flac",
+"source": "379893",
+"dur": 3.53,
+"long": 1
+},
+{
+"file": "chalk/1.flac",
+"source": "398491",
+"dur": 4.0,
+"long": 1
+}
+],
+"door": [
+{
+"file": "door/0.flac",
+"source": "154717",
+"dur": 2.5
+},
+{
+"file": "door/1.flac",
+"source": "371050",
+"dur": 2.5
+}
+],
+"knock": [
+{
+"file": "knock/0.flac",
+"source": "413270",
+"dur": 1.6
+},
+{
+"file": "knock/1.flac",
+"source": "144946",
+"dur": 0.95
+},
+{
+"file": "knock/2.flac",
+"source": "148951",
+"dur": 1.47
+},
+{
+"file": "knock/3.flac",
+"source": "426736",
+"dur": 1.6
+}
+],
+"glass_break": [
+{
+"file": "glass_break/0.flac",
+"source": "276939",
+"dur": 2.8
+},
+{
+"file": "glass_break/1.flac",
+"source": "245410",
+"dur": 2.76
+},
+{
+"file": "glass_break/2.flac",
+"source": "203368",
+"dur": 0.82
+},
+{
+"file": "glass_break/3.flac",
+"source": "422633",
+"dur": 0.86
+}
+],
+"pour": [
+{
+"file": "pour/0.flac",
+"source": "413280",
+"dur": 5.0,
+"long": 1
+}
+],
+"applause": [
+{
+"file": "applause/0.flac",
+"source": "221568",
+"dur": 10.0,
+"long": 1
+},
+{
+"file": "applause/1.flac",
+"source": "432330",
+"dur": 7.15,
+"long": 1
+},
+{
+"file": "applause/2.flac",
+"source": "432333",
+"dur": 6.63,
+"long": 1
+},
+{
+"file": "applause/3.flac",
+"source": "182825",
+"dur": 9.96,
+"long": 1
+}
+],
+"hammer": [
+{
+"file": "hammer/0.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/1.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/2.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/3.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/4.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/5.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/6.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/7.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/8.flac",
+"source": "420102",
+"dur": 0.5
+},
+{
+"file": "hammer/9.flac",
+"source": "420105",
+"dur": 0.48
+},
+{
+"file": "hammer/10.flac",
+"source": "420105",
+"dur": 0.5
+},
+{
+"file": "hammer/11.flac",
+"source": "420105",
+"dur": 0.47
+},
+{
+"file": "hammer/12.flac",
+"source": "420105",
+"dur": 0.38
+},
+{
+"file": "hammer/13.flac",
+"source": "420105",
+"dur": 0.5
+},
+{
+"file": "hammer/14.flac",
+"source": "420105",
+"dur": 0.47
+},
+{
+"file": "hammer/15.flac",
+"source": "420105",
+"dur": 0.42
+},
+{
+"file": "hammer/16.flac",
+"source": "420105",
+"dur": 0.49
+},
+{
+"file": "hammer/17.flac",
+"source": "420105",
+"dur": 0.5
+}
+],
+"saw": [
+{
+"file": "saw/0.flac",
+"source": "404060",
+"dur": 4.0,
+"long": 1
+},
+{
+"file": "saw/1.flac",
+"source": "319640",
+"dur": 4.0,
+"long": 1
+}
+],
+"coins": [
+{
+"file": "coins/0.flac",
+"source": "173989",
+"dur": 2.4
+},
+{
+"file": "coins/1.flac",
+"source": "423339",
+"dur": 1.59
+},
+{
+"file": "coins/2.flac",
+"source": "152894",
+"dur": 2.4
+}
+],
+"rooster": [
+{
+"file": "rooster/0.flac",
+"source": "235856",
+"dur": 3.0
+},
+{
+"file": "rooster/1.flac",
+"source": "391313",
+"dur": 2.44
+},
+{
+"file": "rooster/2.flac",
+"source": "233167",
+"dur": 2.41
+}
+],
+"cow": [
+{
+"file": "cow/0.flac",
+"source": "233127",
+"dur": 2.26
+},
+{
+"file": "cow/1.flac",
+"source": "233133",
+"dur": 2.3
+}
+],
+"cat": [
+{
+"file": "cat/0.flac",
+"source": "64007",
+"dur": 0.65
+},
+{
+"file": "cat/1.flac",
+"source": "396609",
+"dur": 0.67
+}
+],
+"siren": [
+{
+"file": "siren/0.flac",
+"source": "117121",
+"dur": 7.37,
+"long": 1
+},
+{
+"file": "siren/1.flac",
+"source": "159743",
+"dur": 8.0,
+"long": 1
+}
+],
+"phone": [
+{
+"file": "phone/0.flac",
+"source": "431669",
+"dur": 2.96
+},
+{
+"file": "phone/1.flac",
+"source": "389604",
+"dur": 4.0,
+"long": 1
+}
+],
+"gear": [
+{
+"file": "gear/0.flac",
+"source": "386205",
+"dur": 2.5
+},
+{
+"file": "gear/1.flac",
+"source": "386206",
+"dur": 1.48
+},
+{
+"file": "gear/2.flac",
+"source": "414260",
+"dur": 2.5
+}
+],
+"step_wood": [
+{
+"file": "step_wood/0.flac",
+"source": "405112",
+"dur": 0.29
+},
+{
+"file": "step_wood/1.flac",
+"source": "405112",
+"dur": 0.2
+},
+{
+"file": "step_wood/2.flac",
+"source": "405112",
+"dur": 0.2
+},
+{
+"file": "step_wood/3.flac",
+"source": "405112",
+"dur": 0.18
+},
+{
+"file": "step_wood/4.flac",
+"source": "405112",
+"dur": 0.17
+},
+{
+"file": "step_wood/5.flac",
+"source": "405112",
+"dur": 0.18
+},
+{
+"file": "step_wood/6.flac",
+"source": "405112",
+"dur": 0.23
+},
+{
+"file": "step_wood/7.flac",
+"source": "405114",
+"dur": 0.4
+},
+{
+"file": "step_wood/8.flac",
+"source": "405114",
+"dur": 0.38
+},
+{
+"file": "step_wood/9.flac",
+"source": "405114",
+"dur": 0.4
+},
+{
+"file": "step_wood/10.flac",
+"source": "405114",
+"dur": 0.4
+},
+{
+"file": "step_wood/11.flac",
+"source": "405114",
+"dur": 0.39
+},
+{
+"file": "step_wood/12.flac",
+"source": "388504",
+"dur": 0.34
+},
+{
+"file": "step_wood/13.flac",
+"source": "388504",
+"dur": 0.2
+},
+{
+"file": "step_wood/14.flac",
+"source": "388504",
+"dur": 0.26
+},
+{
+"file": "step_wood/15.flac",
+"source": "388504",
+"dur": 0.31
+},
+{
+"file": "step_wood/16.flac",
+"source": "388504",
+"dur": 0.34
+},
+{
+"file": "step_wood/17.flac",
+"source": "388504",
+"dur": 0.32
+},
+{
+"file": "step_wood/18.flac",
+"source": "388504",
+"dur": 0.3
+},
+{
+"file": "step_wood/19.flac",
+"source": "388504",
+"dur": 0.34
+}
+],
+"step_gravel": [
+{
+"file": "step_gravel/0.flac",
+"source": "267499",
+"dur": 0.4
+},
+{
+"file": "step_gravel/1.flac",
+"source": "267499",
+"dur": 0.4
+},
+{
+"file": "step_gravel/2.flac",
+"source": "267499",
+"dur": 0.4
+},
+{
+"file": "step_gravel/3.flac",
+"source": "267499",
+"dur": 0.4
+},
+{
+"file": "step_gravel/4.flac",
+"source": "267499",
+"dur": 0.4
+},
+{
+"file": "step_gravel/5.flac",
+"source": "267499",
+"dur": 0.4
+},
+{
+"file": "step_gravel/6.flac",
+"source": "267499",
+"dur": 0.28
+},
+{
+"file": "step_gravel/7.flac",
+"source": "267499",
+"dur": 0.4
+},
+{
+"file": "step_gravel/8.flac",
+"source": "419931",
+"dur": 0.4
+},
+{
+"file": "step_gravel/9.flac",
+"source": "419931",
+"dur": 0.17
+},
+{
+"file": "step_gravel/10.flac",
+"source": "419931",
+"dur": 0.23
+},
+{
+"file": "step_gravel/11.flac",
+"source": "419931",
+"dur": 0.4
+},
+{
+"file": "step_gravel/12.flac",
+"source": "419931",
+"dur": 0.21
+},
+{
+"file": "step_gravel/13.flac",
+"source": "419931",
+"dur": 0.4
+},
+{
+"file": "step_gravel/14.flac",
+"source": "419931",
+"dur": 0.35
+},
+{
+"file": "step_gravel/15.flac",
+"source": "419931",
+"dur": 0.24
+},
+{
+"file": "step_gravel/16.flac",
+"source": "398778",
+"dur": 0.4
+},
+{
+"file": "step_gravel/17.flac",
+"source": "398778",
+"dur": 0.27
+},
+{
+"file": "step_gravel/18.flac",
+"source": "398778",
+"dur": 0.4
+},
+{
+"file": "step_gravel/19.flac",
+"source": "398778",
+"dur": 0.14
+},
+{
+"file": "step_gravel/20.flac",
+"source": "398778",
+"dur": 0.33
+},
+{
+"file": "step_gravel/21.flac",
+"source": "398778",
+"dur": 0.4
+},
+{
+"file": "step_gravel/22.flac",
+"source": "398778",
+"dur": 0.4
+},
+{
+"file": "step_gravel/23.flac",
+"source": "398778",
+"dur": 0.4
+}
+],
+"step_snow": [
+{
+"file": "step_snow/0.flac",
+"source": "262699",
+"dur": 0.45
+},
+{
+"file": "step_snow/1.flac",
+"source": "262699",
+"dur": 0.45
+},
+{
+"file": "step_snow/2.flac",
+"source": "262699",
+"dur": 0.15
+},
+{
+"file": "step_snow/3.flac",
+"source": "262699",
+"dur": 0.45
+},
+{
+"file": "step_snow/4.flac",
+"source": "262699",
+"dur": 0.18
+},
+{
+"file": "step_snow/5.flac",
+"source": "262699",
+"dur": 0.45
+},
+{
+"file": "step_snow/6.flac",
+"source": "262699",
+"dur": 0.45
+},
+{
+"file": "step_snow/7.flac",
+"source": "382275",
+"dur": 0.26
+},
+{
+"file": "step_snow/8.flac",
+"source": "382275",
+"dur": 0.28
+},
+{
+"file": "step_snow/9.flac",
+"source": "382275",
+"dur": 0.45
+},
+{
+"file": "step_snow/10.flac",
+"source": "382275",
+"dur": 0.45
+},
+{
+"file": "step_snow/11.flac",
+"source": "382275",
+"dur": 0.45
+},
+{
+"file": "step_snow/12.flac",
+"source": "382275",
+"dur": 0.28
+},
+{
+"file": "step_snow/13.flac",
+"source": "382275",
+"dur": 0.43
+},
+{
+"file": "step_snow/14.flac",
+"source": "422630",
+"dur": 0.27
+},
+{
+"file": "step_snow/15.flac",
+"source": "422630",
+"dur": 0.08
+},
+{
+"file": "step_snow/16.flac",
+"source": "422630",
+"dur": 0.31
+},
+{
+"file": "step_snow/17.flac",
+"source": "422630",
+"dur": 0.08
+},
+{
+"file": "step_snow/18.flac",
+"source": "422630",
+"dur": 0.08
+},
+{
+"file": "step_snow/19.flac",
+"source": "422630",
+"dur": 0.43
+},
+{
+"file": "step_snow/20.flac",
+"source": "422630",
+"dur": 0.3
+}
+],
+"step_grass": [
+{
+"file": "step_grass/0.flac",
+"source": "335176",
+"dur": 0.4
+},
+{
+"file": "step_grass/1.flac",
+"source": "335176",
+"dur": 0.4
+},
+{
+"file": "step_grass/2.flac",
+"source": "335176",
+"dur": 0.37
+},
+{
+"file": "step_grass/3.flac",
+"source": "335176",
+"dur": 0.3
+},
+{
+"file": "step_grass/4.flac",
+"source": "335176",
+"dur": 0.32
+},
+{
+"file": "step_grass/5.flac",
+"source": "335176",
+"dur": 0.36
+},
+{
+"file": "step_grass/6.flac",
+"source": "335176",
+"dur": 0.34
+},
+{
+"file": "step_grass/7.flac",
+"source": "335176",
+"dur": 0.4
+},
+{
+"file": "step_grass/8.flac",
+"source": "335176",
+"dur": 0.4
+},
+{
+"file": "step_grass/9.flac",
+"source": "362249",
+"dur": 0.4
+},
+{
+"file": "step_grass/10.flac",
+"source": "362249",
+"dur": 0.38
+},
+{
+"file": "step_grass/11.flac",
+"source": "362249",
+"dur": 0.4
+},
+{
+"file": "step_grass/12.flac",
+"source": "362249",
+"dur": 0.32
+},
+{
+"file": "step_grass/13.flac",
+"source": "362249",
+"dur": 0.34
+},
+{
+"file": "step_grass/14.flac",
+"source": "362249",
+"dur": 0.4
+},
+{
+"file": "step_grass/15.flac",
+"source": "362249",
+"dur": 0.33
+},
+{
+"file": "step_grass/16.flac",
+"source": "362249",
+"dur": 0.4
+},
+{
+"file": "step_grass/17.flac",
+"source": "362249",
+"dur": 0.35
+},
+{
+"file": "step_grass/18.flac",
+"source": "362249",
+"dur": 0.31
+},
+{
+"file": "step_grass/19.flac",
+"source": "362249",
+"dur": 0.4
+},
+{
+"file": "step_grass/20.flac",
+"source": "362249",
+"dur": 0.4
+},
+{
+"file": "step_grass/21.flac",
+"source": "362249",
+"dur": 0.4
+}
+],
+"explosion": [
+{
+"file": "explosion/0.flac",
+"source": "366086",
+"dur": 7.0,
+"long": 1
+},
+{
+"file": "explosion/1.flac",
+"source": "388329",
+"dur": 4.87,
+"long": 1
+},
+{
+"file": "explosion/2.flac",
+"source": "235968",
+"dur": 7.0,
+"long": 1
+}
+],
+"car_start": [
+{
+"file": "car_start/0.flac",
+"source": "404431",
+"dur": 6.0,
+"long": 1
+}
+],
+"car_pass": [
+{
+"file": "car_pass/0.flac",
+"source": "241724",
+"dur": 7.0,
+"long": 1
+}
+],
+"plane_pass": [
+{
+"file": "plane_pass/0.flac",
+"source": "251966",
+"dur": 12.0,
+"long": 1
+}
+],
+"bicycle": [
+{
+"file": "bicycle/0.flac",
+"source": "426732",
+"dur": 4.0,
+"long": 1
+}
+],
+"switch": [
+{
+"file": "switch/0.flac",
+"source": "414763",
+"dur": 0.2
+},
+{
+"file": "switch/1.flac",
+"source": "249931",
+"dur": 0.15
+},
+{
+"file": "switch/2.flac",
+"source": "249931",
+"dur": 0.12
+}
+],
+"steam": [
+{
+"file": "steam/0.flac",
+"source": "383368",
+"dur": 6.0,
+"long": 1
+}
+],
+"frogs": [
+{
+"file": "frogs/0.flac",
+"source": "251495",
+"dur": 15.43,
+"bed": 1
+},
+{
+"file": "frogs/1.flac",
+"source": "396993",
+"dur": 8.91,
+"bed": 1
+}
+],
+"clink": [
+{
+"file": "clink/0.flac",
+"source": "416288",
+"dur": 0.49
+}
+],
+"gunshot": [
+{
+"file": "gunshot/0.flac",
+"source": "371440",
+"dur": 1.14
+}
+],
+"fireworks": [
+{
+"file": "fireworks/0.flac",
+"source": "14742",
+"dur": 6.0,
+"long": 1
+},
+{
+"file": "fireworks/1.flac",
+"source": "335983",
+"dur": 4.44,
+"long": 1
+}
+],
+"wolf": [
+{
+"file": "wolf/0.flac",
+"source": "399186",
+"dur": 4.71,
+"long": 1
+},
+{
+"file": "wolf/1.flac",
+"source": "398430",
+"dur": 7.0,
+"long": 1
+}
+],
+"lion": [
+{
+"file": "lion/0.flac",
+"source": "270383",
+"dur": 4.56,
+"long": 1
+},
+{
+"file": "lion/1.flac",
+"source": "410343",
+"dur": 5.0,
+"long": 1
+}
+],
+"helicopter": [
+{
+"file": "helicopter/0.flac",
+"source": "162367",
+"dur": 17.86,
+"bed": 1
+}
+],
+"church_bells": [
+{
+"file": "church_bells/0.flac",
+"source": "426217",
+"dur": 15.61,
+"bed": 1
+},
+{
+"file": "church_bells/1.flac",
+"source": "426216",
+"dur": 18.0,
+"bed": 1
+}
+],
+"zipper": [
+{
+"file": "zipper/new_59803.flac",
+"source": "59803",
+"dur": 1.8
+},
+{
+"file": "zipper/new_15414.flac",
+"source": "15414",
+"dur": 2.8
+},
+{
+"file": "zipper/new_51175.flac",
+"source": "51175",
+"dur": 0.61
+}
+],
+"drip": [
+{
+"file": "drip/new_166958.flac",
+"source": "166958",
+"dur": 1.8
+},
+{
+"file": "drip/new_166959.flac",
+"source": "166959",
+"dur": 1.9
+},
+{
+"file": "drip/new_117302.flac",
+"source": "117302",
+"dur": 5.46,
+"long": 1
+}
+],
+"engine": [
+{
+"file": "engine/new_186936.flac",
+"source": "186936",
+"dur": 6.97,
+"bed": 1
+},
+{
+"file": "engine/new_386793.flac",
+"source": "386793",
+"dur": 8.11,
+"bed": 1
+},
+{
+"file": "engine/new_386792.flac",
+"source": "386792",
+"dur": 7.99,
+"bed": 1
+}
+],
+"machine": [
+{
+"file": "machine/new_232882.flac",
+"source": "232882",
+"dur": 15.7,
+"bed": 1
+}
+],
+"metal": [
+{
+"file": "metal/new_319529.flac",
+"source": "319529",
+"dur": 0.6
+},
+{
+"file": "metal/new_59317.flac",
+"source": "59317",
+"dur": 0.38
+}
+],
+"splash": [
+{
+"file": "splash/new_164595.flac",
+"source": "164595",
+"dur": 0.64
+},
+{
+"file": "splash/new_164592.flac",
+"source": "164592",
+"dur": 0.6
+},
+{
+"file": "splash/new_166966.flac",
+"source": "166966",
+"dur": 0.39
+}
+],
+"bubbles": [
+{
+"file": "bubbles/new_217206.flac",
+"source": "217206",
+"dur": 14.8,
+"bed": 1
+},
+{
+"file": "bubbles/new_184802.flac",
+"source": "184802",
+"dur": 15.35,
+"bed": 1
+}
+]
+},
+"sources": {
+"vsco": {
+"title": "VSCO 2 Community Edition",
+"author": "Versilian Studios",
+"url": "https://github.com/sgossner/VSCO-2-CE",
+"licence": "CC0 1.0"
+},
+"vcsl": {
+"title": "Versilian Community Sample Library",
+"author": "Versilian Studios and others",
+"url": "https://github.com/sgossner/VCSL",
+"licence": "CC0 1.0"
+},
+"422756": {
+"title": "Footsteps_Stone_2.wav",
+"author": "KieranKeegan",
+"url": "https://freesound.org/s/422756/",
+"licence": "CC0 1.0"
+},
+"422762": {
+"title": "Footsteps_Stone_4.wav",
+"author": "KieranKeegan",
+"url": "https://freesound.org/s/422762/",
+"licence": "CC0 1.0"
+},
+"431902": {
+"title": "Footsteps on concrete",
+"author": "callumgrgbrrgbrvb",
+"url": "https://freesound.org/s/431902/",
+"licence": "CC0 1.0"
+},
+"219673": {
+"title": "Footsteps on Concrete.mp3",
+"author": "harrietniamh",
+"url": "https://freesound.org/s/219673/",
+"licence": "CC0 1.0"
+},
+"175356": {
+"title": "Horse Galloping.wav",
+"author": "Max_Headroom",
+"url": "https://freesound.org/s/175356/",
+"licence": "CC0 1.0"
+},
+"237309": {
+"title": "Cabalgando.wav",
+"author": "nmarciniegasm",
+"url": "https://freesound.org/s/237309/",
+"licence": "CC0 1.0"
+},
+"388391": {
+"title": "Horse and Carriage.mp3",
+"author": "maadmacs",
+"url": "https://freesound.org/s/388391/",
+"licence": "CC0 1.0"
+},
+"182504": {
+"title": "Horse Clip Clopping Downhill (stereo)",
+"author": "swiftoid",
+"url": "https://freesound.org/s/182504/",
+"licence": "CC0 1.0"
+},
+"23500": {
+"title": "Paardengetrappel.001(13).wav",
+"author": "kupper",
+"url": "https://freesound.org/s/23500/",
+"licence": "CC0 1.0"
+},
+"53488": {
+"title": "horse_arches.wav",
+"author": "giddykipper",
+"url": "https://freesound.org/s/53488/",
+"licence": "CC0 1.0"
+},
+"345656": {
+"title": "Horse walk with shoes",
+"author": "saeho90",
+"url": "https://freesound.org/s/345656/",
+"licence": "CC0 1.0"
+},
+"347036": {
+"title": "horse's whinny",
+"author": "Kubuzz",
+"url": "https://freesound.org/s/347036/",
+"licence": "CC0 1.0"
+},
+"149024": {
+"title": "Horse_Whinny.wav",
+"author": "foxen10",
+"url": "https://freesound.org/s/149024/",
+"licence": "CC0 1.0"
+},
+"28326": {
+"title": "sheep_1-2.aif",
+"author": "ftha",
+"url": "https://freesound.org/s/28326/",
+"licence": "CC0 1.0"
+},
+"428103": {
+"title": "sheep bleat sound",
+"author": "Garuda1982",
+"url": "https://freesound.org/s/428103/",
+"licence": "CC0 1.0"
+},
+"163459": {
+"title": "LBS_FX DOG Small Alert Bark001.wav",
+"author": "LittleBigSounds",
+"url": "https://freesound.org/s/163459/",
+"licence": "CC0 1.0"
+},
+"170015": {
+"title": "one bark of a poodle dog",
+"author": "fabiopx",
+"url": "https://freesound.org/s/170015/",
+"licence": "CC0 1.0"
+},
+"270586": {
+"title": "Small Dog Barking",
+"author": "michorvath",
+"url": "https://freesound.org/s/270586/",
+"licence": "CC0 1.0"
+},
+"155312": {
+"title": "Dog Barking",
+"author": "Jace",
+"url": "https://freesound.org/s/155312/",
+"licence": "CC0 1.0"
+},
+"364662": {
+"title": "Dog Bark.wav",
+"author": "TOC1",
+"url": "https://freesound.org/s/364662/",
+"licence": "CC0 1.0"
+},
+"146343": {
+"title": "Animal - Dog, Retriever (Teen)",
+"author": "colinpoh",
+"url": "https://freesound.org/s/146343/",
+"licence": "CC0 1.0"
+},
+"324895": {
+"title": "Crowd gasp.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/324895/",
+"licence": "CC0 1.0"
+},
+"333412": {
+"title": "Gasp 1 with surprise.wav",
+"author": "jayfrosting",
+"url": "https://freesound.org/s/333412/",
+"licence": "CC0 1.0"
+},
+"333399": {
+"title": "Gasp 3 with worry.wav",
+"author": "jayfrosting",
+"url": "https://freesound.org/s/333399/",
+"licence": "CC0 1.0"
+},
+"346692": {
+"title": "Body fall_04.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/346692/",
+"licence": "CC0 1.0"
+},
+"346693": {
+"title": "Body fall_03.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/346693/",
+"licence": "CC0 1.0"
+},
+"346694": {
+"title": "Body fall_02.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/346694/",
+"licence": "CC0 1.0"
+},
+"346695": {
+"title": "Body fall_01.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/346695/",
+"licence": "CC0 1.0"
+},
+"187136": {
+"title": "BodyFall.wav",
+"author": "000600",
+"url": "https://freesound.org/s/187136/",
+"licence": "CC0 1.0"
+},
+"406270": {
+"title": "hit - wooden 04.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406270/",
+"licence": "CC0 1.0"
+},
+"406271": {
+"title": "hit - wooden 03.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406271/",
+"licence": "CC0 1.0"
+},
+"406272": {
+"title": "hit - wooden 02.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406272/",
+"licence": "CC0 1.0"
+},
+"406273": {
+"title": "hit - wooden 01.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406273/",
+"licence": "CC0 1.0"
+},
+"406274": {
+"title": "hit - wooden 08.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406274/",
+"licence": "CC0 1.0"
+},
+"406275": {
+"title": "hit - wooden 07.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406275/",
+"licence": "CC0 1.0"
+},
+"406276": {
+"title": "hit - wooden 06.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406276/",
+"licence": "CC0 1.0"
+},
+"406277": {
+"title": "hit - wooden 05.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406277/",
+"licence": "CC0 1.0"
+},
+"406278": {
+"title": "hit - wooden 09.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/406278/",
+"licence": "CC0 1.0"
+},
+"346960": {
+"title": "people talking at street market",
+"author": "andrebola",
+"url": "https://freesound.org/s/346960/",
+"licence": "CC0 1.0"
+},
+"244947": {
+"title": "People  02.wav",
+"author": "VKProduktion",
+"url": "https://freesound.org/s/244947/",
+"licence": "CC0 1.0"
+},
+"340928": {
+"title": "Generic Crowd Noise",
+"author": "SoundsAreGr8",
+"url": "https://freesound.org/s/340928/",
+"licence": "CC0 1.0"
+},
+"427085": {
+"title": "Forest Birds singing",
+"author": "Maxyspb",
+"url": "https://freesound.org/s/427085/",
+"licence": "CC0 1.0"
+},
+"392635": {
+"title": "birds.wav",
+"author": "romabelenya",
+"url": "https://freesound.org/s/392635/",
+"licence": "CC0 1.0"
+},
+"427040": {
+"title": "Birds Chirping.wav",
+"author": "Lizardhood",
+"url": "https://freesound.org/s/427040/",
+"licence": "CC0 1.0"
+},
+"404453": {
+"title": "Birds in action.wav",
+"author": "straget",
+"url": "https://freesound.org/s/404453/",
+"licence": "CC0 1.0"
+},
+"415019": {
+"title": "antwerpen duiven vleugels.wav",
+"author": "NickPeeters",
+"url": "https://freesound.org/s/415019/",
+"licence": "CC0 1.0"
+},
+"120107": {
+"title": "Bird Wings.aif",
+"author": "TOC1",
+"url": "https://freesound.org/s/120107/",
+"licence": "CC0 1.0"
+},
+"405460": {
+"title": "Rain_01.wav",
+"author": "penetrermind",
+"url": "https://freesound.org/s/405460/",
+"licence": "CC0 1.0"
+},
+"427549": {
+"title": "Rain knocking on the window sill - downpour .wav",
+"author": "crazyadamos",
+"url": "https://freesound.org/s/427549/",
+"licence": "CC0 1.0"
+},
+"395937": {
+"title": "rain01.wav",
+"author": "BlindRainGames",
+"url": "https://freesound.org/s/395937/",
+"licence": "CC0 1.0"
+},
+"418099": {
+"title": "rain.wav",
+"author": "KleiwLinaraki",
+"url": "https://freesound.org/s/418099/",
+"licence": "CC0 1.0"
+},
+"387225": {
+"title": "Rainy Woods Ambience.wav",
+"author": "morganpurkis",
+"url": "https://freesound.org/s/387225/",
+"licence": "CC0 1.0"
+},
+"415236": {
+"title": "rain_tin_roof.flac",
+"author": "Cheeseness",
+"url": "https://freesound.org/s/415236/",
+"licence": "CC0 1.0"
+},
+"394071": {
+"title": "thunder1.aif",
+"author": "sophoclesarvanitis",
+"url": "https://freesound.org/s/394071/",
+"licence": "CC0 1.0"
+},
+"394070": {
+"title": "thunder2.aif",
+"author": "sophoclesarvanitis",
+"url": "https://freesound.org/s/394070/",
+"licence": "CC0 1.0"
+},
+"427417": {
+"title": "Thunder big (wav)",
+"author": "s-light",
+"url": "https://freesound.org/s/427417/",
+"licence": "CC0 1.0"
+},
+"399326": {
+"title": "thunder - thunder roll 02.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/399326/",
+"licence": "CC0 1.0"
+},
+"243778": {
+"title": "peal of thunder close",
+"author": "bastipictures",
+"url": "https://freesound.org/s/243778/",
+"licence": "CC0 1.0"
+},
+"253953": {
+"title": "Thunder 1",
+"author": "Yoyodaman234",
+"url": "https://freesound.org/s/253953/",
+"licence": "CC0 1.0"
+},
+"237409": {
+"title": "Thunder 02",
+"author": "squareal",
+"url": "https://freesound.org/s/237409/",
+"licence": "CC0 1.0"
+},
+"361772": {
+"title": "2016-10-06 Thunder Crack.wav",
+"author": "kingsrow",
+"url": "https://freesound.org/s/361772/",
+"licence": "CC0 1.0"
+},
+"395342": {
+"title": "Woosh 7",
+"author": "ihitokage",
+"url": "https://freesound.org/s/395342/",
+"licence": "CC0 1.0"
+},
+"402238": {
+"title": "Simple Swoosh_04.wav",
+"author": "s-cheremisinov",
+"url": "https://freesound.org/s/402238/",
+"licence": "CC0 1.0"
+},
+"45603": {
+"title": "pandora huuto1.wav",
+"author": "jukkis111",
+"url": "https://freesound.org/s/45603/",
+"licence": "CC0 1.0"
+},
+"45605": {
+"title": "pandora huuto3.wav",
+"author": "jukkis111",
+"url": "https://freesound.org/s/45605/",
+"licence": "CC0 1.0"
+},
+"425074": {
+"title": "sea 01.wav",
+"author": "hmilleo",
+"url": "https://freesound.org/s/425074/",
+"licence": "CC0 1.0"
+},
+"222468": {
+"title": "Furious sea-waves hit coast's rocks",
+"author": "theodoros_mix",
+"url": "https://freesound.org/s/222468/",
+"licence": "CC0 1.0"
+},
+"425072": {
+"title": "sea 03.wav",
+"author": "hmilleo",
+"url": "https://freesound.org/s/425072/",
+"licence": "CC0 1.0"
+},
+"411844": {
+"title": "RIVER",
+"author": "SamuelGremaud",
+"url": "https://freesound.org/s/411844/",
+"licence": "CC0 1.0"
+},
+"349067": {
+"title": "Water Flowing Through Close Rapids 6",
+"author": "Yoyodaman234",
+"url": "https://freesound.org/s/349067/",
+"licence": "CC0 1.0"
+},
+"412748": {
+"title": "creek.MP3",
+"author": "imagiatv",
+"url": "https://freesound.org/s/412748/",
+"licence": "CC0 1.0"
+},
+"400900": {
+"title": "Campfire 2_01.aif",
+"author": "bobv2",
+"url": "https://freesound.org/s/400900/",
+"licence": "CC0 1.0"
+},
+"388569": {
+"title": "Train Passing with Birdsong.wav",
+"author": "totalcult",
+"url": "https://freesound.org/s/388569/",
+"licence": "CC0 1.0"
+},
+"71242": {
+"title": "psd_close.wav",
+"author": "hkmtrhah",
+"url": "https://freesound.org/s/71242/",
+"licence": "CC0 1.0"
+},
+"428679": {
+"title": "Single cricket up close",
+"author": "ClaudeDebussy",
+"url": "https://freesound.org/s/428679/",
+"licence": "CC0 1.0"
+},
+"134772": {
+"title": "CricketFallEveningNov2011.wav",
+"author": "kvgarlic",
+"url": "https://freesound.org/s/134772/",
+"licence": "CC0 1.0"
+},
+"249580": {
+"title": "Clock Ticking",
+"author": "PhilllChabbb",
+"url": "https://freesound.org/s/249580/",
+"licence": "CC0 1.0"
+},
+"417593": {
+"title": "Clock ticking.wav",
+"author": "ZoeVixen",
+"url": "https://freesound.org/s/417593/",
+"licence": "CC0 1.0"
+},
+"382572": {
+"title": "Autobus, rue Serpenoise, Metz.mp3",
+"author": "schmutz",
+"url": "https://freesound.org/s/382572/",
+"licence": "CC0 1.0"
+},
+"346610": {
+"title": "bus in traffic No fx,No eq.wav",
+"author": "manolispalai",
+"url": "https://freesound.org/s/346610/",
+"licence": "CC0 1.0"
+},
+"425077": {
+"title": "Traffic",
+"author": "joaocardoso9",
+"url": "https://freesound.org/s/425077/",
+"licence": "CC0 1.0"
+},
+"251967": {
+"title": "Planes Idle",
+"author": "cliftonmcarlson",
+"url": "https://freesound.org/s/251967/",
+"licence": "CC0 1.0"
+},
+"187734": {
+"title": "Idle F-22 Jet Plane.flac",
+"author": "qubodup",
+"url": "https://freesound.org/s/187734/",
+"licence": "CC0 1.0"
+},
+"401194": {
+"title": "humlor i tr\u00e4dg\u00e5rden",
+"author": "straget",
+"url": "https://freesound.org/s/401194/",
+"licence": "CC0 1.0"
+},
+"379082": {
+"title": "gulls.wav",
+"author": "13FPanska_Krug_Antonin",
+"url": "https://freesound.org/s/379082/",
+"licence": "CC0 1.0"
+},
+"91558": {
+"title": "rocky_mtns_train_horn.wav",
+"author": "polymorpheva",
+"url": "https://freesound.org/s/91558/",
+"licence": "CC0 1.0"
+},
+"91559": {
+"title": "rocky_mtns_train_horn_moving.wav",
+"author": "polymorpheva",
+"url": "https://freesound.org/s/91559/",
+"licence": "CC0 1.0"
+},
+"209970": {
+"title": "Trainwhistle with natural delay.flac",
+"author": "jrosin",
+"url": "https://freesound.org/s/209970/",
+"licence": "CC0 1.0"
+},
+"420716": {
+"title": "ship horn very close",
+"author": "tierrafilm@gmail.com",
+"url": "https://freesound.org/s/420716/",
+"licence": "CC0 1.0"
+},
+"371290": {
+"title": "foghorn.mp3",
+"author": "mlppeace",
+"url": "https://freesound.org/s/371290/",
+"licence": "CC0 1.0"
+},
+"138049": {
+"title": "Typewriter.mp3",
+"author": "pakasit21",
+"url": "https://freesound.org/s/138049/",
+"licence": "CC0 1.0"
+},
+"406241": {
+"title": "Typewriter keys_slow_near_mono.wav",
+"author": "_stubb",
+"url": "https://freesound.org/s/406241/",
+"licence": "CC0 1.0"
+},
+"204465": {
+"title": "typewriter at work.wav",
+"author": "NHumphrey",
+"url": "https://freesound.org/s/204465/",
+"licence": "CC0 1.0"
+},
+"406242": {
+"title": "Typewriter keys_fast_near_mono.wav",
+"author": "_stubb",
+"url": "https://freesound.org/s/406242/",
+"licence": "CC0 1.0"
+},
+"387930": {
+"title": "Laptop Keyboard",
+"author": "rylandbrooks",
+"url": "https://freesound.org/s/387930/",
+"licence": "CC0 1.0"
+},
+"365487": {
+"title": "Computer keyboard typing.mp3",
+"author": "Caitlin_100",
+"url": "https://freesound.org/s/365487/",
+"licence": "CC0 1.0"
+},
+"331656": {
+"title": "Keyboard Typing",
+"author": "Trollarch2",
+"url": "https://freesound.org/s/331656/",
+"licence": "CC0 1.0"
+},
+"404844": {
+"title": "Konica c35 01a.wav",
+"author": "hmilleo",
+"url": "https://freesound.org/s/404844/",
+"licence": "CC0 1.0"
+},
+"392838": {
+"title": "Camara.mp3",
+"author": "sebbas414",
+"url": "https://freesound.org/s/392838/",
+"licence": "CC0 1.0"
+},
+"425245": {
+"title": "Camera shutter sound.wav",
+"author": "TOMPARSONS",
+"url": "https://freesound.org/s/425245/",
+"licence": "CC0 1.0"
+},
+"152992": {
+"title": "crumpled papers.wav",
+"author": "victoriarey91",
+"url": "https://freesound.org/s/152992/",
+"licence": "CC0 1.0"
+},
+"405320": {
+"title": "Paper Crumble.wav",
+"author": "tberger2168",
+"url": "https://freesound.org/s/405320/",
+"licence": "CC0 1.0"
+},
+"429508": {
+"title": "Crumpling Newspaper.aif",
+"author": "settings",
+"url": "https://freesound.org/s/429508/",
+"licence": "CC0 1.0"
+},
+"429509": {
+"title": "Crumbling Newspaper2.aif",
+"author": "settings",
+"url": "https://freesound.org/s/429509/",
+"licence": "CC0 1.0"
+},
+"387927": {
+"title": "Pencil Drawing on Paper - Closer Aspect",
+"author": "rylandbrooks",
+"url": "https://freesound.org/s/387927/",
+"licence": "CC0 1.0"
+},
+"379893": {
+"title": "10_psani_kridou.wav",
+"author": "13GPanska_Markova_Lucie",
+"url": "https://freesound.org/s/379893/",
+"licence": "CC0 1.0"
+},
+"398491": {
+"title": "writing - chalk - center 01.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/398491/",
+"licence": "CC0 1.0"
+},
+"154717": {
+"title": "DOOR_CLOSE_1-2.aif",
+"author": "mistorcaveman",
+"url": "https://freesound.org/s/154717/",
+"licence": "CC0 1.0"
+},
+"371050": {
+"title": "door open close 01.wav",
+"author": "elpatronato",
+"url": "https://freesound.org/s/371050/",
+"licence": "CC0 1.0"
+},
+"413270": {
+"title": "Door Knock",
+"author": "Timmeh515",
+"url": "https://freesound.org/s/413270/",
+"licence": "CC0 1.0"
+},
+"144946": {
+"title": "Knock_3b.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/144946/",
+"licence": "CC0 1.0"
+},
+"148951": {
+"title": "Knock_7b.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/148951/",
+"licence": "CC0 1.0"
+},
+"426736": {
+"title": "DOOR KNOCKING",
+"author": "SamuelGremaud",
+"url": "https://freesound.org/s/426736/",
+"licence": "CC0 1.0"
+},
+"276939": {
+"title": "breaking_glass_mirror_Audio_Technica_MB2K.wav",
+"author": "gladkiy",
+"url": "https://freesound.org/s/276939/",
+"licence": "CC0 1.0"
+},
+"245410": {
+"title": "breaking glass.wav",
+"author": "Spankous",
+"url": "https://freesound.org/s/245410/",
+"licence": "CC0 1.0"
+},
+"203368": {
+"title": "glass-shattering-hit_01.ogg",
+"author": "C_Rogers",
+"url": "https://freesound.org/s/203368/",
+"licence": "CC0 1.0"
+},
+"422633": {
+"title": "Break something (ice/glass/...)",
+"author": "Aurelon",
+"url": "https://freesound.org/s/422633/",
+"licence": "CC0 1.0"
+},
+"413280": {
+"title": "Cup Pour",
+"author": "Timmeh515",
+"url": "https://freesound.org/s/413280/",
+"licence": "CC0 1.0"
+},
+"221568": {
+"title": "cheering and clapping crowd 1",
+"author": "AlaskaRobotics",
+"url": "https://freesound.org/s/221568/",
+"licence": "CC0 1.0"
+},
+"432330": {
+"title": "Medium Crowd Clapping 1",
+"author": "jentlemen",
+"url": "https://freesound.org/s/432330/",
+"licence": "CC0 1.0"
+},
+"432333": {
+"title": "Medium Crowd Clapping 6",
+"author": "jentlemen",
+"url": "https://freesound.org/s/432333/",
+"licence": "CC0 1.0"
+},
+"182825": {
+"title": "Pleased Crowd.flac",
+"author": "qubodup",
+"url": "https://freesound.org/s/182825/",
+"licence": "CC0 1.0"
+},
+"420102": {
+"title": "04_hammering_into_the_anvil.wav",
+"author": "14F_Panska_Dittrichova_Diana",
+"url": "https://freesound.org/s/420102/",
+"licence": "CC0 1.0"
+},
+"420105": {
+"title": "01_hammering_the_nail.wav",
+"author": "14F_Panska_Dittrichova_Diana",
+"url": "https://freesound.org/s/420105/",
+"licence": "CC0 1.0"
+},
+"404060": {
+"title": "Hand_Saw_000910_0408.wav",
+"author": "AlexanderChe",
+"url": "https://freesound.org/s/404060/",
+"licence": "CC0 1.0"
+},
+"319640": {
+"title": "handsaw-sawing-wood-01.wav",
+"author": "Vehicle",
+"url": "https://freesound.org/s/319640/",
+"licence": "CC0 1.0"
+},
+"173989": {
+"title": "Coin Jingle Trio",
+"author": "severaltimes",
+"url": "https://freesound.org/s/173989/",
+"licence": "CC0 1.0"
+},
+"423339": {
+"title": "Silver Quarter 3",
+"author": "greenvwbeetle",
+"url": "https://freesound.org/s/423339/",
+"licence": "CC0 1.0"
+},
+"152894": {
+"title": "Dropping coins on the floor",
+"author": "davidkyoku",
+"url": "https://freesound.org/s/152894/",
+"licence": "CC0 1.0"
+},
+"235856": {
+"title": "Cocorico",
+"author": "cocoricosound",
+"url": "https://freesound.org/s/235856/",
+"licence": "CC0 1.0"
+},
+"391313": {
+"title": "Rooster Crowing_27112016 [Processed]",
+"author": "cabled_mess",
+"url": "https://freesound.org/s/391313/",
+"licence": "CC0 1.0"
+},
+"233167": {
+"title": "Rooster - Crow 3 - 96kHz.wav",
+"author": "JarredGibb",
+"url": "https://freesound.org/s/233167/",
+"licence": "CC0 1.0"
+},
+"233127": {
+"title": "Cow - Moo 4 - 96kHz.wav",
+"author": "JarredGibb",
+"url": "https://freesound.org/s/233127/",
+"licence": "CC0 1.0"
+},
+"233133": {
+"title": "Cow - Moo 6 - 96kHz.wav",
+"author": "JarredGibb",
+"url": "https://freesound.org/s/233133/",
+"licence": "CC0 1.0"
+},
+"64007": {
+"title": "kitten12.wav",
+"author": "Department64",
+"url": "https://freesound.org/s/64007/",
+"licence": "CC0 1.0"
+},
+"396609": {
+"title": "Me\u0300o01.wav",
+"author": "SieuAmThanh",
+"url": "https://freesound.org/s/396609/",
+"licence": "CC0 1.0"
+},
+"117121": {
+"title": "siren_short.wav",
+"author": "UncleSigmund",
+"url": "https://freesound.org/s/117121/",
+"licence": "CC0 1.0"
+},
+"159743": {
+"title": "AMB_Siren_Police_Misc_Stationary_001.wav",
+"author": "conleec",
+"url": "https://freesound.org/s/159743/",
+"licence": "CC0 1.0"
+},
+"431669": {
+"title": "8746.wav",
+"author": "oldbunny",
+"url": "https://freesound.org/s/431669/",
+"licence": "CC0 1.0"
+},
+"389604": {
+"title": "tele_Ring.wav",
+"author": "KeeKee",
+"url": "https://freesound.org/s/389604/",
+"licence": "CC0 1.0"
+},
+"386205": {
+"title": "Ratchet - Stahlwille - Tighten 4",
+"author": "ldezem",
+"url": "https://freesound.org/s/386205/",
+"licence": "CC0 1.0"
+},
+"386206": {
+"title": "Ratchet - Stahlwille - Tighten 1",
+"author": "ldezem",
+"url": "https://freesound.org/s/386206/",
+"licence": "CC0 1.0"
+},
+"414260": {
+"title": "windingOldAlarmClock.wav",
+"author": "tenkism",
+"url": "https://freesound.org/s/414260/",
+"licence": "CC0 1.0"
+},
+"405112": {
+"title": "WoodType_1_Footstep_LeatherBoot.wav",
+"author": "monte32",
+"url": "https://freesound.org/s/405112/",
+"licence": "CC0 1.0"
+},
+"405114": {
+"title": "WoodType_1_Footstep_Sneakers.wav",
+"author": "monte32",
+"url": "https://freesound.org/s/405114/",
+"licence": "CC0 1.0"
+},
+"388504": {
+"title": "Footsteps.wav",
+"author": "singingmonk02",
+"url": "https://freesound.org/s/388504/",
+"licence": "CC0 1.0"
+},
+"267499": {
+"title": "Footsteps_On_Rough_Gravel.wav",
+"author": "purplewalrus23",
+"url": "https://freesound.org/s/267499/",
+"licence": "CC0 1.0"
+},
+"419931": {
+"title": "Walk on a gravel.wav",
+"author": "14FPanskaSilovsky_Petr",
+"url": "https://freesound.org/s/419931/",
+"licence": "CC0 1.0"
+},
+"398778": {
+"title": "footsteps - gravel 01.wav",
+"author": "Anthousai",
+"url": "https://freesound.org/s/398778/",
+"licence": "CC0 1.0"
+},
+"262699": {
+"title": "Walking on Snow ",
+"author": "mamos2",
+"url": "https://freesound.org/s/262699/",
+"licence": "CC0 1.0"
+},
+"382275": {
+"title": "Footsteps in snow.wav",
+"author": "XiiiSamples",
+"url": "https://freesound.org/s/382275/",
+"licence": "CC0 1.0"
+},
+"422630": {
+"title": "Steps on snow passing by",
+"author": "Aurelon",
+"url": "https://freesound.org/s/422630/",
+"licence": "CC0 1.0"
+},
+"335176": {
+"title": "Walking_Grass.wav",
+"author": "jorgepotter",
+"url": "https://freesound.org/s/335176/",
+"licence": "CC0 1.0"
+},
+"362249": {
+"title": "grass footsteps fast.mp3",
+"author": "DSOADigital",
+"url": "https://freesound.org/s/362249/",
+"licence": "CC0 1.0"
+},
+"366086": {
+"title": "Huge Explosion Part 3 - Long Crash",
+"author": "benjaminharveydesign",
+"url": "https://freesound.org/s/366086/",
+"licence": "CC0 1.0"
+},
+"388329": {
+"title": "Explosion.wav",
+"author": "morganpurkis",
+"url": "https://freesound.org/s/388329/",
+"licence": "CC0 1.0"
+},
+"235968": {
+"title": "Explosion_01.wav",
+"author": "tommccann",
+"url": "https://freesound.org/s/235968/",
+"licence": "CC0 1.0"
+},
+"404431": {
+"title": "Car_Start_Drive_2.wav",
+"author": "Duesenbert",
+"url": "https://freesound.org/s/404431/",
+"licence": "CC0 1.0"
+},
+"241724": {
+"title": "MERCEDES passing slow.wav",
+"author": "addiofbaddi",
+"url": "https://freesound.org/s/241724/",
+"licence": "CC0 1.0"
+},
+"251966": {
+"title": "Jet Plane 8",
+"author": "cliftonmcarlson",
+"url": "https://freesound.org/s/251966/",
+"licence": "CC0 1.0"
+},
+"426732": {
+"title": "BIKE CHAIN - 2",
+"author": "SamuelGremaud",
+"url": "https://freesound.org/s/426732/",
+"licence": "CC0 1.0"
+},
+"414763": {
+"title": "Click",
+"author": "michorvath",
+"url": "https://freesound.org/s/414763/",
+"licence": "CC0 1.0"
+},
+"249931": {
+"title": "pressing a light toggle switch",
+"author": "hintringer",
+"url": "https://freesound.org/s/249931/",
+"licence": "CC0 1.0"
+},
+"407394": {
+"title": "Steam Whistle.wav",
+"author": "mike_stranks",
+"url": "https://freesound.org/s/407394/",
+"licence": "CC0 1.0"
+},
+"383368": {
+"title": "PressureCooker.wav",
+"author": "eduardogon",
+"url": "https://freesound.org/s/383368/",
+"licence": "CC0 1.0"
+},
+"251495": {
+"title": "kc_animal_frog-lakeside-penticton-2013.wav",
+"author": "kayceemixer",
+"url": "https://freesound.org/s/251495/",
+"licence": "CC0 1.0"
+},
+"396993": {
+"title": "Frogs on a summer night.MP3",
+"author": "macdaddyno1",
+"url": "https://freesound.org/s/396993/",
+"licence": "CC0 1.0"
+},
+"416288": {
+"title": "Empty Beer Bottles Clinking, Clanking.wav",
+"author": "Fugeni",
+"url": "https://freesound.org/s/416288/",
+"licence": "CC0 1.0"
+},
+"371440": {
+"title": "Single Pistol Gunshot 2.wav",
+"author": "morganpurkis",
+"url": "https://freesound.org/s/371440/",
+"licence": "CC0 1.0"
+},
+"14742": {
+"title": "Shells1.mp3",
+"author": "Mr Sensible",
+"url": "https://freesound.org/s/14742/",
+"licence": "CC0 1.0"
+},
+"335983": {
+"title": "firework_single.wav",
+"author": "zihengc",
+"url": "https://freesound.org/s/335983/",
+"licence": "CC0 1.0"
+},
+"399186": {
+"title": "wolf 2.wav",
+"author": "genel",
+"url": "https://freesound.org/s/399186/",
+"licence": "CC0 1.0"
+},
+"398430": {
+"title": "Wolf howl",
+"author": "NaturesTemper",
+"url": "https://freesound.org/s/398430/",
+"licence": "CC0 1.0"
+},
+"270383": {
+"title": "lion_growls.wav",
+"author": "stratcat322",
+"url": "https://freesound.org/s/270383/",
+"licence": "CC0 1.0"
+},
+"410343": {
+"title": "Roar.wav",
+"author": "waxsocks",
+"url": "https://freesound.org/s/410343/",
+"licence": "CC0 1.0"
+},
+"162367": {
+"title": "Various Helicopter Loops",
+"author": "qubodup",
+"url": "https://freesound.org/s/162367/",
+"licence": "CC0 1.0"
+},
+"219047": {
+"title": "Church Clock Strikes 1.wav",
+"author": "JarredGibb",
+"url": "https://freesound.org/s/219047/",
+"licence": "CC0 1.0"
+},
+"219051": {
+"title": "Church Clock Strikes 2.wav",
+"author": "JarredGibb",
+"url": "https://freesound.org/s/219051/",
+"licence": "CC0 1.0"
+},
+"426217": {
+"title": "Churchbell 1",
+"author": "derjuli",
+"url": "https://freesound.org/s/426217/",
+"licence": "CC0 1.0"
+},
+"426216": {
+"title": "Churchbell 2",
+"author": "derjuli",
+"url": "https://freesound.org/s/426216/",
+"licence": "CC0 1.0"
+},
+"59803": {
+"title": "zipper002.wav",
+"author": "Runey",
+"url": "https://freesound.org/s/59803/",
+"licence": "CC0 1.0"
+},
+"15414": {
+"title": "Zipper2.wav",
+"author": "pagancow",
+"url": "https://freesound.org/s/15414/",
+"licence": "CC0 1.0"
+},
+"51175": {
+"title": "Zipper Unzip 2 (Fast).wav",
+"author": "RutgerMuller",
+"url": "https://freesound.org/s/51175/",
+"licence": "CC0 1.0"
+},
+"166958": {
+"title": "Multiple_Drips_005.wav",
+"author": "jamesabels",
+"url": "https://freesound.org/s/166958/",
+"licence": "CC0 1.0"
+},
+"166959": {
+"title": "Multiple_Drips_004.wav",
+"author": "jamesabels",
+"url": "https://freesound.org/s/166959/",
+"licence": "CC0 1.0"
+},
+"117302": {
+"title": "sink_water_drip.wav",
+"author": "swiftoid",
+"url": "https://freesound.org/s/117302/",
+"licence": "CC0 1.0"
+},
+"186936": {
+"title": "engine2_idle_loop2.wav",
+"author": "ReadeOnly",
+"url": "https://freesound.org/s/186936/",
+"licence": "CC0 1.0"
+},
+"386793": {
+"title": "engine_idle_loop_1.wav",
+"author": "RichieMcMullen",
+"url": "https://freesound.org/s/386793/",
+"licence": "CC0 1.0"
+},
+"386792": {
+"title": "engine_idle_loop_2.wav",
+"author": "RichieMcMullen",
+"url": "https://freesound.org/s/386792/",
+"licence": "CC0 1.0"
+},
+"232882": {
+"title": "cardboard_factory_machine-014.wav",
+"author": "lagezon",
+"url": "https://freesound.org/s/232882/",
+"licence": "CC0 1.0"
+},
+"319529": {
+"title": "metal-hammer-hit-01.wav",
+"author": "Vehicle",
+"url": "https://freesound.org/s/319529/",
+"licence": "CC0 1.0"
+},
+"59317": {
+"title": "metal_clank.wav",
+"author": "vibe_crc",
+"url": "https://freesound.org/s/59317/",
+"licence": "CC0 1.0"
+},
+"164595": {
+"title": "Water splash 6.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/164595/",
+"licence": "CC0 1.0"
+},
+"164592": {
+"title": "Water splash 3.wav",
+"author": "Adam_N",
+"url": "https://freesound.org/s/164592/",
+"licence": "CC0 1.0"
+},
+"166966": {
+"title": "Splash_002.wav",
+"author": "jamesabels",
+"url": "https://freesound.org/s/166966/",
+"licence": "CC0 1.0"
+},
+"217206": {
+"title": "bubbles fast.wav",
+"author": "13henand",
+"url": "https://freesound.org/s/217206/",
+"licence": "CC0 1.0"
+},
+"184802": {
+"title": "bubbles.wav",
+"author": "kultkat",
+"url": "https://freesound.org/s/184802/",
+"licence": "CC0 1.0"
+}
+}
+}

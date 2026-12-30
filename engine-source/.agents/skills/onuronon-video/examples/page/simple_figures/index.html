@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Simple figures: the older engines at work</title>
+<!-- People are cut at the chest, so the hands stay outside the picture: the calmest way to use these figures.
+     Start for simple, quick animation without acting hands. Three scenes of 5 seconds. Everything depends only on the time t. -->
+<link rel="stylesheet" href="./onuronon_ae_diorama.css" />
+<link rel="stylesheet" href="./onuronon_cinema2d.css" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script src="./onuronon_cinema2d.js"></script>
+<script src="./onuronon_nature_fx.js"></script>
+<script src="./onuronon_mesh_rig.js"></script>
+<script src="./onuronon_ae_diorama.js"></script>
+<script src="./onuronon_vector2d.js"></script>
+<script src="./character_bible.js"></script>
+<script src="./onuronon_vector_hands.js"></script>
+<script src="./onuronon_vector_v5.js"></script>
+<script src="./onuronon_global_character.js"></script>
+<script src="./onuronon_dialogue_director.js"></script>
+<script src="./onuronon_cosmos_cinema.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body, #root { width: 1920px; height: 1080px; overflow: hidden; background: #0b0f18; }
+  .scene, .scene > * { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+  .scene { visibility: hidden; overflow: hidden; }
+  .room { background: linear-gradient(#2b3344 0 74%, #17130f 74%); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1920" data-height="1080">
+  <div class="scene" id="talk"><div class="room"></div><svg id="people" viewBox="0 0 1920 1080"></svg><svg id="front" viewBox="0 0 1920 1080"></svg></div>
+  <div class="scene" id="outside"><canvas id="nature" width="1920" height="1080"></canvas><svg id="walker" viewBox="0 0 1920 1080"></svg></div>
+  <div class="scene" id="portrait"><div class="room"></div><svg id="one" viewBox="0 0 1920 1080"></svg></div>
+</div>
+<script>
+const $ = id => document.getElementById(id), G = OnurononGlobalCharacter, N = OnurononCinema2D.Nature, M = OnurononCinema2D.Mesh, CC = OnurononCosmosCinema;
+
+// 1. Two people talk. The director gives eye contact, nods and mouths; the hands stay down.
+const shaft = CC.createVolumetricShaft($('people'), { xTop: 300, xBot: 1050 });
+const anna = G.createGlobalCharacter($('people'), { id: 'anna', preset: 'modern_scientist', x: 600, y: 1170, scale: 3.1, initialYaw: .5 });
+const paul = G.createGlobalCharacter($('people'), { id: 'paul', preset: 'albert_einstein', hairStyle: 'einstein_wild', facialHair: 'none', x: 1330, y: 1170, scale: 3.1, initialYaw: -.5, palette: { hairLight: '#6b4a30', hairMid: '#452d1c', hairDark: '#26170d', coatLight: '#41597a', coatMid: '#2b3d57', coatDark: '#17212f' } });
+const words = s => s.w.split(' ').map((word, i) => ({ word, start: s.at + i * .32, end: s.at + i * .32 + .28 }));
+const D = OnurononDialogueDirector.createDialogueDirector({}), still = { rightPose: 'relaxed_walk', leftPose: 'relaxed_walk', rightHandTarget: { x: 30, y: 225 }, leftHandTarget: { x: 24, y: 225 } };
+D.registerActor('anna', anna, { ...still, yaw: .5 }); D.registerActor('paul', paul, { ...still, yaw: -.5 });
+D.addDialogueBeat({ speakerId: 'anna', targetId: 'paul', start: .3, end: 2.5, words: words({ w: 'why does the moon never fall', at: .4 }), mood: 'curious' });
+D.addDialogueBeat({ speakerId: 'paul', targetId: 'anna', start: 2.6, end: 4.9, words: words({ w: 'it falls all the time', at: 2.8 }), mood: 'focused' });
+CC.addForegroundOccluder($('front'), 'desk_books', { side: 'left' });
+CC.mountFilmFinish($('talk'), {});
+
+// 2. A figure walks through wind; the flag is a bent cloth.
+const walker = G.createGlobalCharacter($('walker'), { id: 'walker', preset: 'modern_scientist', mode: 'full_body', x: 500, y: 930, scale: .95, initialYaw: .9 });
+function outside(t) {
+  const c = $('nature').getContext('2d'); c.clearRect(0, 0, 1920, 1080);
+  N.drawSkyBackdrop(c, 1920, 1080, t, { presetA: 'golden', horizonY: 905 }); c.fillStyle = '#2d3a24'; c.fillRect(0, 900, 1920, 180);
+  N.drawWindTree(c, 260, 905, t, {}); N.drawGrassField(c, 0, 1920, 930, t, {});
+  c.fillStyle = '#3a2c20'; c.fillRect(1296, 330, 14, 580);
+  M.drawPaintedClothRibbon(c, M.evaluateWindRibbon(1310, 400, 330, 18, t, { baseAngle: .1, windDir: 1, gravity: .12, startHalfWidth: 66, endHalfWidth: 66 }), { baseColor: '#9b2f2a', highlightColor: '#d9675a', shadowColor: '#5b1815' });
+  walker.update(t, { gaitMode: 'walk', walkSpeed: 1, x: 480 + (t - 5) * 105, y: 930, yaw: .9 });
+}
+
+// 3. One portrait that breathes, blinks and speaks (the ready figures are historical).
+const portrait = OnurononVector2D.spawnCharacter($('one'), 'marie_curie', { x: 960, y: 1210, scale: 3.05, rightPose: 'desk_rest', leftPose: 'desk_rest' });
+
+const show = (id, on) => { $(id).style.visibility = on ? 'visible' : 'hidden'; };
+function draw(t) {
+  show('talk', t < 5); show('outside', t >= 5 && t < 10); show('portrait', t >= 10);
+  if (t < 5) { shaft.update(t); D.update(t); } else if (t < 10) outside(t);
+  else portrait.update(t, { whisperWords: words({ w: 'nothing in life is to be feared', at: 10.6 }), mood: 'curious' });
+}
+const clock = { t: 0 }, tl = gsap.timeline({ paused: true });
+tl.to(clock, { t: 15, duration: 15, ease: 'none', onUpdate: () => draw(clock.t) }); draw(0);
+window.__timelines = window.__timelines || {}; window.__timelines.main = tl;
+</script>
+</body>
+</html>

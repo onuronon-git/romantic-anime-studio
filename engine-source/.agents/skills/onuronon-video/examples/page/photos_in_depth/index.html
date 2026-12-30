@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>V3 Act 2 — Rigged Electrometer Lab &amp; 3D Darkroom Table</title>
+    <link rel="stylesheet" href="./onuronon_ae_diorama.css" />
+    <link rel="stylesheet" href="./onuronon_cinema2d.css" />
+    <link rel="stylesheet" href="./onuronon_typography.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="./onuronon_cinema2d.js"></script>
+    <script src="./onuronon_ae_diorama.js"></script>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #070a10; font-family: "Inter", sans-serif; }
+      .full-art { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; display: block; will-change: transform; }
+      .rig-wrap { position: absolute; inset: 0; width: 1920px; height: 1080px; transform-origin: 50% 50%; will-change: transform; }
+
+      .brass-dial-case {
+        width: 640px; height: 640px; border-radius: 50%;
+        background: radial-gradient(circle at 38% 32%, #efe5cc 0%, #dfd0ab 66%, #bfa779 100%);
+        border: 22px solid #8a6a35;
+        box-shadow:
+          0 34px 80px rgba(0, 0, 0, 0.85),
+          inset 0 0 36px rgba(45, 30, 10, 0.45),
+          0 0 0 4px #d2ab64, 0 0 0 8px #4a3515;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative;
+      }
+      .dial-caption {
+        position: absolute; bottom: 132px;
+        font-family: "Playfair Display", serif; font-size: 20px; font-weight: 700;
+        color: #3a2a16; letter-spacing: 0.08em; text-transform: uppercase;
+      }
+      .dial-readout {
+        position: absolute; bottom: 82px;
+        font-family: "JetBrains Mono", monospace; font-size: 32px; font-weight: 700;
+        color: #124d47; background: rgba(255, 250, 238, 0.78);
+        padding: 4px 18px; border-radius: 6px; border: 1px solid rgba(90, 68, 34, 0.35);
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="composition" class="ae-viewport" data-composition-id="main" data-width="1920" data-height="1080" data-fps="30" data-start="0" data-duration="21.20">
+
+      <!-- SHOT 2.1 (0.00 -> 5.05s): Rigged Marie & Pierre 1898 Lab (Blinking + Gaslamps + Glow) -->
+      <div id="beat-21" class="ae-beat" style="z-index: 10; opacity: 1; visibility: visible;">
+        <div id="b21-rig" class="rig-wrap">
+          <img class="full-art" src="./img/v2_05_electrometer_lab.jpg" alt="" />
+          <svg viewBox="0 0 1920 1080" style="position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;">
+            <!-- Marie blinking (x=868,y=402) & Pierre blinking (x=1295,y=248) -->
+            <g id="lab-marie-lids" opacity="0">
+              <ellipse cx="868" cy="402" rx="16" ry="7" fill="#c99c7c" stroke="#1e1510" stroke-width="2" />
+              <ellipse cx="826" cy="405" rx="12" ry="6" fill="#c39676" stroke="#1e1510" stroke-width="1.8" />
+            </g>
+            <g id="lab-pierre-lids" opacity="0">
+              <ellipse cx="1295" cy="248" rx="15" ry="7" fill="#c49474" stroke="#1e1510" stroke-width="2" />
+            </g>
+            <!-- Shimmering gaslamp flames -->
+            <g filter="url(#c2d-flame-shimmer)" opacity="0.55">
+              <ellipse cx="1165" cy="295" rx="18" ry="30" fill="#ffda82" />
+              <ellipse cx="1668" cy="220" rx="20" ry="34" fill="#ffda82" />
+            </g>
+          </svg>
+          <canvas id="b21-fx" class="ae-fx-canvas" width="1920" height="1080"></canvas>
+        </div>
+        <div class="ae-micro-stamp" style="left: 56px; top: 44px;">
+          <span class="ae-dot"></span><span>Paris Physics Laboratory · 1897</span>
+        </div>
+      </div>
+
+      <!-- SHOT 2.2 (5.05 -> 11.45s): Unified Physical 3D Darkroom Archival Table (Becquerel Plate) -->
+      <div id="beat-22" class="ae-beat" style="z-index: 12;">
+        <div class="ae-camera-rig">
+          <div id="b22-world" class="ae-world">
+            <div class="ae-plane" data-z="-220" data-scale="1.15" data-no-blur>
+              <div class="ae-museum-table"></div>
+            </div>
+            <div class="ae-card ae-archival-print" data-z="-140" data-x="1120" data-y="145" data-rot="6" style="width: 620px; height: 480px; opacity: 0.80;">
+              <img src="./img/notebook_2.jpg" alt="" />
+            </div>
+            <div class="ae-card ae-archival-print" data-z="0" data-x="545" data-y="135" data-rot="-2" style="width: 790px; height: 615px; background: #1a1e24; box-shadow: 0 32px 72px rgba(0,0,0,0.88), 0 0 65px rgba(72, 245, 200, 0.22);">
+              <div class="ae-brass-pin" style="left: 384px; top: -10px;"></div>
+              <img id="becq-img" src="./img/becquerel_plate_1896.jpg" alt="" style="filter: brightness(0.28) contrast(1.4);" />
+              <div class="ae-archival-plate-label" style="color: #9be8d8;">HENRI BECQUEREL · URANIUM PLATE, 1896</div>
+            </div>
+          </div>
+        </div>
+        <canvas id="b22-fx" class="ae-fx-canvas" width="1920" height="1080"></canvas>
+      </div>
+
+      <!-- SHOT 2.3 (11.45 -> 16.05s): Tight Lab Action — Ionization Beams Arcing Into Bell Jar -->
+      <div id="beat-23" class="ae-beat" style="z-index: 14;">
+        <div id="b23-rig" class="rig-wrap">
+          <img class="full-art" src="./img/v2_05_electrometer_lab.jpg" alt="" />
+          <svg viewBox="0 0 1920 1080" style="position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;">
+            <g id="lab2-marie-lids" opacity="0">
+              <ellipse cx="868" cy="402" rx="16" ry="7" fill="#c99c7c" stroke="#1e1510" stroke-width="2" />
+              <ellipse cx="826" cy="405" rx="12" ry="6" fill="#c39676" stroke="#1e1510" stroke-width="1.8" />
+            </g>
+          </svg>
+          <canvas id="b23-fx" class="ae-fx-canvas" width="1920" height="1080"></canvas>
+        </div>
+      </div>
+
+      <!-- SHOT 2.4 (16.05 -> 21.20s): 3D Physical Table — Antique Brass Electrometer + Real Lab Photo -->
+      <div id="beat-24" class="ae-beat" style="z-index: 16;">
+        <div class="ae-camera-rig">
+          <div id="b24-world" class="ae-world">
+            <div class="ae-plane" data-z="-220" data-scale="1.15" data-no-blur>
+              <div class="ae-museum-table"></div>
+            </div>
+            <div class="ae-card ae-archival-print" data-z="-145" data-x="925" data-y="135" data-rot="2.5" style="width: 815px; height: 635px;">
+              <div class="ae-brass-pin" style="left: 396px; top: -10px;"></div>
+              <img src="./img/pierre_marie_curie_lab.jpg" alt="" />
+              <div class="ae-archival-plate-label">MARIE &amp; PIERRE CURIE · ELECTROMETER LAB</div>
+            </div>
+            <div class="ae-card brass-dial-case" data-z="0" data-x="195" data-y="165" data-rot="-1.5" data-no-blur>
+              <svg width="560" height="420" viewBox="-20 -20 560 400" style="margin-top:-70px; overflow:visible;">
+                <path d="M 70 280 A 190 190 0 0 1 450 280" fill="none" stroke="#5a4320" stroke-width="5" />
+                <path d="M 92 280 A 168 168 0 0 1 428 280" fill="none" stroke="#8a6a35" stroke-width="2" stroke-dasharray="4 10" />
+                <g stroke="#3b2b14" stroke-width="3">
+                  <line x1="70" y1="280" x2="96" y2="280" /><line x1="95" y1="185" x2="118" y2="198" />
+                  <line x1="165" y1="115" x2="178" y2="138" /><line x1="260" y1="90" x2="260" y2="116" />
+                  <line x1="355" y1="115" x2="342" y2="138" /><line x1="425" y1="185" x2="402" y2="198" />
+                  <line x1="450" y1="280" x2="424" y2="280" />
+                </g>
+                <path id="brass-arc" d="M 70 280 A 190 190 0 0 1 450 280" fill="none" stroke="#188c7e" stroke-width="11" stroke-linecap="round" stroke-dasharray="597" stroke-dashoffset="597" />
+                <g id="brass-needle" transform="rotate(-84 260 280)">
+                  <polygon points="260,104 253,286 267,286" fill="#9c2d1f" />
+                  <circle cx="260" cy="280" r="15" fill="#6b4e1f" stroke="#d9b46c" stroke-width="4" />
+                </g>
+              </svg>
+              <div class="dial-caption">Curie Piezo-Electrometer</div>
+              <div id="dial-val" class="dial-readout">0.00 pA</div>
+            </div>
+          </div>
+        </div>
+        <canvas id="b24-fx" class="ae-fx-canvas" width="1920" height="1080"></canvas>
+      </div>
+
+      <div class="ae-era-vignette"></div>
+    </div>
+
+    <script>
+      (() => {
+        const C2D = window.OnurononCinema2D;
+        const AE = window.OnurononAE;
+        C2D.injectStudioFilterBank(document.body);
+        const tl = gsap.timeline({ paused: true });
+        const DUR = 21.20;
+
+        // SHOT 2.1 (0.00 -> 5.05s)
+        const fx21 = AE.createEraPhysicsCanvas(document.getElementById("b21-fx"), [
+          { type: "candle", cx: 1650, cy: 250, radius: 520, alpha: 0.72 },
+          { type: "radium", cx: 970, cy: 845, radius: 240, count: 24, alpha: 0.85 },
+          { type: "dust", count: 48, color: "255, 224, 165", alpha: 0.52 },
+        ]);
+        tl.fromTo("#b21-rig", { scale: 1.04, x: -24, y: 12 }, { scale: 1.20, x: 22, y: -14, duration: 5.15, ease: "sine.inOut" }, 0);
+
+        // SHOT 2.2 (5.05 -> 11.45s): Clean Cinema Cut into Physical 3D Darkroom Table!
+        const cam22 = AE.createAE3DCamera(document.getElementById("b22-world"), { maxBlur: 8, dofBand: 38, dofFalloff: 250 });
+        cam22.state.x = -55; cam22.state.y = 8; cam22.state.z = -70; cam22.state.ry = -6;
+        cam22.state.focusZ = 0; cam22.state.aperture = 0.90;
+        cam22.bindClock(tl, DUR);
+        const fx22 = AE.createEraPhysicsCanvas(document.getElementById("b22-fx"), [
+          { type: "radium", cx: 955, cy: 460, radius: 390, count: 44, alpha: 0.82 },
+          { type: "dust", count: 42, color: "170, 245, 232", alpha: 0.45 },
+        ]);
+        AE.cinemaCut(tl, "#beat-21", "#beat-22", 5.05, "cut");
+        cam22.moveTo(tl, { x: 18, y: -6, z: 85, rx: 1.5, ry: 4.5, focusZ: 0, aperture: 0.92 }, 5.10, 6.30, "sine.inOut");
+        tl.to("#becq-img", {
+          filter: "brightness(1.18) contrast(1.22) drop-shadow(0 0 28px rgba(80,245,210,0.45))",
+          duration: 4.4, ease: "power2.inOut"
+        }, 5.65);
+
+        // SHOT 2.3 (11.45 -> 16.05s): Clean Cinema Cut back to Tight Electrometer Action!
+        const c23 = document.getElementById("b23-fx");
+        const ctx23 = c23.getContext("2d");
+        const fx23Base = AE.createEraPhysicsCanvas(c23, [
+          { type: "radium", cx: 970, cy: 840, radius: 260, count: 32, alpha: 0.88 },
+          { type: "dust", count: 36, color: "255, 224, 160", alpha: 0.48 },
+        ]);
+        AE.cinemaCut(tl, "#beat-22", "#beat-23", 11.45, "cut");
+        tl.fromTo("#b23-rig", { scale: 1.44, x: 155, y: -58 }, { scale: 1.66, x: 225, y: -102, duration: 4.65, ease: "sine.inOut" }, 11.45);
+
+        // SHOT 2.4 (16.05 -> 21.20s): Clean Cinema Cut to 3D Brass Electrometer Table!
+        const cam24 = AE.createAE3DCamera(document.getElementById("b24-world"), { maxBlur: 7.5, dofBand: 40, dofFalloff: 250 });
+        cam24.state.x = 50; cam24.state.y = 6; cam24.state.z = -45; cam24.state.ry = 5.5;
+        cam24.state.focusZ = 0; cam24.state.aperture = 0.88;
+        cam24.bindClock(tl, DUR);
+        const fx24 = AE.createEraPhysicsCanvas(document.getElementById("b24-fx"), [
+          { type: "dust", count: 48, color: "255, 220, 152", alpha: 0.50 },
+        ]);
+        AE.cinemaCut(tl, "#beat-23", "#beat-24", 16.05, "cut");
+        cam24.moveTo(tl, { x: -35, y: -6, z: 95, rx: -1.0, ry: -4.0, focusZ: 0, aperture: 0.90 }, 16.10, 5.05, "sine.inOut");
+
+        const gauge = { val: 0 };
+        const needleEl = document.getElementById("brass-needle");
+        const arcEl = document.getElementById("brass-arc");
+        const valEl = document.getElementById("dial-val");
+        tl.to(gauge, {
+          val: 23.40, duration: 3.6, ease: "power2.out",
+          onUpdate: () => {
+            const frac = gauge.val / 28.0;
+            const deg = -84 + frac * 168 + Math.sin(gauge.val * 3.1) * 1.4;
+            needleEl.setAttribute("transform", `rotate(${deg.toFixed(2)} 260 280)`);
+            arcEl.style.strokeDashoffset = (597 * (1 - frac)).toFixed(1);
+            valEl.textContent = `${gauge.val.toFixed(2)} pA`;
+          }
+        }, 16.30);
+
+        const mLids = document.getElementById("lab-marie-lids");
+        const pLids = document.getElementById("lab-pierre-lids");
+        const m2Lids = document.getElementById("lab2-marie-lids");
+        const clock = { t: 0 };
+        tl.to(clock, {
+          t: DUR, duration: DUR, ease: "none",
+          onUpdate: () => {
+            const t = clock.t;
+            C2D.updateMicroShaders(t, { flameScale: 7.5 });
+            if (t < 5.2) {
+              fx21.render(t);
+              mLids.setAttribute("opacity", C2D.evaluateBlink(t, [1.65, 3.95]).toFixed(3));
+              pLids.setAttribute("opacity", C2D.evaluateBlink(t, [2.70]).toFixed(3));
+            }
+            if (t > 4.9 && t < 11.6) fx22.render(t);
+            if (t >= 11.3 && t <= 16.2) {
+              fx23Base.render(t);
+              m2Lids.setAttribute("opacity", C2D.evaluateBlink(t, [12.9, 15.1]).toFixed(3));
+              ctx23.save();
+              for (let r = 0; r < 5; r++) {
+                const ph = (t * 0.85 + r * 0.2) % 1.0;
+                const rad = 35 + ph * 310;
+                ctx23.strokeStyle = `rgba(92, 248, 214, ${(Math.sin(ph * Math.PI) * 0.42).toFixed(3)})`;
+                ctx23.lineWidth = 2.6;
+                ctx23.beginPath();
+                ctx23.arc(970, 840, rad, Math.PI * 1.05, Math.PI * 1.62);
+                ctx23.stroke();
+              }
+              ctx23.restore();
+            }
+            if (t > 15.9) fx24.render(t);
+          }
+        }, 0);
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["main"] = tl;
+        tl.time(0, false);
+      })();
+    </script>
+  </body>
+</html>

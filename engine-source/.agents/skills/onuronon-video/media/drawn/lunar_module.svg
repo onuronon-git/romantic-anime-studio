@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2c868"/><stop offset=".55" stop-color="#d79a33"/><stop offset="1" stop-color="#9c6418"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eceef0"/><stop offset="1" stop-color="#9aa2aa"/></linearGradient></defs>
+<g stroke="#8d6a34" stroke-width="7" stroke-linecap="round" fill="none"><path d="M196 330L92 506M444 330L548 506"/><path d="M206 420L92 506M434 420L548 506" stroke-width="5"/><path d="M150 408L214 372M490 408L426 372" stroke-width="4"/></g>
+<path d="M54 508h76l-10 14H64zM510 508h76l-10 14h-56z" fill="#c9a04a"/>
+<path d="M280 424h80l24 56H256z" fill="#4b4f55"/><path d="M256 480h128l-5-12H261z" fill="#2f3338"/>
+<path d="M188 316h264l28 34v52l-28 24H188l-28-24v-52z" fill="url(#g)"/><path d="M160 350h320M236 316l-10 34v76M404 316l10 34v76" stroke="#8a5a1a" stroke-width="3" fill="none"/><path d="M226 350h188v76H226z" fill="#e2ad4a"/><path d="M226 350l60 76M414 350l-70 76M286 350l-60 48M350 350l64 52" stroke="#b77f2b" stroke-width="2"/>
+<path d="M296 350h48v18h-48zM300 372h40M300 384h40M300 396h40M300 408h40" stroke="#5a5e63" stroke-width="4" fill="#33373c"/>
+<path d="M226 306l-34-52 14-86 58-52h112l58 52 14 86-34 52z" fill="url(#s)"/><path d="M264 116l-14 74 26 116M376 116l14 74-26 116" stroke="#79828b" stroke-width="3" fill="none"/>
+<path d="M250 190l-46-8 30 58zM390 190l46-8-30 58z" fill="#23282e"/><path d="M244 196l-28-5 18 36zM396 196l28-5-18 36z" fill="#5c7f9c"/>
+<path d="M288 228h64v66h-64z" fill="#5a6067"/><path d="M296 236h48v50h-48z" fill="#3a3f45"/>
+<path d="M284 116h72l-8-26h-56z" fill="#7a828a"/><path d="M296 90h48v-14h-48z" fill="#aab2b9"/>
+<g fill="#6b737b"><path d="M176 176h20v34h-20zM444 176h20v34h-20z"/><path d="M160 184l16 4v12l-16 4zM480 184l-16 4v12l16 4z"/></g>
+<path d="M376 116l52-60" stroke="#8e969e" stroke-width="5"/><path d="M402 26a40 40 0 0 1 58 56z" fill="#cfd5da"/><path d="M431 54l20-20" stroke="#8e969e" stroke-width="4"/><path d="M262 116l-22-62" stroke="#8e969e" stroke-width="3"/><circle cx="239" cy="50" r="6" fill="#d8dde1"/></svg>
