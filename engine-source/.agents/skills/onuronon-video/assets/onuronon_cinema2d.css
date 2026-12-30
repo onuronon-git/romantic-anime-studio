@@ -1,0 +1,204 @@
+/* ============================================================================
+ * Onuronon 2D Cartoon Cinema Engine v2.0 — Optical, Rigging & Chiaroscuro CSS
+ * Compatible with HyperFrames (GSAP), Remotion (React), and HTML5/SVG/Canvas.
+ * ============================================================================ */
+
+:root {
+  --c2d-ink: #08090c;
+  --c2d-navy: #001f3d;
+  --c2d-slate: #141c27;
+  --c2d-amber-key: #f4b942;
+  --c2d-amber-rim: #ff9e2c;
+  --c2d-parchment: #dfd2b5;
+  --c2d-cyan-ray: #00e5ff;
+  --c2d-teal: #acead7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Main 1920x1080 Cinema Viewport (lens perspective set dynamically by CinemaCamera3D) */
+.c2d-viewport {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--c2d-ink);
+  perspective: 1150px;
+  transform-style: preserve-3d;
+}
+
+.c2d-viewport-vertical {
+  width: 1080px;
+  height: 1920px;
+}
+
+/* Virtual 3D Camera Rig */
+.c2d-camera-rig {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Depth Planes: 8% overscan bleed for panning/dollying painted art */
+.c2d-plane {
+  position: absolute;
+  inset: -8%;
+  width: 116%;
+  height: 116%;
+  transform-style: preserve-3d;
+  will-change: transform, filter;
+  pointer-events: none;
+}
+
+/* Exact 100%x100% coordinate plane (zero overscan — use for pixel-tracked rigs, IK targets & UI cards) */
+.c2d-plane-exact {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Hierarchical 2D Puppet Bone / Joint Container */
+.c2d-bone {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: var(--pivot-x, 0px) var(--pivot-y, 0px);
+  will-change: transform, filter;
+}
+
+.c2d-bone > img,
+.c2d-bone > svg {
+  display: block;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Directional Rim-Light Overlay Child inside a Painted Bone */
+.c2d-rim-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+/* Dynamic Ground / Wall Cast Shadow */
+.c2d-cast-shadow {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(6, 5, 4, 0.56) 0%, rgba(6, 5, 4, 0.18) 55%, transparent 80%);
+  filter: blur(8px);
+  pointer-events: none;
+}
+
+/* 48% Corner Luminance Falloff Optical Vignette (measured 0.49-0.54 ratio in 2D_Cartoon_References) */
+.c2d-vignette-48 {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 900;
+  background: radial-gradient(
+    ellipse 64% 62% at 50% 48%,
+    rgba(0, 0, 0, 0.0) 0%,
+    rgba(0, 0, 0, 0.14) 52%,
+    rgba(4, 5, 8, 0.54) 80%,
+    rgba(2, 3, 5, 0.84) 100%
+  );
+}
+
+/* Distressed Vintage Charcoal / Parchment Film-Gate Border */
+.c2d-distressed-gate {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 910;
+  box-shadow:
+    inset 0 0 65px 24px rgba(5, 4, 3, 0.92),
+    inset 0 0 140px 48px rgba(12, 9, 6, 0.62);
+}
+
+/* Subtle Optical Highlight Bloom Overlay (Warm Chiaroscuro Key / Lantern Halation) */
+.c2d-bloom-warm {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  z-index: 860;
+}
+
+/* Circular Brass Eyepiece / Telescope / Microscope POV Mask */
+.c2d-eyepiece-mask {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 880;
+  background: radial-gradient(
+    circle 370px at 50% 50%,
+    rgba(0, 0, 0, 0.0) 82%,
+    rgba(28, 20, 11, 0.55) 90%,
+    rgba(62, 46, 24, 0.92) 95%,
+    #070605 100%
+  );
+}
+
+/* Volumetric God-Ray / Shuttered Window Light Shaft */
+.c2d-godray {
+  position: absolute;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  background: linear-gradient(
+    118deg,
+    rgba(255, 214, 130, 0.38) 0%,
+    rgba(244, 185, 66, 0.14) 48%,
+    rgba(244, 185, 66, 0.0) 82%
+  );
+  filter: blur(8px);
+}
+
+/* Atmospheric Aerial Perspective Haze (between midground and distant sky/architecture) */
+.c2d-aerial-haze {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    0deg,
+    rgba(24, 34, 48, 0.38) 0%,
+    rgba(24, 34, 48, 0.10) 55%,
+    rgba(0, 0, 0, 0.0) 100%
+  );
+}
+
+/* Deterministic 35mm Film Grain Canvas Layer */
+.c2d-film-grain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  mix-blend-mode: overlay;
+  z-index: 930;
+  opacity: 0.11;
+}
+
+/* Rain Streak Particle Styling */
+.c2d-rain-drop {
+  position: absolute;
+  width: 2px;
+  background: linear-gradient(180deg, transparent 0%, rgba(195, 220, 245, 0.72) 100%);
+  transform: rotate(11deg);
+  pointer-events: none;
+}
+
+/* Glowing Ember Particle Styling */
+.c2d-ember {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3c0 0%, #ff9e2c 55%, rgba(255, 80, 0, 0) 100%);
+  pointer-events: none;
+}

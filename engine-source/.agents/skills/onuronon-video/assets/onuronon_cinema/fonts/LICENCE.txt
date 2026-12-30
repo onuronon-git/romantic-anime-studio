@@ -1,0 +1,3 @@
+Latin Modern Roman, by B. Jackowski and J.M. Nowacki (on behalf of TeX Users Groups). It is the typeface of LaTeX formulas (Computer Modern, D. E. Knuth) as a normal font.
+Source: http://www.gust.org.pl/projects/e-foundry/latin-modern/ (version 2.005)
+Released under the GUST Font License, an instance of the LaTeX Project Public License. Files unchanged. Free use, also commercial, and free to pass on.

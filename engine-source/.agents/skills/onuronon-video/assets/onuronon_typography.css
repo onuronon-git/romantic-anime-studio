@@ -1,0 +1,306 @@
+/* ============================================================================
+ * Onuronon Bilingual Typography & Kinetic Caption Engine v1.0 (English + বাংলা)
+ * ============================================================================
+ * 100% offline bundled OFL fonts (commercial-safe) with strict Bengali shaping
+ * safety: zero letter-spacing on Bengali (protects মাত্রা), word-level masking
+ * (never breaks যুক্তাক্ষর), and generous vertical diacritic mask clearance!
+ */
+
+/* --- Offline Bundled OFL Fonts (Paths resolve relative to scene ./fonts/) --- */
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("./fonts/SpaceGrotesk-Variable.ttf") format("truetype");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("./fonts/Inter-Variable.ttf") format("truetype");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./fonts/PlayfairDisplay-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./fonts/PlayfairDisplay-Italic-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: block;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./fonts/JetBrainsMono-Variable.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("./fonts/HindSiliguri-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("./fonts/HindSiliguri-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Hind Siliguri";
+  src: url("./fonts/HindSiliguri-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Noto Serif Bengali";
+  src: url("./fonts/NotoSerifBengali-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --ot-font-display-en: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --ot-font-ui-en: "Inter", "Segoe UI", system-ui, sans-serif;
+  --ot-font-serif-en: "Playfair Display", Georgia, serif;
+  --ot-font-mono: "JetBrains Mono", "Consolas", monospace;
+
+  --ot-font-display-bn: "Hind Siliguri", "Nirmala UI", sans-serif;
+  --ot-font-ui-bn: "Hind Siliguri", "Nirmala UI", sans-serif;
+  --ot-font-serif-bn: "Noto Serif Bengali", "Nirmala UI", serif;
+
+  --ot-ink: #f4f8fc;
+  --ot-gold: #f4b942;
+  --ot-cyan: #00e5ff;
+  --ot-coral: #ff5c77;
+  --ot-mint: #acead7;
+  --ot-muted: #9bb4ce;
+}
+
+/* --- Typographic Role Classes (English Default) --- */
+.ot-display {
+  font-family: var(--ot-font-display-en);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--ot-ink);
+}
+.ot-kicker {
+  font-family: var(--ot-font-ui-en);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ot-gold);
+}
+.ot-body {
+  font-family: var(--ot-font-ui-en);
+  font-weight: 500;
+  line-height: 1.44;
+  color: rgba(244, 248, 252, 0.88);
+}
+.ot-serif {
+  font-family: var(--ot-font-serif-en);
+  font-weight: 700;
+  line-height: 1.24;
+  color: var(--ot-ink);
+}
+.ot-mono {
+  font-family: var(--ot-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* --- Strict Bengali Shaping Protection (.ot-bn auto-applied by JS!) ---
+ * ZERO letter-spacing (protects মাত্রা), generous vertical line-height (protects ি/ী/ু/ূ/ৃ/ঁ)! */
+.ot-bn,
+.ot-bn.ot-display,
+.ot-bn.ot-body,
+.ot-bn.ot-kicker {
+  font-family: var(--ot-font-display-bn) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  line-height: 1.36;
+}
+.ot-bn.ot-serif {
+  font-family: var(--ot-font-serif-bn) !important;
+  letter-spacing: 0 !important;
+  line-height: 1.42;
+}
+
+/* --- Diacritic-Safe Word Mask (Zero clipping of Bengali vowel marks or English descenders!) --- */
+.ot-word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding: 0.14em 0.05em 0.18em 0.05em;
+  margin: -0.14em 0.12em -0.18em 0;
+}
+.ot-word-inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+.ot-accent-gold { color: var(--ot-gold); }
+.ot-accent-cyan { color: var(--ot-cyan); }
+.ot-accent-coral { color: var(--ot-coral); }
+
+/* --- Highlighter Marker Swipe Behind Key Phrases --- */
+.ot-marker-wrap {
+  position: relative;
+  display: inline-block;
+  padding: 0.04em 0.18em 0.08em 0.18em;
+  z-index: 1;
+}
+.ot-marker-bg {
+  position: absolute;
+  inset: 0.04em 0 0.04em 0;
+  border-radius: 8px;
+  transform-origin: left center;
+  transform: scaleX(0);
+  z-index: -1;
+}
+.ot-marker-gold {
+  background: linear-gradient(95deg, rgba(244, 185, 66, 0.34) 0%, rgba(255, 214, 112, 0.44) 100%);
+  border-bottom: 3px solid var(--ot-gold);
+}
+.ot-marker-cyan {
+  background: linear-gradient(95deg, rgba(0, 229, 255, 0.24) 0%, rgba(120, 244, 255, 0.36) 100%);
+  border-bottom: 3px solid var(--ot-cyan);
+}
+.ot-marker-coral {
+  background: linear-gradient(95deg, rgba(255, 92, 119, 0.28) 0%, rgba(255, 130, 150, 0.40) 100%);
+  border-bottom: 3px solid var(--ot-coral);
+}
+
+/* --- Editorial Quote Block --- */
+.ot-quote-card {
+  position: relative;
+  padding: 26px 34px 26px 38px;
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(12, 24, 42, 0.84) 0%, rgba(7, 14, 26, 0.90) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.48);
+}
+.ot-quote-bar {
+  position: absolute;
+  left: 16px;
+  top: 22px;
+  bottom: 22px;
+  width: 5px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--ot-gold) 0%, var(--ot-cyan) 100%);
+  transform-origin: top center;
+}
+
+/* ============================================================================
+ * 3 BROADCAST CAPTION MODES (`doc-pill`, `kinetic-pop`, `editorial-bar`)
+ * ============================================================================ */
+.ot-caption-layer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 66px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  pointer-events: none;
+  z-index: 95;
+  padding: 0 96px;
+  box-sizing: border-box;
+}
+.ot-caption-layer.ot-caption-vertical {
+  bottom: 445px; /* Strictly above 9:16 bottom 22% social platform UI bar! */
+  padding: 0 185px 0 56px; /* Clears right-edge social icons too! */
+}
+
+.ot-cap-line {
+  position: absolute;
+  bottom: 0;
+  max-width: 1460px;
+  text-align: center;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* Mode 1: Clean Documentary Frosted Pill (`doc-pill`) */
+.ot-cap-doc-pill {
+  padding: 15px 32px 17px 32px;
+  border-radius: 20px;
+  background: rgba(6, 13, 25, 0.84);
+  border: 1.2px solid rgba(255, 255, 255, 0.20);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  font-family: var(--ot-font-ui-en);
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1.28;
+  color: rgba(240, 247, 255, 0.78);
+}
+.ot-cap-doc-pill.ot-bn {
+  font-family: var(--ot-font-ui-bn) !important;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.40;
+  padding: 16px 34px 18px 34px;
+}
+
+/* Mode 2: High-Retention Kinetic Word Pop (`kinetic-pop`) */
+.ot-cap-kinetic-pop {
+  padding: 8px 18px;
+  font-family: var(--ot-font-display-en);
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1.18;
+  color: #ffffff;
+  text-shadow:
+    0 4px 18px rgba(0, 0, 0, 0.92),
+    -2px -2px 0 rgba(4, 10, 20, 0.92),
+    2px -2px 0 rgba(4, 10, 20, 0.92),
+    -2px 2px 0 rgba(4, 10, 20, 0.92),
+    2px 2px 0 rgba(4, 10, 20, 0.92);
+}
+.ot-cap-kinetic-pop.ot-bn {
+  font-family: var(--ot-font-display-bn) !important;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.38;
+}
+
+/* Mode 3: Editorial Netflix / Vox Clean Outline (`editorial-bar`) */
+.ot-cap-editorial-bar {
+  padding: 10px 26px;
+  background: linear-gradient(90deg, transparent 0%, rgba(5, 11, 22, 0.72) 14%, rgba(5, 11, 22, 0.72) 86%, transparent 100%);
+  font-family: var(--ot-font-ui-en);
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.30;
+  color: rgba(244, 248, 252, 0.80);
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.85);
+}
+.ot-cap-editorial-bar.ot-bn {
+  font-family: var(--ot-font-ui-bn) !important;
+  font-size: 46px;
+  line-height: 1.40;
+}
+
+/* Individual Caption Word Token (always whole-word — never breaks Bengali conjuncts!) */
+.ot-cap-word {
+  display: inline-block;
+  margin: 0 0.14em;
+  transform-origin: center bottom;
+  will-change: transform, color, opacity;
+}
+.ot-cap-word.active {
+  color: var(--ot-gold);
+}

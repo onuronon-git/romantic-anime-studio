@@ -1,0 +1,5 @@
+Free typefaces of the text cards
+
+Oswald, Zilla Slab, Archivo Black, Anton, Montserrat, Mr De Haviland, Sacramento: SIL Open Font License 1.1 (scripts.sil.org/OFL)
+Special Elite: Apache License 2.0
+All may be used in films that earn money. Do not sell the font files by themselves.

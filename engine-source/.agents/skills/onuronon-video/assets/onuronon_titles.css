@@ -1,0 +1,14 @@
+@font-face { font-family: "Oswald"; src: url("./fonts/Oswald-Medium.woff2"); font-weight: 500; }
+@font-face { font-family: "Oswald"; src: url("./fonts/Oswald-Bold.woff2"); font-weight: 700; }
+@font-face { font-family: "Special Elite"; src: url("./fonts/SpecialElite.woff2"); }
+@font-face { font-family: "Zilla Slab"; src: url("./fonts/ZillaSlab-Medium.woff2"); }
+@font-face { font-family: "Archivo Black"; src: url("./fonts/ArchivoBlack.woff2"); }
+@font-face { font-family: "Anton"; src: url("./fonts/Anton.woff2"); }
+@font-face { font-family: "Inter"; src: url("./fonts/Inter-Variable.ttf"); font-weight: 100 900; }
+@font-face { font-family: "Playfair Display"; src: url("./fonts/PlayfairDisplay-Variable.ttf"); font-weight: 400 900; }
+@font-face { font-family: "JetBrains Mono"; src: url("./fonts/JetBrainsMono-Variable.ttf"); font-weight: 100 800; }
+@font-face { font-family: "Hind Siliguri"; src: url("./fonts/HindSiliguri-SemiBold.ttf"); font-weight: 600; unicode-range: U+0980-09FF, U+200C-200D, U+0964-0965; }
+@font-face { font-family: "Hind Siliguri"; src: url("./fonts/HindSiliguri-Bold.ttf"); font-weight: 700; unicode-range: U+0980-09FF, U+200C-200D, U+0964-0965; }
+.ti-line { position: absolute; white-space: pre; line-height: 1.12; will-change: transform, filter, opacity; }
+.ti-line span { display: inline-block; white-space: pre; will-change: transform, filter, opacity; }
+.ti-abs { position: absolute; will-change: transform, opacity; }

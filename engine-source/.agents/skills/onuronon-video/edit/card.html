@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="onuronon_titles.css"><script src="onuronon_titles.js"></script><style>html,body{margin:0;background:transparent;overflow:hidden}#card{position:absolute;inset:0;overflow:hidden}</style></head>
+<body><div id="card"></div><script>
+window.READY = (async () => { const S = window.SPEC || JSON.parse(document.querySelector('#spec')?.textContent || '{"style":"label","text":["HISTORY","DOCUMENTARY","1890 - 1940"],"dur":4}'); S.w = innerWidth; S.h = innerHeight; await Promise.all([...document.fonts].map(f => f.load().catch(() => 0))); const f = Titles.card(document.querySelector('#card'), S); window.renderAt = f; window.CARD_DUR = S.dur; f(0); })();
+</script></body></html>

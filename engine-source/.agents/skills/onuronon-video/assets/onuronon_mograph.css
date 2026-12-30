@@ -1,0 +1,867 @@
+/* ============================================================================
+ * Onuronon Motion Graphics & UI/UX Engine v1.0 — Studio Stylesheet
+ * ============================================================================
+ * Engineered to layer directly inside `onuronon_cinema2d.css` multi-plane 3D
+ * stages (`data-z` depth planes, 24-135mm lenses, optical DoF & multi-camera).
+ */
+
+:root {
+  --mg-bg-dark: #090d14;
+  --mg-bg-navy: #001f3d;
+  --mg-bg-editorial: #f4f5f7;
+  --mg-gold: #f4b942;
+  --mg-amber: #ff9e2c;
+  --mg-cyan: #00e5ff;
+  --mg-teal: #acead7;
+  --mg-crimson: #d92638;
+  --mg-text-light: #f3f7fc;
+  --mg-text-muted: #9bb1c9;
+  --mg-text-dark: #101824;
+  --mg-border-glass: rgba(255, 255, 255, 0.14);
+  --mg-font-sans: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+  --mg-font-serif: "Georgia", "Times New Roman", serif;
+  --mg-font-mono: "Cascadia Code", "Consolas", monospace;
+}
+
+/* Themes */
+.mg-theme-dark {
+  background: radial-gradient(ellipse at 50% 42%, #131b29 0%, #070a10 82%);
+  color: var(--mg-text-light);
+}
+.mg-theme-navy {
+  background: radial-gradient(ellipse at 50% 40%, #06315e 0%, #00162c 80%);
+  color: var(--mg-text-light);
+}
+.mg-theme-editorial {
+  background: radial-gradient(ellipse at 50% 45%, #ffffff 0%, #e7ebf0 88%);
+  color: var(--mg-text-dark);
+}
+
+/* Subtle Architectural / Science Grid Background */
+.mg-grid-bg {
+  background-image:
+    linear-gradient(rgba(172, 234, 215, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(172, 234, 215, 0.055) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.mg-theme-editorial .mg-grid-bg {
+  background-image:
+    linear-gradient(rgba(16, 24, 36, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 24, 36, 0.06) 1px, transparent 1px);
+}
+
+/* Frosted Glassmorphic Containers */
+.mg-glass-card {
+  background: linear-gradient(155deg, rgba(18, 28, 44, 0.84) 0%, rgba(9, 14, 24, 0.90) 100%);
+  border: 1px solid rgba(172, 234, 215, 0.22);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  font-family: var(--mg-font-sans);
+  overflow: hidden;
+}
+.mg-glass-card-gold {
+  border-color: rgba(244, 185, 66, 0.45);
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.62),
+    0 0 28px rgba(244, 185, 66, 0.16),
+    inset 0 1px 0 rgba(255, 235, 190, 0.25);
+}
+.mg-glass-card-cyan {
+  border-color: rgba(0, 229, 255, 0.42);
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.62),
+    0 0 28px rgba(0, 229, 255, 0.15),
+    inset 0 1px 0 rgba(190, 248, 255, 0.24);
+}
+.mg-theme-editorial .mg-glass-card {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.94) 0%, rgba(242, 245, 249, 0.96) 100%);
+  border: 1px solid rgba(16, 24, 36, 0.12);
+  box-shadow: 0 20px 50px rgba(16, 24, 36, 0.12), inset 0 1px 0 #ffffff;
+  color: var(--mg-text-dark);
+}
+
+/* Kinetic Typography Helpers */
+.mg-kicker {
+  font-family: var(--mg-font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--mg-gold);
+}
+.mg-headline {
+  font-family: var(--mg-font-sans);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.mg-serif-title {
+  font-family: var(--mg-font-serif);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.mg-num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+.mg-word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding: 0 4px 4px 0;
+}
+.mg-word-inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Brush-Stroke Stat Slam Banner (MagnatesMedia / Vox Signature) */
+.mg-brush-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 46px;
+  font-family: var(--mg-font-sans);
+}
+.mg-brush-bg {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  transform-origin: left center;
+  clip-path: polygon(
+    2% 9%, 16% 3%, 44% 7%, 72% 2%, 97% 8%, 100% 24%,
+    98% 66%, 99% 92%, 82% 97%, 51% 93%, 22% 98%, 1% 90%, 0% 52%
+  );
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.52);
+}
+.mg-brush-crimson { background: linear-gradient(95deg, #b8162a 0%, #e0283d 55%, #b51428 100%); }
+.mg-brush-gold    { background: linear-gradient(95deg, #c98512 0%, #f4b942 52%, #d49018 100%); }
+.mg-brush-cyan    { background: linear-gradient(95deg, #0a7b9e 0%, #00c8e8 52%, #0a7b9e 100%); }
+.mg-brush-text {
+  position: relative;
+  z-index: 2;
+  font-size: 68px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.38);
+  white-space: nowrap;
+}
+.mg-brush-gold + .mg-brush-text { color: #0b111c; text-shadow: none; }
+
+/* Depth-Layered Glowing Bar Chart */
+.mg-bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: var(--mg-font-sans);
+}
+.mg-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.mg-bar-label {
+  width: 84px;
+  font-size: 22px;
+  font-weight: 700;
+  color: rgba(235, 245, 255, 0.78);
+  text-align: right;
+  flex-shrink: 0;
+}
+.mg-bar-track {
+  position: relative;
+  flex: 1;
+  height: 52px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.mg-bar-fill {
+  position: relative;
+  height: 100%;
+  width: 0%;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 18px;
+  box-sizing: border-box;
+  font-size: 24px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.mg-bar-fill-gold {
+  background: linear-gradient(90deg, #c97f10 0%, #f4b942 65%, #ffe08a 100%);
+  color: #0b1018;
+  box-shadow: 0 0 28px rgba(244, 185, 66, 0.45);
+}
+.mg-bar-fill-cyan {
+  background: linear-gradient(90deg, #0b6f94 0%, #00c4e8 65%, #8ef6ff 100%);
+  color: #04131c;
+  box-shadow: 0 0 28px rgba(0, 229, 255, 0.40);
+}
+
+/* Flowchart Pill Pipeline */
+.mg-flow-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--mg-font-sans);
+}
+.mg-flow-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  border-radius: 14px;
+  background: rgba(12, 20, 34, 0.88);
+  border: 1.5px solid rgba(244, 185, 66, 0.55);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 16px rgba(244, 185, 66, 0.14);
+  color: #f3f7fc;
+}
+.mg-flow-node-title { font-size: 21px; font-weight: 800; line-height: 1.1; }
+.mg-flow-node-sub   { font-size: 14px; color: var(--mg-text-muted); margin-top: 2px; }
+.mg-flow-arrow { width: 48px; height: 24px; flex-shrink: 0; }
+
+/* 3D-Tilted Timeline / Calendar Matrix */
+.mg-cal-grid {
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(8, 13, 22, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 32px 70px rgba(0, 0, 0, 0.65);
+  font-family: var(--mg-font-sans);
+}
+.mg-cal-cell {
+  position: relative;
+  min-height: 82px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: none;
+}
+.mg-cal-cell-num { font-size: 15px; font-weight: 700; color: rgba(255, 255, 255, 0.52); }
+.mg-cal-cell-tag { font-size: 14px; font-weight: 700; color: transparent; }
+.mg-cal-cell-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f4b942 0%, #ffcf6b 100%);
+  box-shadow: 0 0 32px rgba(244, 185, 66, 0.65);
+  opacity: 0;
+  z-index: 0;
+}
+.mg-cal-cell > *:not(.mg-cal-cell-glow) { position: relative; z-index: 1; }
+
+/* Glowing Icon-Row Breakdown */
+.mg-icon-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  font-family: var(--mg-font-sans);
+}
+.mg-icon-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.mg-icon-badge {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 229, 255, 0.10);
+  border: 1.5px solid rgba(0, 229, 255, 0.55);
+  box-shadow: 0 0 24px rgba(0, 229, 255, 0.25);
+  flex-shrink: 0;
+}
+.mg-icon-badge-gold {
+  background: rgba(244, 185, 66, 0.12);
+  border-color: rgba(244, 185, 66, 0.62);
+  box-shadow: 0 0 24px rgba(244, 185, 66, 0.25);
+}
+.mg-icon-title { font-size: 26px; font-weight: 800; color: #ffffff; line-height: 1.15; }
+.mg-icon-sub   { font-size: 18px; color: var(--mg-cyan); margin-top: 3px; font-weight: 600; }
+
+/* Multi-Panel Split Screen with Studio Floor Reflection */
+.mg-split-row {
+  display: flex;
+  gap: 28px;
+  align-items: stretch;
+  justify-content: center;
+}
+.mg-split-panel {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 2px solid rgba(244, 185, 66, 0.72);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.65), 0 0 28px rgba(244, 185, 66, 0.18);
+  background: #0c1420;
+}
+.mg-floor-reflect {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 12px);
+  height: 90px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(244, 185, 66, 0.16) 0%, rgba(0, 229, 255, 0.06) 35%, transparent 100%);
+  filter: blur(10px);
+  pointer-events: none;
+  opacity: 0.72;
+}
+
+/* ============================================================================
+ * UI/UX MOTION SHOWCASE COMPONENTS (Laptop / Browser / Mobile / Cursor / Toast)
+ * ============================================================================ */
+
+.mg-ui-shell {
+  position: relative;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #131c2b 0%, #0b111c 100%);
+  border: 1.5px solid rgba(172, 234, 215, 0.28);
+  box-shadow:
+    0 34px 90px rgba(0, 0, 0, 0.74),
+    0 0 42px rgba(0, 229, 255, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  font-family: var(--mg-font-sans);
+  overflow: hidden;
+  color: #edf4fc;
+}
+.mg-ui-chrome {
+  height: 44px;
+  padding: 0 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.mg-ui-dot { width: 12px; height: 12px; border-radius: 50%; }
+.mg-ui-dot-r { background: #ff5f56; }
+.mg-ui-dot-y { background: #ffbd2e; }
+.mg-ui-dot-g { background: #27c93f; }
+.mg-ui-urlbar {
+  margin-left: 16px;
+  flex: 1;
+  max-width: 460px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  font-family: var(--mg-font-mono);
+  color: #9dc2de;
+}
+.mg-ui-body {
+  position: relative;
+  padding: 22px 24px;
+  display: grid;
+  gap: 18px;
+}
+.mg-ui-search {
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(5, 10, 18, 0.72);
+  border: 1.5px solid rgba(172, 234, 215, 0.24);
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  color: #eef6ff;
+}
+.mg-ui-search.active {
+  border-color: var(--mg-cyan);
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.28);
+}
+.mg-ui-caret {
+  display: inline-block;
+  width: 2.5px;
+  height: 22px;
+  background: var(--mg-cyan);
+  margin-left: 2px;
+}
+.mg-ui-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.mg-ui-card {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1.5px solid rgba(255, 255, 255, 0.09);
+  transform-origin: center center;
+}
+.mg-ui-card.hovered {
+  background: rgba(0, 229, 255, 0.10);
+  border-color: var(--mg-cyan);
+  box-shadow: 0 0 26px rgba(0, 229, 255, 0.25);
+}
+.mg-ui-card-k { font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; color: #8fb1cc; font-weight: 700; }
+.mg-ui-card-v { font-size: 30px; font-weight: 800; color: #ffffff; margin-top: 6px; }
+.mg-ui-card-d { font-size: 14px; color: #54e8a6; margin-top: 4px; font-weight: 700; }
+
+.mg-ui-feed-viewport {
+  height: 190px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: rgba(4, 8, 14, 0.56);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px;
+  box-sizing: border-box;
+}
+.mg-ui-feed-track {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  will-change: transform;
+}
+.mg-ui-feed-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.mg-ui-feed-row.selected {
+  background: rgba(244, 185, 66, 0.14);
+  border-color: rgba(244, 185, 66, 0.72);
+}
+.mg-ui-pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  background: rgba(0, 229, 255, 0.15);
+  color: #79f2ff;
+  border: 1px solid rgba(0, 229, 255, 0.42);
+}
+.mg-ui-toggle {
+  width: 48px;
+  height: 26px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  padding: 3px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+.mg-ui-toggle.on { background: #14c98e; box-shadow: 0 0 16px rgba(20, 201, 142, 0.55); }
+.mg-ui-toggle-knob {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+.mg-ui-toast {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  padding: 13px 18px;
+  border-radius: 12px;
+  background: rgba(11, 23, 38, 0.94);
+  border: 1.5px solid rgba(244, 185, 66, 0.78);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65), 0 0 22px rgba(244, 185, 66, 0.25);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff6e0;
+  opacity: 0;
+  z-index: 25;
+}
+.mg-ui-screen-glare {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(122deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.015) 36%, transparent 38%);
+  pointer-events: none;
+  z-index: 15;
+}
+
+/* Animated Vector Cursor + Click Ripple */
+.mg-cursor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 34px;
+  height: 34px;
+  pointer-events: none;
+  z-index: 40;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.65));
+  will-change: transform;
+}
+.mg-click-ripple {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 64px;
+  height: 64px;
+  margin-left: -32px;
+  margin-top: -32px;
+  border-radius: 50%;
+  border: 3px solid var(--mg-cyan);
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.65);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 39;
+}
+
+/* Magnifying Loupe */
+.mg-loupe {
+  position: absolute;
+  border-radius: 50%;
+  border: 3px solid rgba(244, 185, 66, 0.9);
+  box-shadow:
+    0 0 0 6px rgba(244, 185, 66, 0.16),
+    0 18px 46px rgba(0, 0, 0, 0.65),
+    inset 0 0 26px rgba(0, 229, 255, 0.20);
+  pointer-events: none;
+}
+
+/* ============================================================================
+ * SEAMLESS SINGLE-PAGE INFINITE CANVAS WORLD (Google Keynote / AE Camera Glide)
+ * ============================================================================ */
+.mg-world-viewport {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: #070c15;
+}
+.mg-world-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.mg-world-grid-layer {
+  position: absolute;
+  left: -2400px;
+  top: -1800px;
+  width: 9600px;
+  height: 6400px;
+  background-color: #070c15;
+  background-image:
+    radial-gradient(circle at 38% 36%, rgba(244, 185, 66, 0.09) 0%, rgba(0, 229, 255, 0.05) 35%, transparent 68%),
+    linear-gradient(rgba(172, 234, 215, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(172, 234, 215, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 64px 64px, 64px 64px;
+  pointer-events: none;
+}
+.mg-world-board {
+  position: absolute;
+  width: 1920px;
+  height: 1080px;
+  overflow: visible;
+}
+.mg-world-connector {
+  position: absolute;
+  pointer-events: none;
+}
+
+/* ============================================================================
+ * APPLE iOS 26 "LIQUID GLASS" REFRACTIVE UI & ANIMATION SYSTEM (MoGraph v2.0)
+ * ============================================================================ */
+
+.mg-liquid-stage {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 35% 30%, #0e2444 0%, #071225 52%, #040812 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+}
+
+/* Ambient glowing orbs behind glass so live optical refraction & saturation visibly shine */
+.mg-liquid-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(55px);
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* Primary Liquid Glass Surface (Fresnel Specular Rim + Saturated Refraction + Depth Tint) */
+.mg-liquid-glass {
+  position: relative;
+  background: linear-gradient(
+    142deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(215, 238, 255, 0.10) 42%,
+    rgba(130, 195, 255, 0.06) 72%,
+    rgba(255, 255, 255, 0.16) 100%
+  );
+  backdrop-filter: blur(24px) saturate(190%) brightness(1.10);
+  -webkit-backdrop-filter: blur(24px) saturate(190%) brightness(1.10);
+  border: 1.5px solid rgba(255, 255, 255, 0.36);
+  box-shadow:
+    0 28px 70px rgba(0, 6, 18, 0.56),
+    0 2px 14px rgba(0, 229, 255, 0.10),
+    inset 1.5px 1.5px 0 rgba(255, 255, 255, 0.62),
+    inset -1.5px -1.5px 0 rgba(120, 225, 255, 0.22),
+    inset 0 14px 28px rgba(255, 255, 255, 0.08);
+  border-radius: 30px;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+.mg-liquid-glass-warm {
+  background: linear-gradient(
+    142deg,
+    rgba(255, 244, 220, 0.22) 0%,
+    rgba(244, 185, 66, 0.10) 48%,
+    rgba(255, 255, 255, 0.14) 100%
+  );
+  border-color: rgba(255, 232, 182, 0.42);
+  box-shadow:
+    0 28px 70px rgba(0, 4, 14, 0.58),
+    0 0 36px rgba(244, 185, 66, 0.16),
+    inset 1.5px 1.5px 0 rgba(255, 248, 230, 0.68),
+    inset -1.5px -1.5px 0 rgba(244, 185, 66, 0.28);
+}
+
+/* Curved Specular Caustic Highlight Sweep Across Glass Surface */
+.mg-liquid-sheen {
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(
+    112deg,
+    transparent 34%,
+    rgba(255, 255, 255, 0.06) 44%,
+    rgba(255, 255, 255, 0.30) 50%,
+    rgba(160, 240, 255, 0.12) 54%,
+    transparent 64%
+  );
+  transform: translateX(-65%);
+  pointer-events: none;
+  z-index: 6;
+}
+
+/* Top Inner Curved Lens Rim */
+.mg-liquid-lens-rim {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(ellipse 90% 42% at 50% 0%, rgba(255, 255, 255, 0.26) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Morphable iOS Liquid Capsule / Dynamic Island Pill */
+.mg-liquid-capsule {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  will-change: transform, width, height, border-radius;
+}
+
+/* Floating Liquid Glass Control Dock / Segmented Switcher */
+.mg-liquid-dock {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 999px;
+}
+.mg-liquid-dock-thumb {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  height: calc(100% - 16px);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.36) 0%, rgba(255, 255, 255, 0.16) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  box-shadow:
+    0 6px 20px rgba(0, 0, 0, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.80);
+  pointer-events: none;
+  z-index: 1;
+}
+.mg-liquid-dock-btn {
+  position: relative;
+  z-index: 2;
+  padding: 12px 26px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.78);
+  white-space: nowrap;
+}
+.mg-liquid-dock-btn.active { color: #ffffff; }
+
+/* One-Take Parallax Depth Container & Subtle Spatial Lattice */
+.mg-onetake-layer {
+  position: absolute;
+  inset: 0;
+  transform-origin: 960px 540px;
+  will-change: transform;
+}
+.mg-onetake-lattice {
+  position: absolute;
+  left: -1600px;
+  top: -1200px;
+  width: 5200px;
+  height: 3600px;
+  background-image: radial-gradient(rgba(190, 232, 255, 0.22) 1.6px, transparent 1.6px);
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+
+/* ============================================================================
+ * MOGRAPH v2.1 — CARRIER HALO, PHOTON DOT, RIPPLES & LOG-SCALE LOD WORLD
+ * ============================================================================ */
+
+/* Single-Carrier Luminous Focus Halo (with subtle radial dot-screen texture) */
+.mg-carrier-halo {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 36px;
+  pointer-events: none;
+  z-index: 4;
+  background:
+    radial-gradient(rgba(0, 229, 255, 0.24) 1.2px, transparent 1.2px),
+    radial-gradient(ellipse at 50% 50%, rgba(0, 229, 255, 0.16) 0%, rgba(244, 185, 66, 0.08) 55%, transparent 78%);
+  background-size: 14px 14px, 100% 100%;
+  border: 1.5px solid rgba(0, 229, 255, 0.38);
+  box-shadow: 0 0 42px rgba(0, 229, 255, 0.22), inset 0 0 28px rgba(0, 229, 255, 0.12);
+  will-change: transform, width, height, border-radius;
+}
+
+/* Transforming Physical Carrier Photon Dot */
+.mg-carrier-dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  margin-top: -11px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 0%, #7bf6ff 45%, #00c8ff 100%);
+  box-shadow: 0 0 22px rgba(0, 229, 255, 0.95), 0 0 54px rgba(0, 229, 255, 0.55);
+  pointer-events: none;
+  z-index: 30;
+  will-change: transform;
+}
+
+/* Expanding Physical Impact Ripple Wave */
+.mg-impact-ripple {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 120px;
+  height: 120px;
+  margin-left: -60px;
+  margin-top: -60px;
+  border-radius: 50%;
+  border: 2.5px solid #00e5ff;
+  box-shadow: 0 0 24px rgba(0, 229, 255, 0.65);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 28;
+}
+
+/* Fast Liquid Glass Surface for Deeply-Zoomed Micro Chambers (>6x scale):
+ * Identical Apple specular Fresnel look without heavy backdrop-filter rasterization stalls! */
+.mg-liquid-glass-micro {
+  position: relative;
+  background:
+    radial-gradient(ellipse 85% 55% at 22% 18%, rgba(56, 152, 236, 0.24) 0%, transparent 62%),
+    radial-gradient(ellipse 65% 55% at 82% 84%, rgba(244, 185, 66, 0.16) 0%, transparent 64%),
+    linear-gradient(142deg, rgba(24, 42, 68, 0.92) 0%, rgba(11, 21, 38, 0.95) 52%, rgba(16, 30, 52, 0.92) 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.36);
+  box-shadow:
+    0 28px 70px rgba(0, 6, 18, 0.65),
+    0 2px 18px rgba(0, 229, 255, 0.14),
+    inset 1.5px 1.5px 0 rgba(255, 255, 255, 0.56),
+    inset -1.5px -1.5px 0 rgba(120, 225, 255, 0.22),
+    inset 0 16px 32px rgba(255, 255, 255, 0.08);
+  border-radius: 30px;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+/* Logarithmic Scale-Dive World Container */
+.mg-log-world {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  transform-origin: 0 0;
+  will-change: transform, filter;
+}
+
+
+
+
+
+/* ============================================================================
+ * NATIVE 9:16 (1080x1920) FULL-CANVAS VERTICAL MODE (Opt-In ONLY!)
+ * Zero blurred letterboxes: full-bleed cosmic stage + strict Social-UI clearance
+ *   - Top 12% (0..230px):        Background/atmosphere only (no text)
+ *   - Bottom 22% (1490..1920px): Background/atmosphere only (no text/cards)
+ *   - Right Icon Strip (910..1080px, y=880..1500px): Clear for Like/Comment/Share
+ * ============================================================================ */
+.mg-vertical-stage {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 45% 28%, #0f294d 0%, #071429 52%, #030812 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+  color: #ffffff;
+}
+.mg-v-header {
+  position: absolute;
+  left: 56px;
+  right: 56px;
+  top: 236px;
+  z-index: 20;
+}
+.mg-v-hero-zone {
+  position: absolute;
+  left: 56px;
+  right: 56px;
+  top: 416px;
+  height: 458px; /* Ends at y=874px -> 100% above Right-Edge Social Icon column (y=882..1498px)! */
+  z-index: 15;
+}
+.mg-v-lower-zone {
+  position: absolute;
+  left: 56px;
+  right: 184px; /* Strictly clears right-edge Like / Comment / Share / Audio icons! */
+  top: 904px;
+  height: 550px; /* Ends at y=1454px -> 100% above Bottom 22% platform bar (y=1498..1920px)! */
+  z-index: 18;
+}
