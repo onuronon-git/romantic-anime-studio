@@ -1,0 +1,1 @@
+{"kind":"manim","name":"m_runs_bad","scenes":[{"scene":"S","frames":[{"t":1.0,"dt":1.0,"cam":[-7.111,-3.997,7.111,3.997],"texts":[{"s":"a","b":[-0.114,-0.113,0.114,0.113],"k":"tex","h":0.226}],"still":false}],"curves":[0],"tex_while_moving":0,"badtex":[],"error":"NameError: name 'missing' is not defined","duration":1.0}]}

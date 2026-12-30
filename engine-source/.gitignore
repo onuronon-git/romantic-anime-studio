@@ -1,0 +1,34 @@
+# private: the cloned voice, recordings and every page or zip that holds samples of it
+Voices/*
+!Voices/*.pdf
+!Voices/train_page.ipynb
+Voice_Test/
+Voice_Sub_titles/
+narration_page.ipynb
+narration/
+narration.zip
+voice.zip
+training.zip
+*.safetensors
+# large, or owned by others
+Export/
+_Backups/
+Style_References/
+Raw_Footage/
+Sound_design/
+Fonts/
+Conversation_History_Handoff.zip
+10 Video Editing Skills.pdf
+# made by programs
+node_modules/
+__pycache__/
+*.pyc
+ears/
+frames/
+# secrets
+.env
+.env.*
+*.pem
+*.key
+keys.env
+**/.edit/

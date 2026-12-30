@@ -1,0 +1,1 @@
+{"kind":"manim","name":"m_curve_bad","scenes":[{"scene":"S","frames":[{"t":1.0,"dt":1.0,"cam":[-7.111,-3.997,7.111,3.997],"texts":[],"still":false},{"t":2.0,"dt":1.0,"cam":[-7.111,-3.997,7.111,3.997],"texts":[],"still":false}],"curves":[1.198],"tex_while_moving":0,"badtex":[],"duration":2.0}]}

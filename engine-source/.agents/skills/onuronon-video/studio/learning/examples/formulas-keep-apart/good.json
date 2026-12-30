@@ -1,0 +1,1 @@
+{"kind":"manim","name":"m_apart_good","scenes":[{"scene":"S","frames":[{"t":1.0,"dt":1.0,"cam":[-7.111,-3.997,7.111,3.997],"texts":[{"s":"v=at","b":[-0.668,-0.159,0.668,0.159],"k":"tex","h":0.318},{"s":"s=\\tfrac12 at^2","b":[-0.905,-1.018,0.905,-0.409],"k":"tex","h":0.609}],"still":false}],"curves":[0],"tex_while_moving":0,"badtex":[],"duration":1.0}]}

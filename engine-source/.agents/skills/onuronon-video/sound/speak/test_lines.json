@@ -1,0 +1,77 @@
+{
+ "voice": "test",
+ "takes": 2,
+ "lines": [
+  {
+   "id": 1,
+   "lang": "bn",
+   "feeling": "calm",
+   "text": "রাতের আকাশে যে তারাগুলো আমরা দেখি, তাদের আলো আসতে হাজার হাজার বছর লেগেছে।",
+   "key": "test01_bn_calm"
+  },
+  {
+   "id": 2,
+   "lang": "bn",
+   "feeling": "amazed",
+   "text": "ভাবা যায়! একটা মাত্র মস্তিষ্কে প্রায় ছিয়াশি শত কোটি স্নায়ুকোষ!",
+   "key": "test02_bn_amazed"
+  },
+  {
+   "id": 3,
+   "lang": "bn",
+   "feeling": "sad",
+   "text": "তিনি আর কোনোদিন ফিরে আসেননি। ঘরটা আজও ঠিক তেমনই পড়ে আছে।",
+   "key": "test03_bn_sad"
+  },
+  {
+   "id": 4,
+   "lang": "bn",
+   "feeling": "whispers",
+   "text": "চুপ করে শোনো। অন্ধকারের ভেতরে কিছু একটা নড়ছে।",
+   "key": "test04_bn_whispers"
+  },
+  {
+   "id": 5,
+   "lang": "bn",
+   "feeling": "excited",
+   "text": "অবশেষে পাওয়া গেল! এত বছরের খোঁজ আজ সফল হলো!",
+   "key": "test05_bn_excited"
+  },
+  {
+   "id": 6,
+   "lang": "en",
+   "feeling": "calm",
+   "text": "The light of the stars we see tonight has travelled for thousands of years to reach us.",
+   "key": "test06_en_calm"
+  },
+  {
+   "id": 7,
+   "lang": "en",
+   "feeling": "amazed",
+   "text": "Just imagine! Around eighty six billion nerve cells, inside a single brain!",
+   "key": "test07_en_amazed"
+  },
+  {
+   "id": 8,
+   "lang": "en",
+   "feeling": "sad",
+   "text": "He never came back. The room still looks exactly the way he left it.",
+   "key": "test08_en_sad"
+  },
+  {
+   "id": 9,
+   "lang": "en",
+   "feeling": "whispers",
+   "text": "Be quiet and listen. Something is moving in the dark.",
+   "key": "test09_en_whispers"
+  },
+  {
+   "id": 10,
+   "lang": "en",
+   "feeling": "excited",
+   "text": "We finally found it! After all these years, the search is over!",
+   "key": "test10_en_excited"
+  }
+ ],
+ "stamp": ""
+}

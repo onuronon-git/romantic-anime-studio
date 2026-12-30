@@ -1,0 +1,186 @@
+# Reading script for training the narrator voice. Lines without a word in brackets are the main voice: a person who explains something surprising to a friend.
+গাছ এত ভারী হয় কী দিয়ে? বেশির ভাগ মানুষকে জিজ্ঞেস করলে একটাই উত্তর আসে, মাটি দিয়ে।
+শুনতে একদম ঠিক মনে হয়, তাই না? শেকড় তো মাটির ভেতরেই থাকে।
+কিন্তু প্রায় চারশ বছর আগে একজন মানুষ ব্যাপারটা মেপে দেখার সিদ্ধান্ত নিলেন।
+তিনি একটা টবে মাটি ওজন করে রাখলেন, তারপর তাতে ছোট্ট একটা উইলো গাছ লাগালেন।
+পাঁচ বছর ধরে তিনি শুধু জল দিয়ে গেলেন। আর কিছুই না।
+[curious] এবার ভাবো তো, পাঁচ বছর পর টবের মাটি কতটা কমেছিল?
+[amazed] প্রায় কিছুই না! অথচ গাছটার ওজন বেড়েছে সত্তর কেজিরও বেশি!
+তাহলে এই বাড়তি ওজন এল কোথা থেকে? তিনি ভেবেছিলেন, জল থেকে। সেটাও পুরোপুরি ঠিক ছিল না।
+আসল উত্তরটা আমাদের চারপাশেই ভেসে বেড়াচ্ছে। গাছ তার শরীরের বেশির ভাগটা বানায় বাতাস থেকে।
+মানে, তুমি যখন একটা কাঠের টেবিলে হাত রাখো, তুমি আসলে জমাট বাঁধা বাতাস ছুঁয়ে দেখছ।
+মহাকাশচারীরা মহাকাশ স্টেশনে ভেসে থাকেন। কারণটা কী? সেখানে মাধ্যাকর্ষণ নেই, এই তো?
+আমিও অনেক দিন তাই ভাবতাম। কিন্তু একটু হিসাব করলেই ব্যাপারটা আর মেলে না।
+স্টেশনটা মাটি থেকে মাত্র চারশ কিলোমিটার ওপরে। সেখানে মাধ্যাকর্ষণ পৃথিবীর প্রায় নব্বই শতাংশ!
+[curious] তাহলে তাঁরা পড়ে যান না কেন?
+[excited] মজার ব্যাপার হলো, তাঁরা আসলে পড়ছেন! প্রতিটি মুহূর্তে, একটানা পড়েই চলেছেন!
+শুধু পাশের দিকে তাঁদের গতি এত বেশি যে, পৃথিবীর মাটি তাঁদের নিচ থেকে বারবার বেঁকে সরে যায়।
+সহজ করে বললে, কক্ষপথ মানে হলো পড়তে থাকা, কিন্তু কখনো মাটিতে না পৌঁছানো।
+একটা লোহার চামচ আর একটা কাঠের চামচ হাতে নাও। কোনটা বেশি ঠান্ডা লাগছে? নিশ্চয়ই লোহারটা।
+কিন্তু থার্মোমিটার বলছে অন্য কথা। দুটোর তাপমাত্রা একদম সমান।
+[curious] তাহলে ভুলটা কে করছে? থার্মোমিটার, নাকি তোমার হাত?
+আসলে তোমার হাত তাপমাত্রা মাপে না। সে টের পায়, কত তাড়াতাড়ি তার নিজের তাপ বেরিয়ে যাচ্ছে।
+লোহা তাপ টেনে নেয় দ্রুত, আর কাঠ নেয় ধীরে। ব্যস, রহস্য এটুকুই।
+[serious] আর এখানেই একটা বড় শিক্ষা আছে। আমাদের অনুভূতি সত্যি, কিন্তু সে সবসময় সত্যিটা বলে না।
+একটা ভারী পাথর আর একটা হালকা পাথর একসঙ্গে ছেড়ে দিলে কোনটা আগে পড়বে?
+প্রায় দুই হাজার বছর ধরে পণ্ডিতরা বলে এসেছেন, ভারীটা। আর প্রায় কেউই পরীক্ষা করে দেখেননি!
+তারপর এলেন গ্যালিলিও। তিনি একটা সহজ প্রশ্ন করলেন। যদি পাথর দুটো দড়ি দিয়ে বেঁধে দিই, তাহলে?
+হালকাটা কি ভারীটাকে টেনে ধীর করবে? নাকি দুটো মিলে আরও ভারী হয়ে আরও জোরে পড়বে?
+দুটো উত্তর তো একসঙ্গে ঠিক হতে পারে না। তার মানে, গোলমালটা গোড়াতেই ছিল।
+[amazed] শুধু মাথার ভেতরের একটা পরীক্ষা দিয়ে দুই হাজার বছরের ধারণা ভেঙে গেল!
+এখন তুমি হয়তো ভাবছ, এসব জেনে আমার কী লাভ? প্রশ্নটা ভালো, আর উত্তরটা একটু অবাক করা।
+কারণ ভুল ধারণা খালি জায়গা নয়। সে দেখতে হুবহু জ্ঞানের মতো।
+তাই পরের বার যখন তোমার মনে হবে, আরে, এটা তো আমি জানি, তখন একটু থামো। হয়তো গল্পটা সেখান থেকেই শুরু।
+[calm] আমাদের পৃথিবী সূর্যের চারদিকে ঘুরছে। প্রতিটি সকাল আসলে মহাকাশে আমাদের এক নতুন যাত্রা।
+[calm] একটি গাছের পাতা সূর্যের আলো ধরে রাখে, আর সেই আলো থেকেই তৈরি হয় তার খাবার।
+[calm] ষোলোশ পঁয়ষট্টি সালে লন্ডনে মহামারি ছড়িয়ে পড়ল, আর তরুণ নিউটন ফিরে গেলেন তাঁর গ্রামের বাড়িতে।
+[calm] একসময় মানুষ ভাবত পৃথিবী সমতল। জাহাজের মাস্তুল দিগন্তে মিলিয়ে যেতে দেখে তাদের ধারণা বদলাতে শুরু করে।
+[calm] চাঁদ নিজে আলো দেয় না। সে কেবল সূর্যের আলো আমাদের কাছে ফিরিয়ে দেয়।
+[calm] জগদীশচন্দ্র বসু দেখিয়েছিলেন, উদ্ভিদও উদ্দীপনায় সাড়া দেয়। তাঁর যন্ত্র ছিল সূক্ষ্ম, আর ধৈর্য ছিল অসীম।
+[calm] প্রতিটি মৌলের নিজস্ব পরিচয় আছে। তার পরমাণুতে কতটি প্রোটন আছে, সেটাই বলে দেয় সে কে।
+[calm] প্রথম দূরবীনটি ছিল সামান্য দুটি কাচের টুকরো। অথচ তাতেই বদলে গেল আমাদের আকাশ দেখার চোখ।
+[serious] এই সিদ্ধান্তের ফল শুধু একটি দেশ নয়, পুরো পৃথিবীকে ভোগ করতে হয়েছিল।
+[serious] তথ্য লুকিয়ে রাখলে বিজ্ঞান এগোয় না। সত্য যত কঠিনই হোক, তাকে সামনে আনতেই হবে।
+[serious] প্রমাণ ছাড়া কোনো দাবি গ্রহণ করা যায় না। এটাই বিজ্ঞানের প্রথম শর্ত, আর এটাই তার শক্তি।
+[serious] সেই রাতে নিয়ন্ত্রণকক্ষে যাঁরা ছিলেন, তাঁরা জানতেন, একটি ভুলও ক্ষমা করা হবে না।
+[serious] বরফ গলছে, সমুদ্র উঠছে। এখন আর অপেক্ষা করার সময় নেই।
+[serious] যুদ্ধ শেষ হয়েছিল, কিন্তু তার বিষ মাটিতে রয়ে গেল আরও বহু বছর।
+[curious] কিন্তু আপেলটা নিচে পড়ল কেন? কেন সে পাশে গেল না, কিংবা ওপরে উঠে গেল না?
+[curious] আচ্ছা, আলো যদি এত দ্রুত ছোটে, তাহলে আমরা অতীতকে দেখি কীভাবে?
+[curious] মাছ কি কখনো ঘুমায়? আর ঘুমালে তার চোখ খোলা থাকে কেন?
+[curious] যদি পৃথিবী হঠাৎ থেমে যেত, তাহলে আমাদের কী হতো বলো তো?
+[curious] এই অদ্ভুত চিহ্নগুলো কে এঁকেছিল? আর সে আমাদের কী বলতে চেয়েছিল?
+[curious] রংধনুর শেষ কোথায়? সেখানে কি সত্যিই কোনোদিন পৌঁছানো যায়?
+[curious] একটি পিঁপড়ে কীভাবে তার বাড়ির পথ খুঁজে পায়, কখনো ভেবে দেখেছ?
+[curious] তাহলে সময় কি সবার জন্য একইভাবে চলে? নাকি এর মধ্যে লুকিয়ে আছে আরেকটি রহস্য?
+[amazed] কী আশ্চর্য! এত ছোট্ট একটা বীজ থেকে এই বিশাল গাছ! ভাবতেই অবাক লাগে!
+[amazed] ভাবা যায়! একটা মাত্র মস্তিষ্কে প্রায় ছিয়াশি শত কোটি স্নায়ুকোষ!
+[amazed] এক চামচ মাটিতে যত জীবাণু আছে, পুরো পৃথিবীতে তত মানুষও নেই! বিশ্বাস হয়?
+[amazed] দেখো, দেখো! মেঘের ওপরে এ কেমন নীল আলো! এমন দৃশ্য আমি জীবনে দেখিনি!
+[amazed] পুরো একটা শহর, হাজার বছর ধরে, আমাদের পায়ের নিচেই লুকিয়ে ছিল!
+[amazed] একটি হীরা আর একটি পেনসিলের শিস, দুটোই একই মৌল দিয়ে তৈরি! অবিশ্বাস্য!
+[amazed] তাঁর হাতে ছিল শুধু কাগজ আর কলম, অথচ তিনি মহাবিশ্বের বয়স মেপে ফেললেন!
+[amazed] এই ক্ষুদ্র ডানা প্রতি সেকেন্ডে আশি বার নড়ে! চোখের পলক ফেলার আগেই সব শেষ!
+[excited] অবশেষে পাওয়া গেল! এত বছরের খোঁজ আজ সফল হলো!
+[excited] চলো, চলো, আর দেরি নয়! দরজাটা খুলছে, এবার আমরা ভেতরে ঢুকব!
+[excited] তিন, দুই, এক, উৎক্ষেপণ! রকেট মাটি ছেড়ে উঠে গেল আগুনের ঝড় তুলে!
+[excited] ঝড় ধেয়ে আসছে! পাল নামাও, দড়ি শক্ত করে ধরো, কেউ ডেকে থেকো না!
+[excited] সংকেত এসেছে! হ্যাঁ, সত্যিই এসেছে! মহাকাশযানটি মঙ্গলে নেমে পড়েছে!
+[excited] আর মাত্র এক ধাপ বাকি! এই সমীকরণ মিলে গেলেই পুরো রহস্য খুলে যাবে!
+[excited] ওই যে, ওই দেখো, তিমিটা লাফ দিল! পুরো নৌকা জলে ভিজে গেল!
+[happy] বৃষ্টি থামতেই ছেলেমেয়েরা মাঠে নেমে পড়ল, আর তাদের হাসিতে ভরে উঠল পুরো গ্রাম।
+[happy] মা দরজা খুলে দেখলেন, ছেলে ফিরে এসেছে! সেদিন বাড়িতে যেন ঈদের আনন্দ।
+[happy] কী সুন্দর সকাল! চায়ের কাপে ধোঁয়া উঠছে, আর জানালায় বসে শিস দিচ্ছে একটা দোয়েল।
+[happy] প্রথম বার চাকা ঘুরল, আলো জ্বলে উঠল, আর সবাই একসঙ্গে হাততালি দিয়ে উঠল।
+[happy] ছোট্ট মেয়েটি নিজের বানানো দূরবীনে চাঁদ দেখল, আর খুশিতে লাফিয়ে উঠল।
+[sad] সেদিন সবাই চলে গিয়েছিল। শূন্য ঘরে শুধু তাঁর পুরোনো চশমাটা পড়ে ছিল।
+[sad] তিনি আর কোনোদিন ফিরে আসেননি। ঘরটা আজও ঠিক তেমনই পড়ে আছে।
+[sad] চিঠিটা যখন পৌঁছাল, তখন অনেক দেরি হয়ে গেছে। তার উত্তর দেওয়ার মতো আর কেউ ছিল না।
+[sad] শেষ পাখিটি খাঁচার ভেতরে একা বসে ডাকত। কেউ আর কোনোদিন সেই ডাকের জবাব দেয়নি।
+[sad] তাঁর আবিষ্কার পৃথিবী বদলে দিয়েছিল। অথচ তিনি মারা গেলেন একা, এক ভাড়া করা ঘরে।
+[sad] নদী গ্রামটাকে নিয়ে গেছে। এখন শুধু জলের ওপর ভাসে কয়েকটা পুরোনো নাম।
+[sad] ছোট্ট খেলনাটা এখনো জানালার ধারে রাখা আছে। শুধু যার খেলনা, সে আর নেই।
+[worried] জ্বরটা কমছে না। ওষুধও প্রায় শেষ। কাল সকালে কী হবে, কেউ জানে না।
+[worried] আকাশটা ভালো ঠেকছে না। নৌকাগুলো এখনো ফেরেনি, আর বাতাস ক্রমেই বাড়ছে।
+[worried] যন্ত্রের কাঁটা লাল দাগ পেরিয়ে গেছে। কোথাও একটা ভুল হচ্ছে, খুব বড় ভুল।
+[worried] তিন দিন হয়ে গেল, এখনো কোনো খবর নেই। ওরা কি পথ হারিয়ে ফেলেছে?
+[worried] পাহাড়ের ওপর থেকে ছোট ছোট পাথর গড়িয়ে পড়ছে। আমাদের এখানে থাকা ঠিক হবে না।
+[whispers] আস্তে কথা বলো। দরজার ওপাশে মনে হয় কেউ দাঁড়িয়ে আছে।
+[whispers] চুপ করে শোনো। অন্ধকারের ভেতরে কিছু একটা নড়ছে।
+[whispers] এই কথাটা কাউকে বলা যাবে না। মানচিত্রটা এখনো ওই পুরোনো ঘড়ির ভেতরেই আছে।
+[whispers] নড়ো না। বাঘটা ঠিক ওই ঝোপের আড়ালে বসে আমাদের দেখছে।
+[whispers] সবাই ঘুমিয়ে পড়লে আমরা ছাদে যাব। আজ রাতে আকাশে উল্কা ঝরবে।
+[whispers] বাতিটা নিভিয়ে দাও। এখানে ওরা কয়েক হাজার বছর ধরে ঘুমিয়ে আছে।
+
+Where does a tree get its mass from? Ask people on the street, and most of them say the same thing: from the soil.
+And that sounds right, doesn't it? I mean, the roots are down there for a reason.
+But about four hundred years ago, one man decided to actually measure it.
+He weighed a pot of dry soil, planted a small willow tree in it, and then he waited.
+For five years, he gave it nothing but water. That's it. Just water.
+[curious] So what do you think? After five years, how much of the soil was gone?
+[amazed] Almost nothing! And yet the tree had gained more than seventy kilograms!
+So he thought, okay, then it must come from the water. Which is a good guess, but it's not the whole story.
+The real answer is floating all around us. A tree builds most of its body out of thin air.
+So when you put your hand on a wooden table, what you are touching is, in a way, solid air.
+Astronauts float around inside the space station. And why is that? Well, because there's no gravity up there. Right?
+That's what I used to think, too. But if you do the numbers, it just doesn't work.
+The station is only four hundred kilometres above our heads. At that height, gravity is still about ninety percent as strong as it is down here.
+[curious] So then, why don't they fall?
+[excited] Here's the fun part. They do fall! They are falling right now, and they never stop!
+They're just moving sideways so fast that the ground keeps curving away beneath them.
+In other words, being in orbit means falling towards the Earth, and missing it, again and again.
+Take a metal spoon and a wooden spoon, and hold one in each hand. Which one is colder? The metal one, obviously.
+Except that it isn't. Put a thermometer on both of them, and they show exactly the same number.
+[curious] So who is wrong here? The thermometer, or your own hand?
+The thing is, your hand doesn't measure temperature. It measures how quickly your own heat is leaving.
+Metal takes that heat away fast. Wood takes it away slowly. And that's really all there is to it.
+[serious] But there is a bigger lesson in here. What we feel is real, and it can still lead us to the wrong answer.
+If you drop a heavy stone and a light stone at the same moment, which one lands first?
+For almost two thousand years, the answer was: the heavy one. And hardly anybody bothered to check!
+Then Galileo came along with a very simple question. What if I tie the two stones together?
+Does the light one slow the heavy one down? Or do they become one heavier thing, and fall even faster?
+Well, it can't be both. So something must have been wrong from the very beginning.
+[amazed] Two thousand years of certainty, gone, and all he needed was a thought!
+Now, you might be asking yourself, why should I care about any of this? That's fair. And the answer surprised me.
+Because a wrong idea doesn't feel like an empty space. It feels exactly like knowing something.
+So the next time you catch yourself thinking, yeah, I know this one, stop for a second. That might be where the story begins.
+[calm] Our planet travels around the Sun. Every morning is really a new journey through space.
+[calm] Every leaf catches a little sunlight, and with it the tree builds wood, fruit and shade.
+[calm] We cannot see the wind, but the sails of an old ship tell us exactly how strong it is.
+[calm] The Moon has no light of its own. It simply gives back to us what it receives from the Sun.
+[calm] Ice becomes water, water becomes vapour, and vapour becomes a cloud that waits above the hills.
+[calm] A compass needle always turns to the north, because the whole Earth behaves like a giant magnet.
+[calm] When the Sun goes down, its light must cross much more air, and so the evening sky turns red.
+[calm] Rice fields, fishing boats and narrow bridges passed by the window as the train rolled slowly towards the east.
+[serious] The consequences of that decision were felt not only in one country, but across the whole world.
+[serious] Hiding the data does not help anyone. However difficult the truth may be, it has to be told.
+[serious] No claim can be accepted without evidence. That is the first rule of science, and it is also its strength.
+[serious] Everyone in the control room that night knew that a single mistake would not be forgiven.
+[serious] The ice is melting and the sea is rising. There is no more time to wait.
+[serious] The war was over, but its poison stayed in the ground for many years.
+[curious] But why did the apple fall straight down? Why not sideways, and why not up?
+[curious] If light needs time to travel, does that mean we are always looking into the past?
+[curious] Do fish ever sleep? And if they do, why do they never close their eyes?
+[curious] What would happen to us if the Earth suddenly stopped turning?
+[curious] Who drew these strange signs on the wall? And what did they want to tell us?
+[curious] How does a tiny ant find the way back to its home? Have you ever wondered?
+[curious] Is time really the same for everybody, or is there another secret behind it?
+[curious] Where does a rainbow end? Could anybody ever reach that place?
+[amazed] How amazing! This giant tree grew from one tiny seed! I can hardly believe it!
+[amazed] Just imagine! Around eighty six billion nerve cells, inside a single brain!
+[amazed] There are more living things in a spoon of soil than people on the entire planet!
+[amazed] Look at that! A blue light above the clouds! I have never seen anything like it!
+[amazed] A whole city was hidden under our feet for a thousand years, and nobody knew!
+[amazed] A diamond and the tip of a pencil are made of the very same element! Unbelievable!
+[amazed] He had nothing but paper and a pen, and yet he measured the age of the universe!
+[amazed] These little wings beat eighty times in one second! It is over before you can blink!
+[excited] We finally found it! After all these years, the search is over!
+[excited] Come on, hurry up! The door is opening, and now we can go inside!
+[excited] Three, two, one, lift off! The rocket leaves the ground in a storm of fire!
+[excited] The storm is coming! Take down the sails, hold the ropes, and get off the deck!
+[excited] We have a signal! Yes, we really have a signal! The spacecraft is on Mars!
+[excited] Only one more step! If this equation works, the whole mystery is solved!
+[excited] There, over there! The whale jumped right out of the water, and now we are all wet!
+[happy] As soon as the rain stopped, the children ran into the field, and their laughter filled the village.
+[happy] She opened the door, and there he was, home at last! What a wonderful evening that was.
+[happy] What a beautiful morning! The tea is hot, the window is open, and a small bird is singing outside.
+[happy] The wheel turned for the first time, the lamp began to glow, and everybody clapped their hands.
+[happy] The little girl saw the Moon through a telescope she had built herself, and she jumped for joy.
+[sad] Everyone had left that day. In the empty room, only his old glasses remained.
+[sad] He never came back. The room still looks exactly the way he left it.
+[sad] When the letter arrived, it was much too late. There was nobody left to answer it.
+[sad] The last bird sat alone in its cage and called. No other bird ever answered.
+[sad] Her discovery changed the world, and yet she died alone, in a small rented room.
+[sad] The river has taken the village. Only a few old names still float above the water.
+[sad] The little toy is still standing by the window. Only the child is not there any more.
+[worried] The fever is not going down, and the medicine is almost gone. Nobody knows what tomorrow will bring.
+[worried] I do not like the look of that sky. The boats are not back yet, and the wind is getting stronger.
+[worried] The needle has passed the red line. Something is wrong here, something is very wrong.
+[worried] Three days, and still no message. Have they lost their way in the snow?
+[worried] Small stones are rolling down from the mountain. I do not think we should stay here.
+[whispers] Speak softly. I think someone is standing on the other side of the door.
+[whispers] Be quiet and listen. Something is moving in the dark.
+[whispers] You must not tell anybody. The map is still hidden inside the old clock.
+[whispers] Do not move. The tiger is right behind those bushes, and it is watching us.
+[whispers] When everyone is asleep, we will go up to the roof. Tonight the stars will fall.
+[whispers] Turn off the lamp. They have been sleeping here for thousands of years.

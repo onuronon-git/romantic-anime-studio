@@ -1,0 +1,210 @@
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "text-stays-inside", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "texts-keep-apart", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "text-large-enough", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "text-long-enough", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "text-stands-out", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "bengali-in-one-piece", "engine": "text"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "free-phone-zones", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "no-parked-picture", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "page-without-errors", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "all-files-there", "engine": "page"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "camera-same-after-jump", "engine": "photos"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "formula-stays-inside", "engine": "manim"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "formulas-keep-apart", "engine": "manim"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "curve-stays-in-axes", "engine": "manim"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "no-digits-in-mathbb", "engine": "manim"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "formulas-in-latex", "engine": "manim"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "no-parked-formula", "engine": "manim"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "scene-runs-through", "engine": "manim"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "loud-as-youtube", "engine": "video"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "no-clipped-sound", "engine": "video"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "no-hole-in-sound", "engine": "video"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "sound-ends-with-picture", "engine": "video"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "no-frozen-film", "engine": "video"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "no-black-gap", "engine": "video"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "no-strobe", "engine": "video"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "full-hd", "engine": "video"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "caption-readable", "engine": "captions"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "caption-one-at-a-time", "engine": "captions"}
+{"when": "2026-12-23T15:38:39", "event": "learned", "id": "caption-two-lines", "engine": "captions"}
+{"when": "2026-12-23T15:38:39", "event": "builtin", "id": "camera-same-after-jump", "how": "bindClock in onuronon_ae_diorama.js draws after the whole timeline"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "text-stays-inside", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "texts-keep-apart", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "text-large-enough", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "text-long-enough", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "text-stands-out", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "bengali-in-one-piece", "engine": "text"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "free-phone-zones", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "no-parked-picture", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "page-without-errors", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "all-files-there", "engine": "page"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "camera-same-after-jump", "engine": "photos"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "formula-stays-inside", "engine": "manim"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "formulas-keep-apart", "engine": "manim"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "formula-large-enough", "engine": "manim"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "curve-stays-in-axes", "engine": "manim"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "no-digits-in-mathbb", "engine": "manim"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "formulas-in-latex", "engine": "manim"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "no-parked-formula", "engine": "manim"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "scene-runs-through", "engine": "manim"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "loud-as-youtube", "engine": "video"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "no-clipped-sound", "engine": "video"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "no-hole-in-sound", "engine": "video"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "sound-ends-with-picture", "engine": "video"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "no-frozen-film", "engine": "video"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "no-black-gap", "engine": "video"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "no-strobe", "engine": "video"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "full-hd", "engine": "video"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "caption-readable", "engine": "captions"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "caption-one-at-a-time", "engine": "captions"}
+{"when": "2026-12-23T15:39:09", "event": "learned", "id": "caption-two-lines", "engine": "captions"}
+{"when": "2026-12-23T15:39:09", "event": "builtin", "id": "camera-same-after-jump", "how": "bindClock in onuronon_ae_diorama.js draws after the whole timeline"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "text-stays-inside", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "texts-keep-apart", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "text-large-enough", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "text-long-enough", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "text-stands-out", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "bengali-in-one-piece", "engine": "text"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "free-phone-zones", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "no-parked-picture", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "page-without-errors", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "all-files-there", "engine": "page"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "camera-same-after-jump", "engine": "photos"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "formula-stays-inside", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "formulas-keep-apart", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "formula-large-enough", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "curve-stays-in-axes", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "numbers-without-latex", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "no-digits-in-mathbb", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "formulas-in-latex", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "no-parked-formula", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "scene-runs-through", "engine": "manim"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "loud-as-youtube", "engine": "video"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "no-clipped-sound", "engine": "video"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "no-hole-in-sound", "engine": "video"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "sound-ends-with-picture", "engine": "video"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "no-frozen-film", "engine": "video"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "no-black-gap", "engine": "video"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "no-strobe", "engine": "video"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "full-hd", "engine": "video"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "caption-readable", "engine": "captions"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "caption-one-at-a-time", "engine": "captions"}
+{"when": "2026-12-23T15:40:21", "event": "learned", "id": "caption-two-lines", "engine": "captions"}
+{"when": "2026-12-23T15:40:21", "event": "builtin", "id": "camera-same-after-jump", "how": "bindClock in onuronon_ae_diorama.js draws after the whole timeline"}
+{"when": "2026-12-23T15:51:23", "event": "noted", "id": "animate-a-value-with-valuetracker", "engine": "manim"}
+{"when": "2026-12-23T15:51:23", "event": "noted", "id": "a-plot-and-its-formula", "engine": "manim"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "one-element-changes-into-the", "engine": "motion"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "fly-in-show-the-route", "engine": "maps"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "words-name-pictures-explain-at", "engine": "text"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "bengali-the-word-written-by", "engine": "text"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "one-camera-move-only-inside", "engine": "photos"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "weather-is-seen-outside-or", "engine": "stage"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "things-are-scaled-by-one", "engine": "stage"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "6-to-10-sounds-in", "engine": "video"}
+{"when": "2026-12-23T15:51:24", "event": "noted", "id": "look-at-the-first-second", "engine": "video"}
+{"when": "2026-12-23T15:51:25", "event": "noted", "id": "real-documents-and-photos-only", "engine": "board"}
+{"when": "2026-12-23T15:51:25", "event": "noted", "id": "one-take-only-when-the", "engine": "onetake"}
+{"when": "2026-12-23T15:51:25", "event": "noted", "id": "only-for-quick-drafts-from", "engine": "shorts"}
+{"when": "2026-12-23T15:51:25", "event": "noted", "id": "bystanders-react-to-what-happens", "engine": "engine2d"}
+{"when": "2026-12-23T16:20:00", "event": "check", "what": "page/simple_figures", "kind": "page", "first": true, "faults": [], "checks": 11}
+{"when": "2026-12-24T09:08:24", "event": "learned", "id": "sound-has-a-licence", "engine": "sound"}
+{"when": "2026-12-24T09:08:25", "event": "learned", "id": "no-whoosh-on-every-cut", "engine": "sound"}
+{"when": "2026-12-24T09:08:26", "event": "learned", "id": "small-sounds-stay-few", "engine": "sound"}
+{"when": "2026-12-24T09:08:27", "event": "learned", "id": "music-follows-story", "engine": "sound"}
+{"when": "2026-12-24T09:08:29", "event": "learned", "id": "no-dead-air-in-list", "engine": "sound"}
+{"when": "2026-12-24T09:08:30", "event": "learned", "id": "sound-ends-with-film", "engine": "sound"}
+{"when": "2026-12-24T09:08:31", "event": "learned", "id": "voice-above-music", "engine": "sound"}
+{"when": "2026-12-24T09:08:32", "event": "learned", "id": "mix-after-change", "engine": "sound"}
+{"when": "2026-12-25T00:33:14", "event": "check", "what": "manim/cinema_one_take.py", "kind": "cinema", "first": true, "faults": [], "checks": 8}
+{"when": "2026-12-25T00:33:36", "event": "learned", "id": "cinema-scene-runs", "engine": "manim"}
+{"when": "2026-12-25T00:33:40", "event": "learned", "id": "one-take-has-no-cut", "engine": "manim"}
+{"when": "2026-12-25T00:33:43", "event": "learned", "id": "camera-never-jerks", "engine": "manim"}
+{"when": "2026-12-25T00:33:47", "event": "learned", "id": "eye-can-follow", "engine": "manim"}
+{"when": "2026-12-25T00:33:51", "event": "learned", "id": "every-formula-readable", "engine": "manim"}
+{"when": "2026-12-25T00:33:54", "event": "learned", "id": "formula-not-cut", "engine": "manim"}
+{"when": "2026-12-25T00:33:58", "event": "learned", "id": "nothing-hides-formula", "engine": "manim"}
+{"when": "2026-12-25T00:34:02", "event": "learned", "id": "camera-not-through-things", "engine": "manim"}
+{"when": "2026-12-25T00:34:16", "event": "learned", "id": "something-new-happens", "engine": "manim"}
+{"when": "2026-12-25T00:34:18", "event": "check", "what": "manim/cinema_one_take.py", "kind": "cinema", "first": false, "faults": [], "checks": 9}
+{"when": "2026-12-25T01:02:55", "event": "check", "what": "snd/sound.json", "kind": "score", "first": true, "faults": [], "checks": 8}
+{"when": "2026-12-25T01:03:18", "event": "check", "what": "manim/cinema_wheel.py", "kind": "cinema", "first": true, "faults": [], "checks": 9}
+{"when": "2026-12-25T01:20:34", "event": "check", "what": "snd/sound.json", "kind": "score", "first": false, "faults": [], "checks": 8}
+{"when": "2026-12-25T01:54:01", "event": "learned", "id": "proof-before-render", "engine": "cinema"}
+{"when": "2026-12-25T01:54:06", "event": "learned", "id": "symbol-at-its-place", "engine": "cinema"}
+{"when": "2026-12-25T01:54:10", "event": "learned", "id": "sharp-by-default", "engine": "cinema"}
+{"when": "2026-12-25T01:54:14", "event": "learned", "id": "no-glow-by-default", "engine": "cinema"}
+{"when": "2026-12-25T01:54:19", "event": "learned", "id": "no-text-on-text", "engine": "cinema"}
+{"when": "2026-12-25T01:56:07", "event": "check", "what": "snd/sound.json", "kind": "score", "first": false, "faults": [], "checks": 8}
+{"when": "2026-12-25T02:23:58", "event": "check", "what": "p2/wheel.mp4", "kind": "video", "first": true, "faults": ["film_format"], "checks": 8}
+{"when": "2026-12-25T03:19:54", "event": "check", "what": "hd/wheel.mp4", "kind": "video", "first": true, "faults": [], "checks": 8}
+{"when": "2026-12-25T03:33:14", "event": "check", "what": "hd/wheel.mp4", "kind": "video", "first": false, "faults": [], "checks": 8}
+{"when": "2026-12-25T04:14:45", "event": "check", "what": "hd/wheel.mp4", "kind": "video", "first": false, "faults": [], "checks": 8}
+{"when": "2026-12-25T09:25:28", "event": "learned", "id": "nothing-pops-up", "engine": "cinema"}
+{"when": "2026-12-25T09:48:41", "event": "check", "what": "p3/wheel.mp4", "kind": "video", "first": true, "faults": ["film_format"], "checks": 8}
+{"when": "2026-12-25T09:52:42", "event": "learned", "id": "no-line-at-the-lens", "engine": "cinema"}
+{"when": "2026-12-25T10:08:53", "event": "check", "what": "p3/wheel.mp4", "kind": "video", "first": false, "faults": ["film_format"], "checks": 8}
+{"when": "2026-12-25T12:20:30", "event": "learned", "id": "looks_ahead", "engine": "cinema"}
+{"when": "2026-12-25T12:26:06", "event": "check", "what": "layers/x.mp4", "kind": "video", "first": true, "faults": ["film_format"], "checks": 8}
+{"when": "2026-12-25T12:40:56", "event": "learned", "id": "drawn_with_care", "engine": "cinema"}
+{"when": "2026-12-25T12:45:29", "event": "check", "what": "layers2/x.mp4", "kind": "video", "first": true, "faults": ["film_format"], "checks": 8}
+{"when": "2026-12-25T21:45:48", "event": "check", "what": "f1/Head", "kind": "edit", "first": true, "faults": ["picture_rights", "cut_between_words", "card_on_its_word", "card_time"], "checks": 10}
+{"when": "2026-12-25T21:46:49", "event": "check", "what": "f1/Bad", "kind": "edit", "first": true, "faults": ["edit_is_whole", "picture_rights", "cut_between_words", "something_new", "no_picture_twice", "card_on_its_word", "card_time", "face_is_free", "plain_cuts"], "checks": 10}
+{"when": "2026-12-25T21:48:54", "event": "check", "what": "f1/Good", "kind": "edit", "first": true, "faults": [], "checks": 10}
+{"when": "2026-12-25T21:49:26", "event": "learned", "id": "edit-whole", "engine": "edit"}
+{"when": "2026-12-25T21:49:26", "event": "learned", "id": "picture-licence", "engine": "media"}
+{"when": "2026-12-25T21:49:26", "event": "learned", "id": "cut-between-words", "engine": "edit"}
+{"when": "2026-12-25T21:49:26", "event": "learned", "id": "new-every-seven", "engine": "edit"}
+{"when": "2026-12-25T21:49:26", "event": "learned", "id": "no-picture-twice", "engine": "edit"}
+{"when": "2026-12-25T21:49:26", "event": "learned", "id": "card-on-word", "engine": "text"}
+{"when": "2026-12-25T21:49:26", "event": "learned", "id": "card-readable", "engine": "text"}
+{"when": "2026-12-25T21:49:27", "event": "learned", "id": "face-free", "engine": "edit"}
+{"when": "2026-12-25T21:49:27", "event": "learned", "id": "plain-cuts", "engine": "edit"}
+{"when": "2026-12-25T21:50:06", "event": "learned", "id": "colours-fit", "engine": "edit"}
+{"when": "2026-12-25T21:53:52", "event": "check", "what": "examples/edit", "kind": "edit", "first": true, "faults": [], "checks": 10}
+{"when": "2026-12-25T21:55:27", "event": "learned", "id": "text-stands-out", "engine": "text"}
+{"when": "2026-12-25T22:09:55", "event": "check", "what": "f1/Alarm", "kind": "edit", "first": true, "faults": ["card_on_its_word", "card_time", "text_stands_out", "colours_fit"], "checks": 11}
+{"when": "2026-12-25T22:10:44", "event": "check", "what": "f1/Alarm", "kind": "edit", "first": false, "faults": ["card_on_its_word", "text_stands_out"], "checks": 11}
+{"when": "2026-12-25T22:14:54", "event": "check", "what": "Alarm/sound.json", "kind": "score", "first": true, "faults": [], "checks": 8}
+{"when": "2026-12-25T22:15:04", "event": "check", "what": "f1/Alarm", "kind": "edit", "first": false, "faults": ["text_stands_out"], "checks": 11}
+{"when": "2026-12-25T22:15:06", "event": "check", "what": "sound_recorded/Alarm_recorded.mp4", "kind": "video", "first": true, "faults": [], "checks": 8}
+{"when": "2026-12-25T22:16:10", "event": "check", "what": "f1/Alarm", "kind": "edit", "first": false, "faults": [], "checks": 11}
+{"when": "2026-12-25T22:19:00", "event": "check", "what": "sound_recorded/Alarm_recorded.mp4", "kind": "video", "first": false, "faults": [], "checks": 8}
+{"when": "2026-12-26T00:33:18", "event": "check", "what": "Alarm2/edit.json", "kind": "edit", "first": true, "faults": ["card_time"], "checks": 11}
+{"when": "2026-12-26T00:34:20", "event": "check", "what": "Alarm2/edit.json", "kind": "edit", "first": false, "faults": ["card_time", "world_is_busy"], "checks": 14}
+{"when": "2026-12-26T00:34:42", "event": "check", "what": "Alarm2/edit.json", "kind": "edit", "first": false, "faults": ["card_time"], "checks": 14}
+{"when": "2026-12-26T00:35:02", "event": "check", "what": "Alarm2/edit.json", "kind": "edit", "first": false, "faults": ["card_time"], "checks": 14}
+{"when": "2026-12-26T00:35:22", "event": "check", "what": "Alarm2/edit.json", "kind": "edit", "first": false, "faults": [], "checks": 14}
+{"when": "2026-12-26T00:35:38", "event": "check", "what": "world/edit.json", "kind": "edit", "first": true, "faults": ["world_is_busy"], "checks": 14}
+{"when": "2026-12-26T00:35:51", "event": "check", "what": "world/edit.json", "kind": "edit", "first": false, "faults": ["letters_free"], "checks": 14}
+{"when": "2026-12-26T00:36:01", "event": "check", "what": "world/edit.json", "kind": "edit", "first": false, "faults": [], "checks": 14}
+{"when": "2026-12-26T00:41:17", "event": "check", "what": "Alarm2/edit.json", "kind": "edit", "first": false, "faults": [], "checks": 14}
+{"when": "2026-12-26T00:41:35", "event": "check", "what": "Alarm2/sound.json", "kind": "score", "first": true, "faults": [], "checks": 8}
+{"when": "2026-12-26T00:41:59", "event": "check", "what": "sound_recorded/Alarm2_recorded.mp4", "kind": "video", "first": true, "faults": [], "checks": 8}
+{"when": "2026-12-26T00:42:17", "event": "learned", "id": "letters-free", "engine": "edit"}
+{"when": "2026-12-26T00:42:51", "event": "learned", "id": "flights-differ", "engine": "edit"}
+{"when": "2026-12-26T00:42:54", "event": "learned", "id": "world-is-busy", "engine": "edit"}
+{"when": "2026-12-26T00:45:11", "event": "check", "what": "world/edit.json", "kind": "edit", "first": false, "faults": [], "checks": 14}
+{"when": "2026-12-26T00:45:25", "event": "check", "what": "edit/edit.json", "kind": "edit", "first": true, "faults": [], "checks": 14}
+{"when": "2026-12-26T08:20:36", "event": "check", "what": "f1/CutBad", "kind": "edit", "first": true, "faults": ["world_is_busy", "cut_outs_clean"], "checks": 16}
+{"when": "2026-12-26T08:20:37", "event": "check", "what": "f1/CutGood", "kind": "edit", "first": true, "faults": ["world_is_busy"], "checks": 16}
+{"when": "2026-12-26T08:20:38", "event": "check", "what": "f1/LabBad", "kind": "edit", "first": true, "faults": ["world_is_busy", "labels_stick"], "checks": 16}
+{"when": "2026-12-26T08:20:38", "event": "check", "what": "f1/LabGood", "kind": "edit", "first": true, "faults": ["world_is_busy"], "checks": 16}
+{"when": "2026-12-26T08:20:46", "event": "learned", "id": "cut-outs-clean", "engine": "edit"}
+{"when": "2026-12-26T08:20:48", "event": "learned", "id": "labels-stick", "engine": "edit"}
+{"when": "2026-12-26T08:36:38", "event": "check", "what": "f1/Alarm4", "kind": "edit", "first": true, "faults": ["letters_free"], "checks": 16}
+{"when": "2026-12-26T08:43:20", "event": "check", "what": "f1/Alarm4", "kind": "edit", "first": false, "faults": [], "checks": 16}
+{"when": "2026-12-26T08:50:14", "event": "check", "what": "f1/Alarm4", "kind": "edit", "first": false, "faults": [], "checks": 16}
+{"when": "2026-12-26T09:52:17", "event": "check", "what": "f1/ReadyT", "kind": "edit", "first": true, "faults": ["world_is_busy"], "checks": 21}
+{"when": "2026-12-26T09:53:23", "event": "check", "what": "L/good", "kind": "edit", "first": true, "faults": ["world_is_busy"], "checks": 21}
+{"when": "2026-12-26T09:53:24", "event": "check", "what": "L/edge", "kind": "edit", "first": true, "faults": ["world_is_busy", "picture_is_covered"], "checks": 21}
+{"when": "2026-12-26T09:53:25", "event": "check", "what": "L/words", "kind": "edit", "first": true, "faults": ["world_is_busy", "words_apart"], "checks": 21}
+{"when": "2026-12-26T09:53:27", "event": "check", "what": "L/small", "kind": "edit", "first": true, "faults": ["world_is_busy", "map_names_large"], "checks": 21}
+{"when": "2026-12-26T09:53:29", "event": "check", "what": "L/beat", "kind": "edit", "first": true, "faults": ["flights_differ", "cuts_on_beat"], "checks": 21}
+{"when": "2026-12-26T09:53:31", "event": "check", "what": "L/onbeat", "kind": "edit", "first": true, "faults": ["flights_differ"], "checks": 21}
+{"when": "2026-12-26T09:53:39", "event": "learned", "id": "full-picture-has-no-edge", "engine": "edit"}
+{"when": "2026-12-26T09:53:41", "event": "learned", "id": "words-do-not-overlap", "engine": "edit"}
+{"when": "2026-12-26T09:53:43", "event": "learned", "id": "map-names-free", "engine": "edit"}
+{"when": "2026-12-26T09:53:45", "event": "learned", "id": "map-names-large", "engine": "edit"}
+{"when": "2026-12-26T09:53:49", "event": "learned", "id": "cuts-on-the-beat", "engine": "edit"}
+{"when": "2026-12-26T10:03:58", "event": "check", "what": "f1/Route", "kind": "edit", "first": true, "faults": ["picture_rights", "world_is_busy"], "checks": 21}
+{"when": "2026-12-26T10:17:27", "event": "check", "what": "f1/Route", "kind": "edit", "first": false, "faults": ["world_is_busy"], "checks": 21}

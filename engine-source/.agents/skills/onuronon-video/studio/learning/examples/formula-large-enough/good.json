@@ -1,0 +1,1 @@
+{"kind":"manim","name":"m_size_good","scenes":[{"scene":"S","frames":[{"t":1.0,"dt":1.0,"cam":[-7.111,-3.997,7.111,3.997],"texts":[{"s":"E=mc^2","b":[-0.935,-0.221,0.935,0.221],"k":"tex","h":0.442}],"still":false}],"curves":[0],"tex_while_moving":0,"badtex":[],"duration":1.0}]}

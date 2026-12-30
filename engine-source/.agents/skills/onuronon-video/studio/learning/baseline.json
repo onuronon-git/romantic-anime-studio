@@ -1,0 +1,24 @@
+{
+ "maps": [
+  "files_found",
+  "text_size"
+ ],
+ "motion": [
+  "text_apart",
+  "text_contrast",
+  "text_size",
+  "text_time"
+ ],
+ "text": [
+  "text_size",
+  "text_time"
+ ],
+ "photos": [],
+ "stage": [
+  "text_size"
+ ],
+ "manim": [],
+ "simple": [],
+ "sound": [],
+ "cinema": []
+}

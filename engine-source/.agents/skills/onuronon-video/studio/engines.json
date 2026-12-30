@@ -1,0 +1,389 @@
+{
+ "engine2d": {
+  "name": "Characters and drawn scenes",
+  "files": [
+   "engine2d/core",
+   "engine2d/tools"
+  ],
+  "kind": "engine2d",
+  "use": "people of any age who act, speak, explain formulas; places, weather, crowds, animals, a free camera",
+  "not": "maps, maths alone",
+  "read": "engine2d/README.md, it names the page for dialogue, free camera, maths, new persons",
+  "start": "python engine2d/tools/new_film.py Projects/FILM --people clerk,lady --place room",
+  "check": "python engine2d/tools/film.py Projects/FILM --pictures",
+  "limits": [
+   "Mathematics comes as lines: no photos or 3D of Manim",
+   "A crowd and \"space\" do not go together in scene.json: use film.js",
+   "A child is a grown character with a child's proportions, not an own drawing",
+   "Animals have no drawn fur; nobody rides them"
+  ],
+  "ideas": [
+   "More foreground objects and deeper light contrast, as in the Cosmos clips",
+   "Riding, embracing, dancing: two bodies in full contact"
+  ]
+ },
+ "manim": {
+  "name": "Mathematics and physics",
+  "files": [
+   "assets/onuronon_manim.py",
+   "scripts/audit_manim_scene.py"
+  ],
+  "kind": "manim",
+  "use": "equations, graphs, geometry, 3D surfaces, neural networks, waves, mechanics",
+  "not": "people, places",
+  "read": "references/manim-standards.md",
+  "example": "examples/manim/manim_expert_2d.py",
+  "limits": [
+   "3D solids take 1.5 to 3.5 seconds a picture",
+   "Overlap in 3D scenes is only measured for texts fixed to the picture"
+  ],
+  "ideas": [
+   "Ready scenes for chemistry, biology and electricity",
+   "Marks for the sound engine in all ready parts",
+   "Faster 3D with simpler surfaces for drafts"
+  ]
+ },
+ "cinema": {
+  "name": "Mathematics as cinema",
+  "files": [
+   "assets/onuronon_cinema"
+  ],
+  "kind": "cinema",
+  "use": "Manim filmed in 3D: lens, depth, plots, SVG, people, vehicles, smoke, fire, water, glass; one take of 2 minutes, proven formulas",
+  "not": "a plain flat explanation: `manim`",
+  "read": "references/cinema.md",
+  "example": "examples/manim/cinema_one_take.py",
+  "limits": [
+   "A full HD picture takes 1.5 to 7 seconds without a graphics card, a draft picture 0.5 to 2 seconds. After a correction only changed 4-second parts are drawn, but a new length changes everything behind it",
+   "Things mirror only in the floor and in water; glass shows only what is in the picture, glass behind glass is simple",
+   "SVG masks, clip paths, filters, patterns and pictures inside an SVG are left out (and named)",
+   "A proof is as good as its two sides: the author must measure the drawing and calculate by another way",
+   "Very strong blur very near the lens shows single steps in drafts",
+   "People walk, run, point, wave and ride, but do not speak or act with their faces; no close-ups of faces",
+   "Water and smoke look right and keep their speeds, but do not flow round things: a real flow comes from a simulation"
+  ],
+  "ideas": [
+   "Faces that speak, things in the hands, stairs, sitting",
+   "People of engine2d as cut-out layers in this space",
+   "Results of OpenFOAM or Ansys as moving colours and streamlines",
+   "Ready stations: experiment table, planet, molecule",
+   "Drawing on a rented graphics card for long films"
+  ]
+ },
+ "motion": {
+  "name": "Motion graphics",
+  "files": [
+   "assets/onuronon_mograph.js",
+   "assets/onuronon_mograph.css",
+   "assets/onuronon_mograph_remotion.mjs",
+   "edit/graph.py"
+  ],
+  "kind": "page",
+  "use": "charts, callouts, interface mockups, glass cards, one-take transitions",
+  "not": "telling a story with people",
+  "read": "references/motion.md, charts.md",
+  "example": "examples/page/motion_elements",
+  "limits": [
+   "Small labels (.mg-kicker, interface mockup) are 13 pixels by default: set font-size 18 or more in the scene"
+  ],
+  "ideas": [
+   "Chart from a table file (CSV)",
+   "Raise the small default sizes of the web cards"
+  ]
+ },
+ "maps": {
+  "name": "Maps and routes",
+  "files": [
+   "assets/onuronon_maps.js",
+   "assets/onuronon_maps.css",
+   "assets/geo",
+   "edit/atlas.py",
+   "edit/geo.py"
+  ],
+  "kind": "page",
+  "use": "globe, terrain, old borders, routes (`map` in `edit`); web maps",
+  "not": "stays longer than 4 to 6 seconds",
+  "read": "references/maps.md",
+  "example": "examples/page/maps_routes",
+  "limits": [
+   "Terrain down to a town, no streets or buildings",
+   "Old borders are approximate",
+   "The web maps know only borders of today, no terrain, no globe"
+  ],
+  "ideas": [
+   "City maps",
+   "Battle fronts that move between two lines",
+   "Weather, sea currents and winds on the globe"
+  ]
+ },
+ "text": {
+  "name": "Text and captions",
+  "files": [
+   "assets/onuronon_typography.js",
+   "assets/onuronon_typography.css",
+   "assets/fonts",
+   "scripts/render_captions.py",
+   "assets/onuronon_titles.js",
+   "assets/onuronon_titles.css",
+   "edit/card.html"
+  ],
+  "kind": "page",
+  "use": "English and Bengali titles, cards over clips, quotes, numbers, captions",
+  "not": "long text slides",
+  "read": "references/text_cards.md; brand-and-style.md (web)",
+  "example": "examples/page/text_two_languages",
+  "limits": [
+   "Fonts for English and Bengali only",
+   "Bengali moves by word or line, never by letter"
+  ],
+  "ideas": [
+   "Hindi, Arabic and other scripts",
+   "Titles that follow the loudness of the voice"
+  ]
+ },
+ "photos": {
+  "name": "Archive photos in depth",
+  "files": [
+   "assets/onuronon_ae_diorama.js",
+   "assets/onuronon_ae_diorama.css",
+   "assets/onuronon_looks.js",
+   "edit/look.html"
+  ],
+  "kind": "page",
+  "use": "photos on layers with camera and focus; six documentary looks (navy, ink, gold, desk, parchment, brush)",
+  "not": "moving characters",
+  "read": "references/photos.md",
+  "example": "examples/page/photos_in_depth",
+  "limits": [
+   "Layers must be cut out before (the looks do it alone with \"cut\")",
+   "One camera move stays inside one place",
+   "Layers are flat"
+  ],
+  "ideas": [
+   "Depth from one photo",
+   "Light that falls on the layers"
+  ]
+ },
+ "stage": {
+  "name": "Camera stage, nature, SVG places",
+  "files": [
+   "assets/onuronon_cinema2d.js",
+   "assets/onuronon_cinema2d.css",
+   "assets/onuronon_cinema2d_remotion.mjs",
+   "assets/onuronon_nature_fx.js",
+   "assets/onuronon_studio_lighting.js",
+   "assets/onuronon_vector2d.js",
+   "scripts/build_rig_scaffold.py",
+   "scripts/extract_cutout_layers.py"
+  ],
+  "kind": "page",
+  "use": "lens, cuts, wind, rain and light over pictures and cutouts; SVG props",
+  "not": "new characters: engine2d",
+  "read": "references/stage.md",
+  "example": "examples/page/vector_places",
+  "limits": [
+   "Its characters belong to the engine simple"
+  ],
+  "ideas": [
+   "Places from engine2d usable here",
+   "Rain and wind with the same data as the sound engine"
+  ]
+ },
+ "simple": {
+  "name": "Simple figures and paper effects",
+  "files": [
+   "assets/onuronon_global_character.js",
+   "assets/onuronon_vector_v5.js",
+   "assets/onuronon_dialogue_director.js",
+   "assets/onuronon_vector_hands.js",
+   "assets/onuronon_mesh_rig.js",
+   "assets/onuronon_cosmos_cinema.js"
+  ],
+  "kind": "page",
+  "use": "a person who stands, blinks and speaks, flags and cloth, light rays, dark objects in front",
+  "not": "acting hands, likeness: engine2d",
+  "read": "references/simple.md",
+  "example": "examples/page/simple_figures",
+  "limits": [
+   "Hands and knees look plain close up: cut people at the chest",
+   "Four hair styles, two cuts of clothes, all colours free",
+   "The head turns by moving flat parts, no back view"
+  ],
+  "ideas": [
+   "More hair styles, outfits and ages",
+   "Ready simple figures: child, teacher, worker"
+  ]
+ },
+ "edit": {
+  "name": "Editing",
+  "files": [
+   "edit"
+  ],
+  "kind": "edit",
+  "use": "After Effects style: flying camera, maps, charts, beat cuts, one take, cut-outs, B-roll, subtitles",
+  "not": "drawing",
+  "read": "references/edit.md, references/world.md",
+  "example": "examples/edit/edit.json",
+  "limits": [
+   "Cutting out: glass, thin wires, smoke and very blurred hands stay difficult; rotoscoping costs about 1 minute for 1 second of clip",
+   "Word times: English is exact, other languages through Whisper need a look",
+   "\"the the\" said very fast is heard as one word and stays in",
+   "Layers of a world are flat (3D objects: film them with `cinema`); a followed thing that disappears is not found again",
+   "Old borders are approximate and GPL-3.0 data; terrain needs a credit line (map_credits.txt)",
+   "Beat: slow or free music without drums is found at half speed or not at all; then give \"bpm\" and \"first\"",
+   "A new picture in a screen needs a green screen or four corners; a screen that leaves the picture is not found again",
+   "Depth of one photo: large camera ways show smeared places behind the front thing"
+  ],
+  "ideas": [
+   "Ready stations chosen by the sense of a sentence",
+   "Two cameras of one talk, changed by who speaks",
+   "Automatic tall version that follows the face",
+   "A trail that draws the way of a followed thing",
+   "City maps with streets and buildings",
+   "Lines of light and particles that follow a route"
+  ]
+ },
+ "media": {
+  "name": "Find and download",
+  "files": [
+   "media"
+  ],
+  "kind": "edit",
+  "use": "photos, videos, music, sounds, SVG, icons, PNG: free sources or own drawings, with licence proof",
+  "not": "small effects: `sound`",
+  "read": "references/media.md",
+  "limits": [
+   "Pixabay needs a free key, Pexels gives no new keys",
+   "A link (YouTube and others) only with a permission or a free licence",
+   "NASA uses long names: look at the picture, the title can be wrong"
+  ],
+  "ideas": [
+   "Search by what is seen in the picture, not by the title",
+   "Museums and libraries: Library of Congress, Europeana"
+  ]
+ },
+ "sound": {
+  "name": "Sound for every film",
+  "files": [
+   "sound"
+  ],
+  "kind": "score",
+  "use": "effects, places, music, mix, licences; stop before export",
+  "not": "speaking a text: `voice`",
+  "read": "references/sound.md",
+  "example": "examples/sound/sound.json",
+  "limits": [
+   "Nobody can hear with a check: listen to every film once before publishing",
+   "The search for a missing sound knows one collection (19,873 CC0 recordings) and English words",
+   "Animals and a few machines exist only as recordings (A)",
+   "The music follows moods and length, it has no melody that people hum",
+   "engine2d film.js: hits and falls come from the physics, things that only look like contact need a hand-written sound"
+  ],
+  "ideas": [
+   "More instruments: sitar, tabla, bansuri, if CC0 recordings are found",
+   "Music that follows single words of the narration"
+  ]
+ },
+ "voice": {
+  "name": "The narrator",
+  "files": [
+   "sound/speak.py",
+   "sound/speak"
+  ],
+  "kind": "speech",
+  "use": "speech in the owner's cloned voice, Bengali or English",
+  "not": "voices without consent",
+  "read": "references/voice.md",
+  "example": "examples/voice/narration.txt",
+  "limits": [
+   "Feelings are weaker than those of a voice artist; they need samples in the same mood",
+   "Runs only on a graphics card: the owner starts a Colab page for every film",
+   "Training on own recordings: tested with a tiny copy of the model, not yet with the real one",
+   "Bengali words must be checked by ear; some come out unclear when the sample is weak",
+   "The voice is close to the person, not identical"
+  ],
+  "ideas": [
+   "ElevenLabs as a paid choice (needs the owner's yes)",
+   "Automatic check of every spoken word in the film page",
+   "Two or more speakers in one script"
+  ]
+ },
+ "video": {
+  "name": "Older tools",
+  "files": [
+   "scripts/mix_episode_audio.py",
+   "scripts/srt_sync.py",
+   "scripts/scout_media.py",
+   "scripts/render_episode_batch.py",
+   "scripts/audit_motion_quality.py"
+  ],
+  "kind": "video",
+  "use": "voice timing, joining and mixing scenes",
+  "not": "new films: `edit`, `media`, `sound`",
+  "read": "references/audio-media-pipeline.md",
+  "limits": [
+   "Search in NASA and Wikimedia; Pexels and Pixabay only with a key",
+   "Downloads up to 45 MB a file",
+   "Bengali word times from Whisper need checking by a person"
+  ],
+  "ideas": [
+   "Fast preview of a whole film",
+   "Better Bengali word times",
+   "Search in more archives"
+  ]
+ },
+ "board": {
+  "name": "Evidence boards",
+  "files": [
+   "../cinematic-film"
+  ],
+  "kind": "video",
+  "use": "boards with archive photos, one long camera",
+  "not": "",
+  "read": "../cinematic-film/SKILL.md",
+  "example": "examples/film/cinematic_film_scene.py",
+  "limits": [
+   "No moving people",
+   "One world for one film: large changes of place need a new board"
+  ],
+  "ideas": [
+   "Bengali text test",
+   "Sound list for the sound engine"
+  ]
+ },
+ "onetake": {
+  "name": "One-take promos",
+  "files": [
+   "../onetake"
+  ],
+  "kind": "video",
+  "use": "10 to 30 second promos without a cut",
+  "not": "",
+  "read": "../onetake/SKILL.md",
+  "limits": [
+   "Free for noncommercial use only; for films that earn money use `edit` with \"fly\": {\"through\": ..} (references/world.md)",
+   "Not for stories with people"
+  ],
+  "ideas": [
+   "None: the own one-take engine is in `edit`"
+  ]
+ },
+ "shorts": {
+  "name": "Automatic shorts",
+  "files": [
+   "../moneyprinterturbo-video"
+  ],
+  "kind": "video",
+  "use": "quick shorts from stock films",
+  "not": "",
+  "read": "../moneyprinterturbo-video/SKILL.md",
+  "limits": [
+   "Stock clips, so no exact scientific picture",
+   "Default voice is Edge: not cleared for films that earn money",
+   "Needs keys, some cost money"
+  ],
+  "ideas": [
+   "Voice and sound from the cleared sources of this project"
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"kind":"manim","name":"m_lives_good","scenes":[{"scene":"S","frames":[{"t":1.0,"dt":1.0,"cam":[-7.111,-3.997,7.111,3.997],"texts":[],"still":false},{"t":2.5,"dt":1.5,"cam":[-7.111,-3.997,7.111,3.997],"texts":[],"still":true},{"t":6.5,"dt":4.0,"cam":[-5.689,-3.198,5.689,3.198],"texts":[],"still":false}],"curves":[0],"tex_while_moving":0,"badtex":[],"duration":6.5}]}

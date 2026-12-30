@@ -1,0 +1,734 @@
+{
+ "lessons": [
+  {
+   "id": "text-stays-inside",
+   "engine": "page",
+   "check": "text_inside",
+   "rule": "No text is cut by the edge of the picture or its box.",
+   "source": "HyperFrames labels, 2026-12-19",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "texts-keep-apart",
+   "engine": "page",
+   "check": "text_apart",
+   "rule": "Two texts never stand on each other.",
+   "source": "motion graphics v2.1 showcase",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "text-large-enough",
+   "engine": "page",
+   "check": "text_size",
+   "rule": "No text under 18 pixels at 1080 lines; 28 or more for what matters.",
+   "source": "measured in all four motion graphics showcases, 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "text-long-enough",
+   "engine": "page",
+   "check": "text_time",
+   "rule": "Show a text 0.4 seconds plus 0.28 seconds a word.",
+   "source": "motion graphics showcase, second 10",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "bengali-in-one-piece",
+   "engine": "text",
+   "check": "bengali_whole",
+   "rule": "Move Bengali by word or line, never by letter, without letter-spacing.",
+   "source": "two language showcase, 2026-12-20",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "free-phone-zones",
+   "engine": "page",
+   "check": "phone_zones",
+   "rule": "In upright films keep text out of the top 12 %, bottom 22 % and the right column.",
+   "source": "first upright film, 2026-12-20",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "no-parked-picture",
+   "engine": "page",
+   "check": "picture_lives",
+   "rule": "A picture never stands still for more than 3 seconds.",
+   "source": "Marie Curie film, maps parked for 13 seconds",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "page-without-errors",
+   "engine": "page",
+   "check": "page_errors",
+   "rule": "A scene has no script errors.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "all-files-there",
+   "engine": "page",
+   "check": "files_found",
+   "rule": "All pictures, films and fonts of a scene are in its folder.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "camera-same-after-jump",
+   "engine": "photos",
+   "check": "same_every_time",
+   "rule": "The camera is drawn after all moves of the moment are set.",
+   "source": "found by the new check in photos in depth, 2026-12-23",
+   "date": "2026-12-23",
+   "builtin": "bindClock in onuronon_ae_diorama.js draws after the whole timeline"
+  },
+  {
+   "id": "formula-stays-inside",
+   "engine": "manim",
+   "check": "formula_inside",
+   "rule": "Formulas stay inside the picture.",
+   "source": "first Manim showcase",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "formulas-keep-apart",
+   "engine": "manim",
+   "check": "formula_apart",
+   "rule": "Formulas and labels do not touch each other.",
+   "source": "first Manim showcase",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "formula-large-enough",
+   "engine": "manim",
+   "check": "formula_size",
+   "rule": "A formula line is at least 1.5 % of the picture height.",
+   "source": "upright calculus film, \"x = 1\"",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "curve-stays-in-axes",
+   "engine": "manim",
+   "check": "curve_inside",
+   "rule": "A curve stays inside its axes.",
+   "source": "owner, 2026-12-19",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "numbers-without-latex",
+   "engine": "manim",
+   "check": "latex_not_per_frame",
+   "rule": "Changing numbers are DecimalNumber, never MathTex inside always_redraw.",
+   "source": "softmax bars, 2026-12-20",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "no-digits-in-mathbb",
+   "engine": "manim",
+   "check": "latex_letters",
+   "rule": "No digits inside \\mathbb{}.",
+   "source": "3D showcase, 2026-12-20",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "formulas-in-latex",
+   "engine": "manim",
+   "check": "latex_for_math",
+   "rule": "Formulas are MathTex, never plain Text.",
+   "source": "owner, 2026-12-19",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "no-parked-formula",
+   "engine": "manim",
+   "check": "scene_lives",
+   "rule": "A Manim picture never stands still for more than 3 seconds.",
+   "source": "owner, 2026-12-19",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "scene-runs-through",
+   "engine": "manim",
+   "check": "scene_runs",
+   "rule": "Every scene runs to its end before a render.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "loud-as-youtube",
+   "engine": "video",
+   "check": "loudness",
+   "rule": "Films are mastered to -14 LUFS.",
+   "source": "version 7 to 10 showcases were 4 to 6 LUFS too quiet",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "no-clipped-sound",
+   "engine": "video",
+   "check": "no_clipping",
+   "rule": "The loudest point stays under -1 dB.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "no-hole-in-sound",
+   "engine": "video",
+   "check": "no_dead_sound",
+   "rule": "No silence longer than 5 seconds.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "sound-ends-with-picture",
+   "engine": "video",
+   "check": "sound_as_long_as_picture",
+   "rule": "Sound and picture have the same length.",
+   "source": "batch films",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "no-frozen-film",
+   "engine": "video",
+   "check": "film_lives",
+   "rule": "The film never freezes for more than 3 seconds.",
+   "source": "Marie Curie film",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "no-black-gap",
+   "engine": "video",
+   "check": "no_black_hole",
+   "rule": "No black gap between two clips.",
+   "source": "batch films",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "no-strobe",
+   "engine": "video",
+   "check": "no_strobe",
+   "rule": "At most 3 bright flashes a second.",
+   "source": "safety rule for viewers",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "full-hd",
+   "engine": "video",
+   "check": "film_format",
+   "rule": "Full HD, 24 pictures a second or more.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "caption-readable",
+   "engine": "captions",
+   "check": "caption_speed",
+   "rule": "At most 21 characters a second.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "caption-one-at-a-time",
+   "engine": "captions",
+   "check": "caption_order",
+   "rule": "Captions do not overlap.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "caption-two-lines",
+   "engine": "captions",
+   "check": "caption_length",
+   "rule": "At most 90 characters in a caption.",
+   "source": "general",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "animate-a-value-with-valuetracker",
+   "engine": "manim",
+   "rule": "Animate a value with ValueTracker and always_redraw; one formula grows into the next with TransformMatchingTex, never a cut to a new slide.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "a-plot-and-its-formula",
+   "engine": "manim",
+   "rule": "A plot and its formula show the same number at the same time, and the curve is computed, never drawn by eye.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "one-element-changes-into-the",
+   "engine": "motion",
+   "rule": "One element changes into the next (morph, wipe, match cut); nothing just fades in and stands still.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "fly-in-show-the-route",
+   "engine": "maps",
+   "rule": "Fly in, show the route, leave within 4 to 6 seconds, and cut to a scene at the place.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "words-name-pictures-explain-at",
+   "engine": "text",
+   "rule": "Words name, pictures explain: at most one short line on the picture, never a paragraph that the voice reads out.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "bengali-the-word-written-by",
+   "engine": "text",
+   "rule": "Bengali: the word written by the owner stays exact; join signs only through the browser or Pango, look at conjuncts once.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "one-camera-move-only-inside",
+   "engine": "photos",
+   "rule": "One camera move only inside one real place; between places a straight cut on a pause of the voice.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "weather-is-seen-outside-or",
+   "engine": "stage",
+   "rule": "Weather is seen outside or through a window, never inside a room.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "things-are-scaled-by-one",
+   "engine": "stage",
+   "rule": "Things are scaled by one number for width and height; a wheel turns exactly as far as it rolls.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "6-to-10-sounds-in",
+   "engine": "video",
+   "rule": "6 to 10 sounds in 3 minutes, each with a visible cause; no whoosh on cuts.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "look-at-the-first-second",
+   "engine": "video",
+   "rule": "Look at the first second of every archive clip: title cards and logos have to be cut away.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "real-documents-and-photos-only",
+   "engine": "board",
+   "rule": "Real documents and photos only, with their source; a red thread always leads to the next thing the voice names.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "one-take-only-when-the",
+   "engine": "onetake",
+   "rule": "One take only when the camera could really travel there; otherwise a cut.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "only-for-quick-drafts-from",
+   "engine": "shorts",
+   "rule": "Only for quick drafts from stock clips; films for the channel are made with the other engines.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "bystanders-react-to-what-happens",
+   "engine": "engine2d",
+   "rule": "Bystanders react to what happens (look, step back, lift a hand), otherwise the place looks dead.",
+   "source": "old guides, condensed 2026-12-23",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "sound-has-a-licence",
+   "engine": "sound",
+   "check": "sound_rights",
+   "rule": "Every voice, music file and clip has a licence that allows films that earn money",
+   "source": "owner, 2026-12-24: creators must be able to check licences and use the sound with confidence",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "no-whoosh-on-every-cut",
+   "engine": "sound",
+   "check": "no_whoosh_everywhere",
+   "rule": "A whoosh only where something flies past, never on every cut",
+   "source": "owner, rejected before",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "small-sounds-stay-few",
+   "engine": "sound",
+   "check": "few_small_sounds",
+   "rule": "Clicks and pops stay few: at most 12 in 30 seconds",
+   "source": "sound engine, 2026-12-24",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "music-follows-story",
+   "engine": "sound",
+   "check": "music_changes",
+   "rule": "The mood of the music changes with the story, at the latest after 90 seconds",
+   "source": "sound engine, 2026-12-24",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "no-dead-air-in-list",
+   "engine": "sound",
+   "check": "something_is_heard",
+   "rule": "A quiet place sound lies under the whole film, so there is no dead hole",
+   "source": "sound engine, 2026-12-24",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "sound-ends-with-film",
+   "engine": "sound",
+   "check": "sounds_inside_film",
+   "rule": "No sound after the end of the film",
+   "source": "sound engine, 2026-12-24",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "voice-above-music",
+   "engine": "sound",
+   "check": "voice_is_clear",
+   "rule": "Every sentence stands at least 8.5 dB above music and sounds",
+   "source": "sound engine, 2026-12-24",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "mix-after-change",
+   "engine": "sound",
+   "check": "mix_is_new",
+   "rule": "Mix again after every change of the sound list",
+   "source": "sound engine, 2026-12-24",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "cinema-scene-runs",
+   "engine": "cinema",
+   "check": "film_runs",
+   "rule": "A cinema scene runs to its end.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "one-take-has-no-cut",
+   "engine": "cinema",
+   "check": "one_take",
+   "rule": "A one-take film has no hard cut.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "camera-never-jerks",
+   "engine": "cinema",
+   "check": "camera_soft",
+   "rule": "The camera gains and loses speed slowly.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "eye-can-follow",
+   "engine": "cinema",
+   "check": "camera_speed",
+   "rule": "The picture never runs faster than the eye can follow.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "every-formula-readable",
+   "engine": "cinema",
+   "check": "formula_gets_its_moment",
+   "rule": "Every formula is once whole, sharp, large and long enough on the picture.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "formula-not-cut",
+   "engine": "cinema",
+   "check": "formula_in_frame",
+   "rule": "No formula is cut by the picture edge while the camera rests.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "nothing-hides-formula",
+   "engine": "cinema",
+   "check": "nothing_in_the_way",
+   "rule": "No solid thing hides a formula.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "camera-not-through-things",
+   "engine": "cinema",
+   "check": "camera_outside",
+   "rule": "The camera never flies through a solid thing.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "something-new-happens",
+   "engine": "cinema",
+   "check": "always_new",
+   "rule": "At most 2.5 seconds without an animation or a flight.",
+   "source": "Cinema engine, built 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "proof-before-render",
+   "engine": "cinema",
+   "check": "formulas_proven",
+   "rule": "Every formula is measured on the drawing before rendering: self.prove(formula, measured, calculated)",
+   "source": "Paran, 2026-12-25, small preview of What a wheel knows",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "symbol-at-its-place",
+   "engine": "cinema",
+   "check": "symbols_shown",
+   "rule": "Every symbol of a formula has its name in the plot, in the same colour: self.tag",
+   "source": "Paran, 2026-12-25, small preview of What a wheel knows",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "sharp-by-default",
+   "engine": "cinema",
+   "check": "mostly_sharp",
+   "rule": "The film is sharp; blur is for one moment with a reason",
+   "source": "Paran, 2026-12-25, small preview of What a wheel knows",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "no-glow-by-default",
+   "engine": "cinema",
+   "check": "glow_is_rare",
+   "rule": "No glow by default; at most one thing glows",
+   "source": "Paran, 2026-12-25, small preview of What a wheel knows",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "no-text-on-text",
+   "engine": "cinema",
+   "check": "texts_apart",
+   "rule": "No formula, word or symbol lies on another one",
+   "source": "found while correcting the wheel film, 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "nothing-pops-up",
+   "engine": "cinema",
+   "check": "nothing_pops",
+   "rule": "Everything draws itself in and leaves softly, as in the films of 3Blue1Brown; nothing is there from one picture to the next",
+   "source": "Paran, 2026-12-25, full HD film What a wheel knows",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "no-line-at-the-lens",
+   "engine": "cinema",
+   "check": "no_line_at_the_lens",
+   "rule": "The camera keeps away from lines: one right at the lens flashes over the whole picture",
+   "source": "found in the preview of the wheel film, 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "looks_ahead",
+   "engine": "cinema",
+   "check": "looks_ahead",
+   "rule": "In a film of flat sheets (LayerScene) the camera always looks along the depth: it only slides, leans at most 5 degrees and is exactly straight at rest",
+   "source": "Owner, 2026-12-25: no rotation of the camera face, at most a little tilting",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "drawn_with_care",
+   "engine": "cinema",
+   "check": "drawn_with_care",
+   "rule": "Draw as a careful person: axes end in arrow heads, every force is an arrow and slimmer than the rope or rod it acts on, words have the typeface of the formulas",
+   "source": "Owner, 2026-12-25: axis arrow heads, book font, F also an arrow, vectors thinner than the rope",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "edit-whole",
+   "engine": "edit",
+   "check": "edit_is_whole",
+   "rule": "Every shot has a picture",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "picture-licence",
+   "engine": "media",
+   "check": "picture_rights",
+   "rule": "Every picture and clip has a written licence",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "cut-between-words",
+   "engine": "edit",
+   "check": "cut_between_words",
+   "rule": "Cut between words, never inside one",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "new-every-seven",
+   "engine": "edit",
+   "check": "something_new",
+   "rule": "At least every 7 seconds something new is seen",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "no-picture-twice",
+   "engine": "edit",
+   "check": "no_picture_twice",
+   "rule": "Do not show the same moment twice",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "card-on-word",
+   "engine": "text",
+   "check": "card_on_its_word",
+   "rule": "A card comes when its words are spoken",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "card-readable",
+   "engine": "text",
+   "check": "card_time",
+   "rule": "A card stands long enough to be read",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "face-free",
+   "engine": "edit",
+   "check": "face_is_free",
+   "rule": "No text on the face of the speaker",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "plain-cuts",
+   "engine": "edit",
+   "check": "plain_cuts",
+   "rule": "Most cuts are plain cuts",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "colours-fit",
+   "engine": "edit",
+   "check": "colours_fit",
+   "rule": "Neighbouring clips have one brightness and colour",
+   "source": "plan of 2026-12-25, documentary examples of the owner",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "text-stands-out",
+   "engine": "page",
+   "check": "text_contrast",
+   "rule": "Text has a contrast of at least 3 to 1.",
+   "source": "search field of the interface mockup",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "card-stands-out",
+   "engine": "text",
+   "check": "text_stands_out",
+   "rule": "Text on a picture stands out from what is around it",
+   "source": "own look at the first test film, 2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "letters-free",
+   "engine": "edit",
+   "check": "letters_free",
+   "rule": "A person in front of a giant word covers at most a fifth of it: the word must be readable",
+   "source": "first world film, 2026-12-26",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "flights-differ",
+   "engine": "edit",
+   "check": "flights_differ",
+   "rule": "The camera changes its way of flying: never three times the same",
+   "source": "first world film, 2026-12-26",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "world-is-busy",
+   "engine": "edit",
+   "check": "world_is_busy",
+   "rule": "In a world something new comes on nearly every spoken word, never a pause over 3.5 seconds",
+   "source": "Paran 2026-12-25: rhythm and frequency lower than the examples",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "cut-outs-clean",
+   "engine": "edit",
+   "check": "cut_outs_clean",
+   "rule": "A cut-out has a sure outline and no holes: things in front of black keep their shadow side, a person keeps the back",
+   "source": "Paran 2026-12-26: background removal of some pictures was not accurate",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "labels-stick",
+   "engine": "edit",
+   "check": "labels_stick",
+   "rule": "A label that follows a thing holds it for its whole life and stays inside the picture",
+   "source": "Paran 2026-12-26: labels should follow the moving thing",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "full-picture-has-no-edge",
+   "engine": "edit",
+   "check": "picture_is_covered",
+   "rule": "A map, photo or clip that fills the picture is larger than the picture (\"full\": true), so that no edge shows while the camera wanders.",
+   "source": "test film trade routes, 2026-12-26",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "words-do-not-overlap",
+   "engine": "edit",
+   "check": "words_apart",
+   "rule": "Words of about the same size never lie on each other; only a giant word may lie behind small ones.",
+   "source": "test film trade routes, 2026-12-26",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "map-names-free",
+   "engine": "edit",
+   "check": "map_names_free",
+   "rule": "Names on a map do not lie on each other, on a point or at the edge.",
+   "source": "test film trade routes, 2026-12-26",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "map-names-large",
+   "engine": "edit",
+   "check": "map_names_large",
+   "rule": "Names on a map are at least 3 % of the picture high.",
+   "source": "test film trade routes, 2026-12-26",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "cuts-on-the-beat",
+   "engine": "edit",
+   "check": "cuts_on_beat",
+   "rule": "With a beat, the cuts and stations fall on it.",
+   "source": "test film trade routes, 2026-12-26",
+   "date": "2026-12-26"
+  }
+ ]
+}

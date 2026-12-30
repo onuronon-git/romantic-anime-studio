@@ -1,0 +1,1 @@
+{"kind":"manim","name":"m_letters_bad","scenes":[{"scene":"S","frames":[{"t":1.0,"dt":1.0,"cam":[-7.111,-3.997,7.111,3.997],"texts":[{"s":"\\mathbb{3D}","b":[-0.366,-0.173,0.366,0.173],"k":"tex","h":0.346}],"still":false}],"curves":[0],"tex_while_moving":0,"badtex":["\\mathbb{3D}"],"duration":1.0}]}

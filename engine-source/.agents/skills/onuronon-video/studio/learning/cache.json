@@ -1,0 +1,240 @@
+{
+ "page/photos_in_depth": {
+  "digest": "cffb4436fe7e2873",
+  "faults": [
+   "files_found: missing: img/v2_05_electrometer_lab.jpg, img/notebook_2.jpg, img/becquerel_plate_1896.jpg, img/pierre_marie_curie_lab.jpg. Do: put the file into the project folder",
+   "text_size: second 5.7: \"HENRI BECQUEREL · URANIUM PLATE, 1896\" is only 15 pixels high. Do: use at least 18 pixels at 1080 lines, 28 or more for text that matters"
+  ],
+  "n": 11,
+  "kind": "page"
+ },
+ "page/simple_figures": {
+  "digest": "769ac835c57393df",
+  "faults": [],
+  "n": 11,
+  "kind": "page"
+ },
+ "manim/cinema_one_take.py": {
+  "digest": "eb16014ad4e4506a",
+  "faults": [],
+  "n": 9,
+  "kind": "cinema"
+ },
+ "snd/sound.json": {
+  "digest": "2f89bbabe7d86a6a",
+  "faults": [],
+  "n": 8,
+  "kind": "score"
+ },
+ "manim/cinema_wheel.py": {
+  "digest": "ca6a530dbf6bbb1a",
+  "faults": [],
+  "n": 9,
+  "kind": "cinema"
+ },
+ "p2/wheel.mp4": {
+  "digest": "9c2377168446c2b0",
+  "faults": [
+   "film_format: 960x540, 24 pictures a second. Do: render at 1920x1080 or 1080x1920, 24 pictures a second or more"
+  ],
+  "n": 8,
+  "kind": "video"
+ },
+ "hd/wheel.mp4": {
+  "digest": "c14c74ba679237b5",
+  "faults": [],
+  "n": 8,
+  "kind": "video"
+ },
+ "p3/wheel.mp4": {
+  "digest": "12fe54fd7c76173e",
+  "faults": [
+   "film_format: 960x540, 24 pictures a second. Do: render at 1920x1080 or 1080x1920, 24 pictures a second or more"
+  ],
+  "n": 8,
+  "kind": "video"
+ },
+ "layers/x.mp4": {
+  "digest": "c3106603d6775f96",
+  "faults": [
+   "film_format: 960x540, 24 pictures a second. Do: render at 1920x1080 or 1080x1920, 24 pictures a second or more"
+  ],
+  "n": 8,
+  "kind": "video"
+ },
+ "layers2/x.mp4": {
+  "digest": "7696ed6f18ac8e5b",
+  "faults": [
+   "film_format: 960x540, 24 pictures a second. Do: render at 1920x1080 or 1080x1920, 24 pictures a second or more"
+  ],
+  "n": 8,
+  "kind": "video"
+ },
+ "f1/Head": {
+  "digest": "1341a23332e2538d",
+  "faults": [
+   "picture_rights: head.mp4: no licence is written down: media.py add. Do: media.py add FILE --film FILM --licence ..., or take another picture with media.py find",
+   "cut_between_words: shot products ends 0.07 s inside the word \"target.\". Do: use \"until\": the next spoken word, or take from and to out of edit.py words FILE",
+   "card_on_its_word: \"Target\" comes 1.7 s before it is said. Do: give the card \"on\": the spoken word instead of \"t\"",
+   "card_time: \"But look one level down\" stands 1.1 s, it needs 1.5 s. Do: let the card stand longer (\"until\", \"dur\"), or use fewer words"
+  ],
+  "n": 10,
+  "kind": "edit"
+ },
+ "f1/Good": {
+  "digest": "94212888b08eede9",
+  "faults": [],
+  "n": 10,
+  "kind": "edit"
+ },
+ "examples/edit": {
+  "digest": "6726a1b26805ad1e",
+  "faults": [],
+  "n": 10,
+  "kind": "edit"
+ },
+ "f1/Alarm": {
+  "digest": "75ae4ddaf8aab3fe",
+  "faults": [],
+  "n": 11,
+  "kind": "edit"
+ },
+ "sound_recorded/Alarm_recorded.mp4": {
+  "digest": "615b5a07b8e61fa8",
+  "faults": [],
+  "n": 8,
+  "kind": "video"
+ },
+ "Alarm2/edit.json": {
+  "digest": "44ef59271fd2890a",
+  "faults": [],
+  "n": 14,
+  "kind": "edit"
+ },
+ "world/edit.json": {
+  "digest": "b0f39bb57ac26b28",
+  "faults": [],
+  "n": 14,
+  "kind": "edit"
+ },
+ "sound_recorded/Alarm2_recorded.mp4": {
+  "digest": "686d8af59f080881",
+  "faults": [],
+  "n": 8,
+  "kind": "video"
+ },
+ "edit/edit.json": {
+  "digest": "3e6f79b4283d4ca9",
+  "faults": [],
+  "n": 14,
+  "kind": "edit"
+ },
+ "f1/CutBad": {
+  "digest": "29a5e151a121df5b",
+  "faults": [
+   "world_is_busy: nothing new comes for 4.0 s from second 0.5. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier",
+   "cut_outs_clean: moon_cut_2.png in station a: the outline is a guess in many places (5.3). Do: help with points: \"cut\": {\"keep\": [[x, y]], \"drop\": [[x, y]]}, or show the photo in a frame (torn, border, feather)"
+  ],
+  "n": 16,
+  "kind": "edit"
+ },
+ "f1/CutGood": {
+  "digest": "e66318515c302566",
+  "faults": [
+   "world_is_busy: nothing new comes for 4.0 s from second 0.5. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier"
+  ],
+  "n": 16,
+  "kind": "edit"
+ },
+ "f1/LabBad": {
+  "digest": "1d9ab142f1f8e6da",
+  "faults": [
+   "world_is_busy: nothing new comes for 4.0 s from second 0.5. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier",
+   "labels_stick: \"crater\" in station a: the thing is lost for 82% of the time. Do: choose another point (\"at\", \"t\") or a larger \"size\", end the label earlier (\"until\"), or move it (\"offset\")"
+  ],
+  "n": 16,
+  "kind": "edit"
+ },
+ "f1/LabGood": {
+  "digest": "cfd5f840f35df410",
+  "faults": [
+   "world_is_busy: nothing new comes for 4.0 s from second 0.5. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier"
+  ],
+  "n": 16,
+  "kind": "edit"
+ },
+ "f1/Alarm4": {
+  "digest": "115b3ac805ed2f45",
+  "faults": [],
+  "n": 16,
+  "kind": "edit"
+ },
+ "f1/ReadyT": {
+  "digest": "25b6c420933c4145",
+  "faults": [
+   "world_is_busy: nothing new comes for 5.0 s from second 45.0. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier"
+  ],
+  "n": 21,
+  "kind": "edit"
+ },
+ "L/good": {
+  "digest": "e82bb27e945499cc",
+  "faults": [
+   "world_is_busy: nothing new comes for 3.6 s from second 11.4. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier"
+  ],
+  "n": 21,
+  "kind": "edit"
+ },
+ "L/edge": {
+  "digest": "a8824bf7f424c62f",
+  "faults": [
+   "world_is_busy: nothing new comes for 3.6 s from second 11.4. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier",
+   "picture_is_covered: map in station globe: an edge shows, 16.3% of the picture is bare. Do: write \"full\": true (or a larger \"w\") on the layer, or a calmer \"drift\" and \"orbit\" on the station"
+  ],
+  "n": 21,
+  "kind": "edit"
+ },
+ "L/words": {
+  "digest": "000dfa94b752827c",
+  "faults": [
+   "world_is_busy: nothing new comes for 3.6 s from second 11.4. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier",
+   "words_apart: \"The road it took\" and \"From the sea to the towns\" in station globe lie on each other (32%). Do: give the words more room (\"at\"), a smaller \"size\", or let the first ones leave (\"until\")"
+  ],
+  "n": 21,
+  "kind": "edit"
+ },
+ "L/small": {
+  "digest": "e04c6d034efd89e0",
+  "faults": [
+   "world_is_busy: nothing new comes for 3.6 s from second 11.4. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier",
+   "map_names_large: \"Venice\" in station sheet (2.2%), \"Constantinople\" in station sheet (2.2%). Do: give the places a larger \"size\" (.046 on a full map, .06 or more on a small sheet)"
+  ],
+  "n": 21,
+  "kind": "edit"
+ },
+ "L/beat": {
+  "digest": "b0a6dff36fba6e77",
+  "faults": [
+   "flights_differ: station chart: \"in\" for the 3th time in a row. Do: give the stations other flights (\"fly\": left, right, up, down, in, out, far, dive, diagonal)",
+   "cuts_on_beat: 4 of 4 cuts lie beside the beat: 2.3, 4.7, 9.2, 12.3. Do: let the station begin on a word nearer to the beat, or give \"beat\" more \"snap\""
+  ],
+  "n": 21,
+  "kind": "edit"
+ },
+ "L/onbeat": {
+  "digest": "cec44a2584052f81",
+  "faults": [
+   "flights_differ: station chart: \"in\" for the 3th time in a row. Do: give the stations other flights (\"fly\": left, right, up, down, in, out, far, dive, diagonal)"
+  ],
+  "n": 21,
+  "kind": "edit"
+ },
+ "f1/Route": {
+  "digest": "70ab78d3985fb399",
+  "faults": [
+   "world_is_busy: nothing new comes for 4.2 s from second 5.3. Do: let another layer come on a spoken word (note, mark, number, picture), or begin the next station earlier"
+  ],
+  "n": 21,
+  "kind": "edit"
+ }
+}

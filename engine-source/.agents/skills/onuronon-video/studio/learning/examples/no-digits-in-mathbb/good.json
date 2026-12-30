@@ -1,0 +1,1 @@
+{"kind":"manim","name":"m_letters_good","scenes":[{"scene":"S","frames":[{"t":1.0,"dt":1.0,"cam":[-7.111,-3.997,7.111,3.997],"texts":[{"s":"3\\mathbb{D}","b":[-0.286,-0.176,0.286,0.176],"k":"tex","h":0.352}],"still":false}],"curves":[0],"tex_while_moving":0,"badtex":[],"duration":1.0}]}
