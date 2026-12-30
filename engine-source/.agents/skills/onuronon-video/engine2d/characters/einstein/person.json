@@ -1,0 +1,44 @@
+{
+ "name": "einstein",
+ "photos": [
+  {
+   "file": "einstein_1921_three_quarter.png",
+   "view": "three_quarter",
+   "yaw": 20.3,
+   "face_px": 668,
+   "sharp": 433
+  },
+  {
+   "file": "einstein_1916_front.png",
+   "view": "front",
+   "yaw": 7.3,
+   "face_px": 310,
+   "sharp": 43
+  },
+  {
+   "file": "einstein_1927_profile.png",
+   "view": "profile",
+   "yaw": 49.1,
+   "face_px": 260,
+   "sharp": 61
+  }
+ ],
+ "best": {
+  "front": "einstein_1916_front.png",
+  "three_quarter": "einstein_1921_three_quarter.png",
+  "profile": "einstein_1927_profile.png"
+ },
+ "shape": {
+  "face_height": 1.1824,
+  "eye_distance": 0.4281,
+  "eye_width": 0.1881,
+  "nose_length": 0.3767,
+  "nose_width": 0.2216,
+  "mouth_width": 0.3373,
+  "lip_height": 0.1105,
+  "jaw_width": 0.7918,
+  "chin": 0.2305,
+  "brow_height": 0.1606
+ },
+ "black_and_white": true
+}

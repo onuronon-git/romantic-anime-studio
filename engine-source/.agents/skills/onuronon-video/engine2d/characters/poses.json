@@ -1,0 +1,14 @@
+{
+ "stand": {"yaw":30},
+ "explain": {"yaw":35,"armR":{"to":[-20,112,26],"pole":[-0.6,-1,-0.3],"hand":"open","palm":[0.2,1,0.4]}},
+ "point ahead": {"yaw":30,"armR":{"to":[-18,122,34],"pole":[-0.6,-1,-0.2],"hand":"point","palm":[0.3,-1,0]}},
+ "one finger up": {"yaw":30,"armR":{"to":[-21,120,29],"pole":[-0.7,-1,-0.35],"hand":"point","palm":[0.35,0.1,1],"aim":[0.12,1,0.3]}},
+ "hold an object": {"yaw":58,"armR":{"to":[-14,120,45],"pole":[-0.7,-1,-0.35],"hand":"hold","palm":[0.35,1,-0.05],"aim":[0.12,0.22,1]}},
+ "think": {"yaw":45,"expr":"thinking","armR":{"to":[-6,132,17],"pole":[-0.7,-1,0.1],"hand":"pinch","palm":[0,0,-1],"aim":[0.4,1,0.1]},"armL":{"to":[-6,106,18],"pole":[1,-1,0],"hand":"relaxed","palm":[0,-0.2,-1]}},
+ "both hands open": {"yaw":0,"armR":{"to":[-30,108,22],"hand":"open","palm":[0.2,1,0.3],"pole":[-0.3,-1,-0.3]},"armL":{"to":[30,108,22],"hand":"open","palm":[-0.2,1,0.3],"pole":[0.3,-1,-0.3]}},
+ "fist": {"yaw":20,"expr":"determined","armR":{"to":[-20,118,26],"pole":[-0.6,-1,-0.3],"hand":"fist","palm":[1,0,-0.3],"aim":[0,1,0.3]}},
+ "reach": {"yaw":90,"armR":{"to":[-15,118,45],"pole":[-0.2,-1,-0.1],"hand":"open","palm":[0.3,1,0]}},
+ "walk": {"yaw":84,"armR":{"to":[-20,82,22]},"armL":{"to":[20,82,-16]},"footR":{"at":[-7,0,-28],"pitch":-28,"lift":6,"turn":-4},"footL":{"at":[7,0,30],"pitch":12,"lift":2,"turn":4},"hip":[0,-2,0]},
+ "look down": {"yaw":40,"headPitch":22,"gaze":[0.2,-0.8]},
+ "surprised step": {"yaw":-35,"expr":"surprised","bend":-5,"armR":{"to":[-28,112,20],"hand":"open","palm":[0,0.2,1],"pole":[-0.4,-1,-0.3],"aim":[-0.3,1,0.2]},"armL":{"to":[28,112,20],"hand":"open","palm":[0,0.2,1],"pole":[0.4,-1,-0.3],"aim":[0.3,1,0.2]},"footR":{"at":[-13,0,-10],"turn":-20}}
+}

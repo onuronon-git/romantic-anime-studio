@@ -1,0 +1,124 @@
+{
+ "test": "9fc3922da6f3f98389ee",
+ "film:project": {
+  "digest": "0fe03a43f8e4cf9aa12d",
+  "ok": true,
+  "faults": []
+ },
+ "film:film": {
+  "digest": "f37f4b4d12af70765604",
+  "ok": true,
+  "faults": []
+ },
+ "film:filmt": {
+  "digest": "b38381ae6709114d0bcd",
+  "ok": true,
+  "faults": []
+ },
+ "film:t1": {
+  "digest": "c1bd1dd347d165bb5e98",
+  "ok": true,
+  "faults": []
+ },
+ "film:newton-einstein-engine2d": {
+  "digest": "9ade6f2f9adabf0a0f73",
+  "ok": true,
+  "faults": []
+ },
+ "film:act": {
+  "digest": "68fddb9a4c11ce018a69",
+  "ok": true,
+  "faults": []
+ },
+ "film:duo": {
+  "digest": "c125c3e18319c736ba5c",
+  "ok": true,
+  "faults": []
+ },
+ "film:act2": {
+  "digest": "32a453627c3233f11f0b",
+  "ok": true,
+  "faults": []
+ },
+ "film:b": {
+  "digest": "23cc62be4697a374901f",
+  "ok": false,
+  "faults": [
+   "neck-keeps-its-size: a side of the neck moves 1.2 cm from one picture to the next. The neck is one oval column measured from the front and the side drawing. Every drawing is fitted to it, so it never swells or jumps in a turn."
+  ]
+ },
+ "film:c": {
+  "digest": "478a80e6ca3138bdaed5",
+  "ok": true,
+  "faults": []
+ },
+ "film:obj": {
+  "digest": "be6e9bd7ead97176fe6c",
+  "ok": true,
+  "faults": []
+ },
+ "film:town": {
+  "digest": "abccf33a7f95219935d5",
+  "ok": false,
+  "faults": [
+   "body-in-ratio: lady: shoulders is 0.170, natural is 0.17 to 0.25. Every body part keeps its natural length against the others. Change character.json until proportions.py finds nothing wrong."
+  ]
+ },
+ "film:clip": {
+  "digest": "10e94069c3c5826c27d2",
+  "ok": true,
+  "faults": []
+ },
+ "film:g1": {
+  "digest": "4e1e1f04fa9f2dad895c",
+  "ok": true,
+  "faults": []
+ },
+ "film:scene": {
+  "digest": "95f9c0e7c419c9d86aed",
+  "ok": true,
+  "faults": []
+ },
+ "film:all": {
+  "digest": "a8c8e1bfd3b118058d72",
+  "ok": true,
+  "faults": []
+ },
+ "film:ln_good": {
+  "digest": "e54f03560a0302fd23eb",
+  "ok": true,
+  "faults": []
+ },
+ "film:ln_bad": {
+  "digest": "b1bbe50a4845bee99ffe",
+  "ok": false,
+  "faults": [
+   "basic:writes_true: the point teacher writes with is 31.1 cm beside the line at 7.4 s. Bring the person nearer, or the writing within reach. "
+  ]
+ },
+ "film:w0": {
+  "digest": "bd3fb6c913069831907e",
+  "ok": true,
+  "faults": []
+ },
+ "film:talk": {
+  "digest": "207c001a69873d8ab84d",
+  "ok": true,
+  "faults": []
+ },
+ "film:wi": {
+  "digest": "a304d5e1e1bef9ad6871",
+  "ok": true,
+  "faults": []
+ },
+ "film:sp": {
+  "digest": "fa03a7699caa37eaac96",
+  "ok": true,
+  "faults": []
+ },
+ "film:pv3": {
+  "digest": "3f662533b1deb458e8f3",
+  "ok": true,
+  "faults": []
+ }
+}
